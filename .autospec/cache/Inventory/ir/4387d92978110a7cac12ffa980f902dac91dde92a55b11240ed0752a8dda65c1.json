@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\FruitAndVegeRepository.java",
+  "sha256" : "4387d92978110a7cac12ffa980f902dac91dde92a55b11240ed0752a8dda65c1",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.ItemsRepository",
+    "className" : "FruitAndVegeRepository",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "existsByNameIgnoreCase(): boolean", "existsByNameContainingIgnoreCase(): boolean", "existsByBarcode(): boolean", "existsByBarcodeOrNameIgnoreCase(): boolean", "findByBarcodeOrNameIgnoreCase(): FruitAndVege", "findByNameIgnoreCase(): FruitAndVege", "findByBarcode(): FruitAndVege", "findAllByNameIgnoreCase(): List<FruitAndVege>", "findAllByNameContainingIgnoreCase(): List<FruitAndVege>" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\FruitAndVegeRepository.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.ItemsRepository.FruitAndVegeRepository"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

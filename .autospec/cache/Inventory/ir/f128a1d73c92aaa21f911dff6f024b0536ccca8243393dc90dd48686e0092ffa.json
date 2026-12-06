@@ -1,0 +1,14 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\_config.yml",
+  "sha256" : "f128a1d73c92aaa21f911dff6f024b0536ccca8243393dc90dd48686e0092ffa",
+  "classes" : [ ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ {
+    "filePath" : "D:\\Project\\inventory_management\\_config.yml",
+    "format" : "YAML",
+    "key" : "theme",
+    "value" : "jekyll-theme-time-machine",
+    "category" : "GENERAL"
+  } ]
+}

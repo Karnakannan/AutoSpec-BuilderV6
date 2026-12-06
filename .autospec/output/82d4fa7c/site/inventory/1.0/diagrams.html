@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Architecture &amp; Data Flow Diagrams :: Inventory — AutoSpec Docs</title>
+    <meta name="generator" content="Antora 3.2.3">
+    <link rel="stylesheet" href="../../_/css/site.css">
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="../..">Inventory — AutoSpec Docs</a>
+      <button class="navbar-burger" aria-controls="topbar-nav" aria-expanded="false" aria-label="Toggle main menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#">Home</a>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a class="navbar-link" href="#">Products</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="#">Product A</a>
+            <a class="navbar-item" href="#">Product B</a>
+            <a class="navbar-item" href="#">Product C</a>
+          </div>
+        </div>
+        <div class="navbar-item has-dropdown is-hoverable">
+          <a class="navbar-link" href="#">Services</a>
+          <div class="navbar-dropdown">
+            <a class="navbar-item" href="#">Service A</a>
+            <a class="navbar-item" href="#">Service B</a>
+            <a class="navbar-item" href="#">Service C</a>
+          </div>
+        </div>
+        <div class="navbar-item">
+          <span class="control">
+            <a class="button is-primary" href="#">Download</a>
+          </span>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="inventory" data-version="1.0">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <button class="nav-menu-toggle" aria-label="Toggle expand/collapse all" style="display: none"></button>
+    <h3 class="title"><a href="index.html">Inventory Technical Specification</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="index.html">Overview</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="1">
+    <a class="nav-link" href="diagrams.html">Class &amp; Data Flow Diagrams</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="api-spec.html">REST API &amp; OpenAPI</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="configurations.html">Configurations &amp; Properties</a>
+  </li>
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="decompiled-jars.html">Decompiled JAR Libraries</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Inventory Technical Specification</span>
+    <span class="version">1.0</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <div class="title"><a href="index.html">Inventory Technical Specification</a></div>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="index.html">1.0</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="index.html">Inventory Technical Specification</a></li>
+    <li><a href="diagrams.html">Class &amp; Data Flow Diagrams</a></li>
+  </ul>
+</nav>
+<div class="edit-this-page"><a href="file:///D:/Project/AutoSpec-Builder-Project-v6/autospec-generator/.autospec/staging/antora-src-82d4fa7c/modules/ROOT/pages/diagrams.adoc">Edit this Page</a></div>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Architecture &amp; Data Flow Diagrams</h1>
+<div class="sect1">
+<h2 id="_full_class_diagram_mermaid"><a class="anchor" href="#_full_class_diagram_mermaid"></a>Full Class Diagram (Mermaid)</h2>
+<div class="sectionbody">
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-mermaid hljs" data-lang="mermaid">classDiagram
+    class FruitAndVegeCsvImporter {
+        &lt;&lt;SERVICE&gt;&gt;
+        +RESOURCE_LOCATION: String
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +parser: CsvParser
+        +read(): void
+        +getReader(): Reader
+        +insertData(): void
+    }
+    FruitAndVegeCsvImporter --&gt; FruitAndVegeRepository
+    class ProcessedFoodCsvImporter {
+        &lt;&lt;SERVICE&gt;&gt;
+        +RESOURCE_LOCATION: String
+        +processedFoodRepo: ProcessedFoodRepo
+        +parser: CsvParser
+        +rowProcessor: BeanListProcessor~ProcessedFood~
+        +read(): void
+        +getReader(): Reader
+        +insertData(): void
+    }
+    ProcessedFoodCsvImporter --&gt; ProcessedFoodRepo
+    class StationaryCsvImporter {
+        &lt;&lt;SERVICE&gt;&gt;
+        +RESOURCE_LOCATION: String
+        +stationaryRepository: StationaryRepository
+        +parser: CsvParser
+        +read(): void
+        +getReader(): Reader
+        +insertData(): void
+    }
+    StationaryCsvImporter --&gt; StationaryRepository
+    class LocalDateFormatter {
+        &lt;&lt;CLASS&gt;&gt;
+        +formatter: DateTimeFormatter
+        +execute(): LocalDate
+        +revert(): String
+    }
+    class InventoryManagementApplication {
+        &lt;&lt;CLASS&gt;&gt;
+        +main(): void
+    }
+    class FruitAndVegeMapper {
+        &lt;&lt;CLASS&gt;&gt;
+        +INSTANCE: FruitAndVegeMapper
+        +fruitAndVegeToFruitAndVegeDTO(): FruitAndVegeDTO
+        +fruitAndVegeDTOtoFruitAndVege(): FruitAndVege
+    }
+    class AssociationDto {
+        &lt;&lt;CLASS&gt;&gt;
+        +keyBarcode: String
+        +associatedBarcode: String
+    }
+    class FruitAndVegeDTO {
+        &lt;&lt;DTO&gt;&gt;
+        +id: Long
+        +Name: String
+        +barcode: String
+        +price: Double
+        +InStockQuantity: Integer
+    }
+    class FruitAndVegeListDTO {
+        &lt;&lt;DTO&gt;&gt;
+        +fruitAndVeges: List~FruitAndVege~
+    }
+    class OrderAnalysisDto {
+        &lt;&lt;CLASS&gt;&gt;
+        +startDate: LocalDate
+        +endDate: LocalDate
+        +totalItemQuantity: int
+        +totalItemAmount: int
+        +items: List~OrderedItem~
+        +addItem(): void
+        +addItems(): void
+        +removeItem(): void
+    }
+    class PurchaseOrderItemDto {
+        &lt;&lt;CLASS&gt;&gt;
+        +MemberNumber: String
+        +paymentType: PaymentType
+        +discountStrategy: DiscountStrategy
+        +items: Map~String,Integer~
+    }
+    PurchaseOrderItemDto --&gt; PaymentType
+    PurchaseOrderItemDto --&gt; DiscountStrategy
+    class RecommendItemDto {
+        &lt;&lt;CLASS&gt;&gt;
+        +memberId: Long
+        +itemBarcodes: List~String~
+    }
+    class SwaggerConfig {
+        &lt;&lt;CONFIG&gt;&gt;
+        +discoverers(): LinkDiscoverers
+        +api(): Docket
+        +metaData(): ApiInfo
+    }
+    class PurchaseOrderResourceAssembler {
+        &lt;&lt;COMPONENT&gt;&gt;
+        +toModel(): EntityModel~PurchaseOrder~
+        +toCollectionModel(): CollectionModel~EntityModel~PurchaseOrder~~
+    }
+    class ExceptionResponse {
+        &lt;&lt;DTO&gt;&gt;
+        +timestamp: Date
+        +message: String
+        +details: String
+        +status: HttpStatus
+        +errors: List~String~
+    }
+    class ResourceNotFoundException {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class RestResponseEntityExceptionHandler {
+        &lt;&lt;CLASS&gt;&gt;
+        +handleEntityNotFound(): ResponseEntity~Object~
+        +onConstraintValidationException(): ValidationErrorResponse
+        +handleTypeMismatch(): ResponseEntity~Object~
+        +handleHttpRequestMethodNotSupported(): ResponseEntity~Object~
+        +handleHttpMediaTypeNotSupported(): ResponseEntity~Object~
+        +handleAll(): ResponseEntity~Object~
+        +handleHttpMessageNotReadable(): ResponseEntity~Object~
+    }
+    class FruitAndVegeController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +fruitAndVegeService: FruitAndVegeService
+        +getAll(): List~FruitAndVege~
+        +getById(): ResponseEntity~FruitAndVegeDTO~
+        +getByName(): ResponseEntity~FruitAndVegeDTO~
+        +updateById(): Optional~FruitAndVege~
+        +createNewFruitAndVege(): FruitAndVegeDTO
+        +deleteFruitAndVege(): void
+    }
+    FruitAndVegeController --&gt; FruitAndVegeService
+    class ItemController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +itemService: ItemService
+        +getAllItems(): List~Object~
+    }
+    ItemController --&gt; ItemService
+    class MemberController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +memberService: MemberService
+        +createNewMember(): Member
+        +getAll(): List~Member~
+        +updateById(): Optional~Member~
+        +getById(): Optional~Member~
+        +deleteById(): void
+    }
+    MemberController --&gt; MemberService
+    class OrderedItemController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +orderedItemService: OrderedItemService
+        +analyzeOrdersByDate(): OrderAnalysisDto
+    }
+    OrderedItemController --&gt; OrderedItemService
+    class ProcessedFoodController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +processedFoodService: ProcessedFoodService
+        +getAll(): List~ProcessedFood~
+        +getByName(): ProcessedFood
+        +getById(): Optional~ProcessedFood~
+        +updateById(): Optional~ProcessedFood~
+        +createNewProcessedFood(): ProcessedFood
+        +deleteById(): void
+    }
+    ProcessedFoodController --&gt; ProcessedFoodService
+    class PurchaseOrderController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +purchaseOrderService: PurchaseOrderService
+        +assembler: PurchaseOrderResourceAssembler
+        +getAll(): List~PurchaseOrder~
+        +getById(): EntityModel~PurchaseOrder~
+        +save(): PurchaseOrder
+        +updatePurchaseOrderDetailsById(): Optional~PurchaseOrder~
+        +deleteById(): void
+    }
+    PurchaseOrderController --&gt; PurchaseOrderService
+    PurchaseOrderController --&gt; PurchaseOrderResourceAssembler
+    class RecommendationController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +recommendationService: RecommendationService
+        +recommend(): Item
+        +createAssociation(): ResponseEntity~String~
+    }
+    RecommendationController --&gt; RecommendationService
+    class StationaryController {
+        &lt;&lt;CONTROLLER&gt;&gt;
+        +BASE_URL: String
+        +stationaryService: StationaryService
+        +getAll(): List~Stationary~
+        +getById(): Optional~Stationary~
+        +getByName(): Stationary
+        +updateById(): Optional~Stationary~
+        +createNewStationary(): Stationary
+        +deleteById(): void
+    }
+    StationaryController --&gt; StationaryService
+    class FruitAndVege {
+        &lt;&lt;ENTITY&gt;&gt;
+    }
+    Item &lt;|-- FruitAndVege
+    class Item {
+        &lt;&lt;CLASS&gt;&gt;
+        +id: Long
+        +name: String
+        +barcode: String
+        +price: Double
+        +inStockQuantity: Integer
+        +getTotalPrice(): double
+    }
+    class OrderedFruitAndVegeItem {
+        &lt;&lt;ENTITY&gt;&gt;
+    }
+    OrderedItem &lt;|-- OrderedFruitAndVegeItem
+    class OrderedItem {
+        &lt;&lt;ENTITY&gt;&gt;
+        +id: Long
+        +name: String
+        +barcode: String
+        +price: Double
+        +quantity: Integer
+        +getTotalPrice(): double
+    }
+    class OrderedProcessedFoodItem {
+        &lt;&lt;ENTITY&gt;&gt;
+        +foodType: FoodType
+        +mfgDate: LocalDate
+        +expDate: LocalDate
+    }
+    OrderedItem &lt;|-- OrderedProcessedFoodItem
+    OrderedProcessedFoodItem --&gt; FoodType
+    class OrderedStationaryItem {
+        &lt;&lt;ENTITY&gt;&gt;
+    }
+    OrderedItem &lt;|-- OrderedStationaryItem
+    class ProcessedFood {
+        &lt;&lt;ENTITY&gt;&gt;
+        +foodType: FoodType
+        +mfgDate: LocalDate
+        +expDate: LocalDate
+    }
+    Item &lt;|-- ProcessedFood
+    ProcessedFood --&gt; FoodType
+    class Stationary {
+        &lt;&lt;ENTITY&gt;&gt;
+    }
+    Item &lt;|-- Stationary
+    class PurchaseOrder {
+        &lt;&lt;ENTITY&gt;&gt;
+        +id: Long
+        +dateCreated: LocalDate
+        +totalNumberOfItems: Integer
+        +memberNumber: String
+        +receiptNumber: String
+        +totalPrice: Float
+        +discountAmount: Float
+        +totalPriceAfterDiscount: Float
+        +setDateCreatedAndMemberNumber(): void
+        +countItems(): int
+        +getTotalPrice(): Float
+        +getTotalPriceAfterDiscount(): Float
+        +addItem(): void
+        +removeItem(): void
+    }
+    PurchaseOrder --&gt; PaymentType
+    PurchaseOrder --&gt; Member
+    class Member {
+        &lt;&lt;ENTITY&gt;&gt;
+        +id: Long
+        +memberNumber: String
+        +firstName: String
+        +lastName: String
+        +email: String
+        +phoneNumber: String
+        +purchaseOrders: List~PurchaseOrder~
+        +getName(): String
+        +setName(): void
+        +generateMemberNumber(): void
+        +addPurchaseOrder(): void
+        +removePurchaseOrder(): void
+    }
+    class DiscountStrategy {
+        &lt;&lt;ENUM&gt;&gt;
+        +NO
+        +HALF_OFF_ENTIRE
+        +QUARTER_OFF_ENTIRE
+    }
+    class FoodType {
+        &lt;&lt;ENUM&gt;&gt;
+        +VEGAN
+        +NONVEGAN
+    }
+    class PaymentType {
+        &lt;&lt;ENUM&gt;&gt;
+        +CASH
+        +CARD
+    }
+    class FruitAndVegeRepository {
+        &lt;&lt;CLASS&gt;&gt;
+        +existsByNameIgnoreCase(): boolean
+        +existsByNameContainingIgnoreCase(): boolean
+        +existsByBarcode(): boolean
+        +existsByBarcodeOrNameIgnoreCase(): boolean
+        +findByBarcodeOrNameIgnoreCase(): FruitAndVege
+        +findByNameIgnoreCase(): FruitAndVege
+        +findByBarcode(): FruitAndVege
+        +findAllByNameIgnoreCase(): List~FruitAndVege~
+    }
+    class ItemRepository {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class OrderedItemRepository {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class ProcessedFoodRepo {
+        &lt;&lt;CLASS&gt;&gt;
+        +existsByNameIgnoreCase(): boolean
+        +existsByBarcode(): boolean
+        +existsByBarcodeOrNameIgnoreCase(): boolean
+        +existsByNameContainingIgnoreCase(): boolean
+        +findByNameIgnoreCase(): ProcessedFood
+        +findByBarcodeOrNameIgnoreCase(): ProcessedFood
+        +findByBarcode(): ProcessedFood
+        +findAllByFoodType(): List~ProcessedFood~
+    }
+    class StationaryRepository {
+        &lt;&lt;CLASS&gt;&gt;
+        +existsById(): boolean
+        +existsByNameIgnoreCase(): boolean
+        +existsByNameContainingIgnoreCase(): boolean
+        +existsByBarcode(): boolean
+        +existsByBarcodeOrNameIgnoreCase(): boolean
+        +findByBarcode(): Stationary
+        +findByNameIgnoreCase(): Stationary
+        +findByBarcodeOrNameIgnoreCase(): Stationary
+    }
+    class PurchaseOrderRepository {
+        &lt;&lt;REPOSITORY&gt;&gt;
+        +existsByReceiptNumberIgnoreCase(): boolean
+        +existsByDateCreated(): boolean
+        +existsByMemberNumber(): boolean
+        +existsByMemberNumberNull(): boolean
+        +findById(): Optional~PurchaseOrder~
+        +findByReceiptNumberIgnoreCase(): PurchaseOrder
+        +findAllPurchaseOrderByMemberNumberContaining(): List~PurchaseOrder~
+        +findAllByReceiptNumberContaining(): List~PurchaseOrder~
+    }
+    class MemberRepository {
+        &lt;&lt;CLASS&gt;&gt;
+        +findByMemberNumberIgnoreCase(): Member
+        +findByFirstName(): Member
+        +findByPhoneNumber(): Optional~Member~
+        +findByFirstNameOrLastName(): Optional~Member~
+        +findAllByFirstNameIgnoreCase(): List~Member~
+        +findAllByFirstNameContainingIgnoreCase(): List~Member~
+        +existsById(): boolean
+        +existsByFirstNameIgnoreCase(): boolean
+    }
+    class Recommendation {
+        &lt;&lt;SERVICE&gt;&gt;
+        +associations: Map~String,String~
+        +getAssociatedBarcodeOf(): String
+        +setAssociationFor(): void
+    }
+    class RecommendationService {
+        &lt;&lt;CLASS&gt;&gt;
+        +getRecommendedFrom(): Item
+        +createAssociation(): void
+    }
+    class RecommendationServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +customerService: MemberService
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +dictionary: Recommendation
+        +getRecommendedFrom(): Item
+        +getProductListFromIdList(): List~Item~
+        +computeRecommendations(): Item
+        +createAssociation(): void
+    }
+    RecommendationService &lt;|.. RecommendationServiceImpl
+    RecommendationServiceImpl --&gt; MemberService
+    RecommendationServiceImpl --&gt; FruitAndVegeRepository
+    RecommendationServiceImpl --&gt; Recommendation
+    class PurchaseOrderService {
+        &lt;&lt;CLASS&gt;&gt;
+        +findAll(): List~PurchaseOrder~
+        +findAllByCreatedDate(): List~PurchaseOrder~
+        +findAllByDateCreatedBetween(): List~PurchaseOrder~
+        +findByReceiptNumberIgnoreCase(): PurchaseOrder
+        +findAllByReceiptNumberContaining(): List~PurchaseOrder~
+        +findAllPurchaseOrderByMemberNumberContaining(): List~PurchaseOrder~
+        +findAllByMemberNumber(): List~PurchaseOrder~
+        +findAllWithNoMemberNumber(): List~PurchaseOrder~
+    }
+    class PurchaseOrderServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +purchaseOrderRepository: PurchaseOrderRepository
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +stationaryRepository: StationaryRepository
+        +orderedItemService: OrderedItemRepository
+        +processedFoodRepository: ProcessedFoodRepo
+        +recommendationService: RecommendationService
+        +memberService: MemberService
+        +getPurchaseOrderById(): Optional~PurchaseOrder~
+        +getPurchaseOrderByReceiptNumberIgnoreCase(): PurchaseOrder
+        +getAllPurchaseOrderCreatedOn(): List~PurchaseOrder~
+        +getAllPurchaseOrderCreatedBetween(): List~PurchaseOrder~
+        +getAllPurchaseOrderByMemberNumbers(): List~PurchaseOrder~
+        +getAllPurchaseOrderWithNullMemberNumber(): List~PurchaseOrder~
+        +findAll(): List~PurchaseOrder~
+        +findById(): Optional~PurchaseOrder~
+    }
+    PurchaseOrderService &lt;|.. PurchaseOrderServiceImpl
+    PurchaseOrderServiceImpl --&gt; PurchaseOrderRepository
+    PurchaseOrderServiceImpl --&gt; FruitAndVegeRepository
+    PurchaseOrderServiceImpl --&gt; StationaryRepository
+    PurchaseOrderServiceImpl --&gt; OrderedItemRepository
+    PurchaseOrderServiceImpl --&gt; ProcessedFoodRepo
+    PurchaseOrderServiceImpl --&gt; RecommendationService
+    PurchaseOrderServiceImpl --&gt; MemberService
+    class MemberService {
+        &lt;&lt;CLASS&gt;&gt;
+        +findById(): Optional~Member~
+        +findAll(): List~Member~
+        +save(): Member
+        +findAllByFirstName(): List~Member~
+        +findByMemberNumber(): Member
+        +findAllByFirstNameContaining(): List~Member~
+        +updateById(): Optional~Member~
+        +deleteById(): void
+    }
+    class MemberServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +memberRepository: MemberRepository
+        +getMemberById(): Optional~Member~
+        +getMemberByFirstName(): List~Member~
+        +getMemberByFirstNameContaining(): List~Member~
+        +getMemberByMemberNumber(): Member
+        +save(): Member
+        +findById(): Optional~Member~
+        +findAll(): List~Member~
+        +findAllByFirstName(): List~Member~
+    }
+    MemberService &lt;|.. MemberServiceImpl
+    MemberServiceImpl --&gt; MemberRepository
+    class FruitAndVegeService {
+        &lt;&lt;CLASS&gt;&gt;
+        +createNewFruitAndVege(): FruitAndVegeDTO
+        +updateById(): Optional~FruitAndVege~
+        +saveAndReturnDTO(): FruitAndVegeDTO
+        +findAllInStock(): List~FruitAndVege~
+        +findById(): FruitAndVegeDTO
+        +findByName(): FruitAndVegeDTO
+        +findAll(): List~FruitAndVege~
+        +findAllByNameContaining(): List~FruitAndVege~
+    }
+    class FruitAndVegeServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +fruitAndVegeMapper: FruitAndVegeMapper
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +getFruitAndVegeDTOByNameIgnoreCase(): FruitAndVegeDTO
+        +getFruitAndVegeById(): Optional~FruitAndVege~
+        +getAllFruitAndVegeByNameIgnoreCase(): List~FruitAndVege~
+        +getAllStationaryByNameContainingIgnoreCase(): List~FruitAndVege~
+        +saveAndReturnDTO(): FruitAndVegeDTO
+        +createNewFruitAndVege(): FruitAndVegeDTO
+        +updateById(): Optional~FruitAndVege~
+        +findAll(): List~FruitAndVege~
+    }
+    FruitAndVegeService &lt;|.. FruitAndVegeServiceImpl
+    FruitAndVegeServiceImpl --&gt; FruitAndVegeMapper
+    FruitAndVegeServiceImpl --&gt; FruitAndVegeRepository
+    class ItemService {
+        &lt;&lt;CLASS&gt;&gt;
+        +findAll(): List~Object~
+        +findAllInStock(): List~Object~
+    }
+    class ItemServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +stationaryService: StationaryService
+        +processedFoodService: ProcessedFoodService
+        +fruitAndVegeService: FruitAndVegeService
+        +findAll(): List~Object~
+        +findAllInStock(): List~Object~
+        +getTotalInStockQuantity(): void
+    }
+    ItemService &lt;|.. ItemServiceImpl
+    ItemServiceImpl --&gt; StationaryService
+    ItemServiceImpl --&gt; ProcessedFoodService
+    ItemServiceImpl --&gt; FruitAndVegeService
+    class OrderedItemService {
+        &lt;&lt;CLASS&gt;&gt;
+        +save(): OrderedItem
+        +analyzeOrdersByDate(): OrderAnalysisDto
+    }
+    class OrderedItemServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +orderedItemRepository: OrderedItemRepository
+        +purchaseOrderService: PurchaseOrderService
+        +save(): OrderedItem
+        +analyzeOrdersByDate(): OrderAnalysisDto
+    }
+    OrderedItemService &lt;|.. OrderedItemServiceImpl
+    OrderedItemServiceImpl --&gt; OrderedItemRepository
+    OrderedItemServiceImpl --&gt; PurchaseOrderService
+    class OrderAnalysisForm {
+        &lt;&lt;CLASS&gt;&gt;
+        +startDate: LocalDate
+        +endDate: LocalDate
+        +getStartDate(): LocalDate
+        +getEndDate(): LocalDate
+        +setStartDate(): void
+        +setEndDate(): void
+    }
+    class ProcessedFoodService {
+        &lt;&lt;CLASS&gt;&gt;
+        +save(): ProcessedFood
+        +updateById(): Optional~ProcessedFood~
+        +findById(): Optional~ProcessedFood~
+        +findByName(): ProcessedFood
+        +findAllByName(): List~ProcessedFood~
+        +findAllByNameContaining(): List~ProcessedFood~
+        +findAll(): List~ProcessedFood~
+        +findAllInStock(): List~ProcessedFood~
+    }
+    class ProcessedFoodServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +processedFoodRepo: ProcessedFoodRepo
+        +getProcessedFood(): Optional~ProcessedFood~
+        +getProcessedFoodByNameIgnoreCase(): ProcessedFood
+        +getAllProcessedFoodByNameIgnoreCase(): List~ProcessedFood~
+        +getAllProcessedFoodByNameContainingIgnoreCase(): List~ProcessedFood~
+        +save(): ProcessedFood
+        +updateById(): Optional~ProcessedFood~
+        +findById(): Optional~ProcessedFood~
+        +findByName(): ProcessedFood
+    }
+    ProcessedFoodService &lt;|.. ProcessedFoodServiceImpl
+    ProcessedFoodServiceImpl --&gt; ProcessedFoodRepo
+    class StationaryService {
+        &lt;&lt;CLASS&gt;&gt;
+        +findAll(): List~Stationary~
+        +findAllByName(): List~Stationary~
+        +findAllByNameContaining(): List~Stationary~
+        +findAllInStock(): List~Stationary~
+        +findByName(): Stationary
+        +findById(): Optional~Stationary~
+        +save(): Stationary
+        +updateById(): Optional~Stationary~
+    }
+    class StationaryServiceImpl {
+        &lt;&lt;SERVICE&gt;&gt;
+        +stationaryRepository: StationaryRepository
+        +getStationaryById(): Optional~Stationary~
+        +getStationaryByNameIgnoreCase(): Stationary
+        +getAllStationaryByNameIgnoreCase(): List~Stationary~
+        +getAllStationaryByNameContainingIgnoreCase(): List~Stationary~
+        +existsById(): boolean
+        +save(): Stationary
+        +updateById(): Optional~Stationary~
+        +updateQty(): void
+    }
+    StationaryService &lt;|.. StationaryServiceImpl
+    StationaryServiceImpl --&gt; StationaryRepository
+    class UpdateProperty {
+        &lt;&lt;CLASS&gt;&gt;
+        +updateQty(): void
+        +updateName(): void
+        +updateBarcode(): void
+        +updatePrice(): void
+        +patchNullQty(): void
+    }
+    class OnCreate {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class OnCreateDateValidator {
+        &lt;&lt;CLASS&gt;&gt;
+        +initialize(): void
+        +isValid(): boolean
+    }
+    class OnUpdate {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class Severity {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class Info {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class Error {
+        &lt;&lt;CLASS&gt;&gt;
+    }
+    class ValidationErrorResponse {
+        &lt;&lt;DTO&gt;&gt;
+        +violations: List~Violation~
+    }
+    class Violation {
+        &lt;&lt;CLASS&gt;&gt;
+        +fieldName: String
+        +message: String
+    }
+    class InventoryManagementApplicationTests {
+        &lt;&lt;CLASS&gt;&gt;
+        +contextLoads(): void
+    }
+    class FruitAndVegeMapperTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +fruitAndVegeMapper: FruitAndVegeMapper
+        +fruitAndVegeToFruitAndVegeDTO(): void
+    }
+    FruitAndVegeMapperTest --&gt; FruitAndVegeMapper
+    class FruitAndVegeBootStrapITest {
+        &lt;&lt;CLASS&gt;&gt;
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +onApplicationEvent(): void
+    }
+    FruitAndVegeBootStrapITest --&gt; FruitAndVegeRepository
+    class FruitAndVegeControllerTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +NAME: String
+        +BARCODE: String
+        +ID: Long
+        +price: double
+        +objectMapper: ObjectMapper
+        +fruitAndVegeService: FruitAndVegeService
+        +controller: FruitAndVegeController
+        +fruitAndVegeController: FruitAndVegeController
+        +setUp(): void
+        +findAll(): void
+        +findByName(): void
+    }
+    FruitAndVegeControllerTest --&gt; FruitAndVegeService
+    FruitAndVegeControllerTest --&gt; FruitAndVegeController
+    class MemberControllerTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +controller: MemberController
+        +setUp(): void
+        +createNewMember(): void
+        +getAll(): void
+        +updateById(): void
+        +getById(): void
+        +deleteById(): void
+    }
+    MemberControllerTest --&gt; MemberController
+    class ProcessedFoodControllerTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +objectMapper: ObjectMapper
+        +processedFoodService: ProcessedFoodService
+        +controller: ProcessedFoodController
+        +mockMvc: MockMvc
+        +setUp(): void
+        +getAllByType_vegan(): void
+        +getAllByType_nonvegan(): void
+        +getById(): void
+        +createNewProcessedFood(): void
+        +deleteById(): void
+    }
+    ProcessedFoodControllerTest --&gt; ProcessedFoodService
+    ProcessedFoodControllerTest --&gt; ProcessedFoodController
+    class PurchaseOrderControllerTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: long
+        +service: PurchaseOrderServiceImpl
+        +purchaseOrderRepository: PurchaseOrderRepository
+        +controller: PurchaseOrderController
+        +setUp(): void
+        +getById(): void
+        +save(): void
+        +deleteById(): void
+    }
+    PurchaseOrderControllerTest --&gt; PurchaseOrderServiceImpl
+    PurchaseOrderControllerTest --&gt; PurchaseOrderRepository
+    PurchaseOrderControllerTest --&gt; PurchaseOrderController
+    class StationaryControllerTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +stationaryService: StationaryService
+        +controller: StationaryController
+        +mockMvc: MockMvc
+        +objectMapper: ObjectMapper
+        +setUp(): void
+        +getAllStationary(): void
+        +getByName(): void
+        +getByName_notFound(): void
+        +getById(): void
+        +getById_notFound(): void
+        +createNewStationary(): void
+        +deleteById(): void
+    }
+    StationaryControllerTest --&gt; StationaryService
+    StationaryControllerTest --&gt; StationaryController
+    class FruitAndVegeServiceImplTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: Long
+        +ID2: Long
+        +NAME: String
+        +NAME2: String
+        +BARCODE: String
+        +BARCODE2: String
+        +PRICE: double
+        +PRICE2: double
+        +setUp(): void
+        +createNewFruitAndVege(): void
+    }
+    FruitAndVegeServiceImplTest --&gt; FruitAndVegeService
+    FruitAndVegeServiceImplTest --&gt; FruitAndVegeMapper
+    FruitAndVegeServiceImplTest --&gt; FruitAndVegeRepository
+    class FruitAndVegeServiceTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: Long
+        +NAME: String
+        +fruitAndVegeService: FruitAndVegeService
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +setUp(): void
+        +findAll(): void
+    }
+    FruitAndVegeServiceTest --&gt; FruitAndVegeService
+    FruitAndVegeServiceTest --&gt; FruitAndVegeRepository
+    class ProcessedFoodServiceImplTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: Long
+        +ID2: Long
+        +NAME: String
+        +NAME2: String
+        +BARCODE: String
+        +BARCODE2: String
+        +PRICE: double
+        +PRICE2: double
+        +save(): void
+        +findAll(): void
+    }
+    ProcessedFoodServiceImplTest --&gt; FoodType
+    ProcessedFoodServiceImplTest --&gt; ProcessedFoodRepo
+    ProcessedFoodServiceImplTest --&gt; ProcessedFoodServiceImpl
+    class StationaryServiceImplTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: Long
+        +ID2: Long
+        +NAME: String
+        +NAME2: String
+        +BARCODE: String
+        +BARCODE2: String
+        +PRICE: double
+        +PRICE2: double
+        +findAll(): void
+        +save(): void
+    }
+    StationaryServiceImplTest --&gt; StationaryRepository
+    StationaryServiceImplTest --&gt; StationaryServiceImpl
+    class PurchaseOrderServiceImplTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: long
+        +purchaseOrderRepository: PurchaseOrderRepository
+        +stationaryRepository: StationaryRepository
+        +fruitAndVegeRepository: FruitAndVegeRepository
+        +orderedItemRepository: OrderedItemRepository
+        +purchaseOrderServiceImpl: PurchaseOrderServiceImpl
+        +mapGetItemsArgumentCaptor: ArgumentCaptor~Map~String,Integer~~
+        +integerArgumentCaptor: ArgumentCaptor~Integer~
+        +findAll(): void
+        +findById(): void
+        +deleteById_whenIdIdFound(): void
+        +deleteById_whenIdIsNotFoundThrowsNotFoundException(): void
+    }
+    PurchaseOrderServiceImplTest --&gt; PurchaseOrderRepository
+    PurchaseOrderServiceImplTest --&gt; StationaryRepository
+    PurchaseOrderServiceImplTest --&gt; FruitAndVegeRepository
+    PurchaseOrderServiceImplTest --&gt; OrderedItemRepository
+    PurchaseOrderServiceImplTest --&gt; PurchaseOrderServiceImpl
+    class MemberServiceImplTest {
+        &lt;&lt;CLASS&gt;&gt;
+        +ID: long
+        +memberRepository: MemberRepository
+        +memberServiceImpl: MemberServiceImpl
+        +findAll(): void
+        +findById(): void
+        +save(): void
+        +deleteById_whenIdIdFound(): void
+        +deleteById_whenIdIsNotFoundThrowsNotFoundException(): void
+    }
+    MemberServiceImplTest --&gt; MemberRepository
+    MemberServiceImplTest --&gt; MemberServiceImpl</code></pre>
+</div>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_comprehensive_data_flow_diagram_mermaid"><a class="anchor" href="#_comprehensive_data_flow_diagram_mermaid"></a>Comprehensive Data Flow Diagram (Mermaid)</h2>
+<div class="sectionbody">
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-mermaid hljs" data-lang="mermaid">flowchart LR
+    FruitAndVegeCsvImporter["FruitAndVegeCsvImporter"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    FruitAndVegeCsvImporter["FruitAndVegeCsvImporter"] --&gt;|uses| CsvParser["CsvParser"]
+    ProcessedFoodCsvImporter["ProcessedFoodCsvImporter"] --&gt;|uses| ProcessedFoodRepo["ProcessedFoodRepo"]
+    ProcessedFoodCsvImporter["ProcessedFoodCsvImporter"] --&gt;|uses| CsvParser["CsvParser"]
+    ProcessedFoodCsvImporter["ProcessedFoodCsvImporter"] --&gt;|uses| BeanListProcessor["BeanListProcessor"]
+    StationaryCsvImporter["StationaryCsvImporter"] --&gt;|uses| StationaryRepository["StationaryRepository"]
+    StationaryCsvImporter["StationaryCsvImporter"] --&gt;|uses| CsvParser["CsvParser"]
+    LocalDateFormatter["LocalDateFormatter"] --&gt;|uses| DateTimeFormatter["DateTimeFormatter"]
+    FruitAndVegeMapper["FruitAndVegeMapper"] --&gt;|uses| FruitAndVegeMapper["FruitAndVegeMapper"]
+    PurchaseOrderItemDto["PurchaseOrderItemDto"] --&gt;|uses| PaymentType["PaymentType"]
+    PurchaseOrderItemDto["PurchaseOrderItemDto"] --&gt;|uses| DiscountStrategy["DiscountStrategy"]
+    ExceptionResponse["ExceptionResponse"] --&gt;|uses| Date["Date"]
+    ExceptionResponse["ExceptionResponse"] --&gt;|uses| HttpStatus["HttpStatus"]
+    FruitAndVegeController["FruitAndVegeController"] --&gt;|uses| FruitAndVegeService["FruitAndVegeService"]
+    Client["Client"] --&gt;|GET /FruitAndVegeController.BASE_URL| FruitAndVegeController["FruitAndVegeController"]
+    Client["Client"] --&gt;|GET /FruitAndVegeController.BASE_URL/id| FruitAndVegeController["FruitAndVegeController"]
+    Client["Client"] --&gt;|GET /FruitAndVegeController.BASE_URL/name/name| FruitAndVegeController["FruitAndVegeController"]
+    Client["Client"] --&gt;|PATCH /FruitAndVegeController.BASE_URL/id| FruitAndVegeController["FruitAndVegeController"]
+    Client["Client"] --&gt;|POST /FruitAndVegeController.BASE_URL| FruitAndVegeController["FruitAndVegeController"]
+    Client["Client"] --&gt;|DELETE /FruitAndVegeController.BASE_URL/ID| FruitAndVegeController["FruitAndVegeController"]
+    ItemController["ItemController"] --&gt;|uses| ItemService["ItemService"]
+    Client["Client"] --&gt;|GET /ItemController.BASE_URL| ItemController["ItemController"]
+    MemberController["MemberController"] --&gt;|uses| MemberService["MemberService"]
+    Client["Client"] --&gt;|POST /MemberController.BASE_URL| MemberController["MemberController"]
+    Client["Client"] --&gt;|GET /MemberController.BASE_URL| MemberController["MemberController"]
+    Client["Client"] --&gt;|PATCH /MemberController.BASE_URL/id| MemberController["MemberController"]
+    Client["Client"] --&gt;|GET /MemberController.BASE_URL/id| MemberController["MemberController"]
+    Client["Client"] --&gt;|DELETE /MemberController.BASE_URL/ID| MemberController["MemberController"]
+    OrderedItemController["OrderedItemController"] --&gt;|uses| OrderedItemService["OrderedItemService"]
+    Client["Client"] --&gt;|GET /OrderedItemController.BASE_URL| OrderedItemController["OrderedItemController"]
+    ProcessedFoodController["ProcessedFoodController"] --&gt;|uses| ProcessedFoodService["ProcessedFoodService"]
+    Client["Client"] --&gt;|GET /ProcessedFoodController.BASE_URL| ProcessedFoodController["ProcessedFoodController"]
+    Client["Client"] --&gt;|GET /ProcessedFoodController.BASE_URL/name/name| ProcessedFoodController["ProcessedFoodController"]
+    Client["Client"] --&gt;|GET /ProcessedFoodController.BASE_URL/id| ProcessedFoodController["ProcessedFoodController"]
+    Client["Client"] --&gt;|PATCH /ProcessedFoodController.BASE_URL/id| ProcessedFoodController["ProcessedFoodController"]
+    Client["Client"] --&gt;|POST /ProcessedFoodController.BASE_URL| ProcessedFoodController["ProcessedFoodController"]
+    Client["Client"] --&gt;|DELETE /ProcessedFoodController.BASE_URL/ID| ProcessedFoodController["ProcessedFoodController"]
+    PurchaseOrderController["PurchaseOrderController"] --&gt;|uses| PurchaseOrderService["PurchaseOrderService"]
+    PurchaseOrderController["PurchaseOrderController"] --&gt;|uses| PurchaseOrderResourceAssembler["PurchaseOrderResourceAssembler"]
+    Client["Client"] --&gt;|GET /PurchaseOrderController.BASE_URL| PurchaseOrderController["PurchaseOrderController"]
+    Client["Client"] --&gt;|GET /PurchaseOrderController.BASE_URL/id| PurchaseOrderController["PurchaseOrderController"]
+    Client["Client"] --&gt;|POST /PurchaseOrderController.BASE_URL| PurchaseOrderController["PurchaseOrderController"]
+    Client["Client"] --&gt;|PATCH /PurchaseOrderController.BASE_URL/id| PurchaseOrderController["PurchaseOrderController"]
+    Client["Client"] --&gt;|DELETE /PurchaseOrderController.BASE_URL/id| PurchaseOrderController["PurchaseOrderController"]
+    RecommendationController["RecommendationController"] --&gt;|uses| RecommendationService["RecommendationService"]
+    Client["Client"] --&gt;|POST /RecommendationController.BASE_URL| RecommendationController["RecommendationController"]
+    Client["Client"] --&gt;|POST /RecommendationController.BASE_URL/associate| RecommendationController["RecommendationController"]
+    StationaryController["StationaryController"] --&gt;|uses| StationaryService["StationaryService"]
+    Client["Client"] --&gt;|GET /StationaryController.BASE_URL| StationaryController["StationaryController"]
+    Client["Client"] --&gt;|GET /StationaryController.BASE_URL/id| StationaryController["StationaryController"]
+    Client["Client"] --&gt;|GET /StationaryController.BASE_URL/name/name| StationaryController["StationaryController"]
+    Client["Client"] --&gt;|PATCH /StationaryController.BASE_URL/id| StationaryController["StationaryController"]
+    Client["Client"] --&gt;|POST /StationaryController.BASE_URL| StationaryController["StationaryController"]
+    Client["Client"] --&gt;|DELETE /StationaryController.BASE_URL/id| StationaryController["StationaryController"]
+    OrderedProcessedFoodItem["OrderedProcessedFoodItem"] --&gt;|uses| FoodType["FoodType"]
+    ProcessedFood["ProcessedFood"] --&gt;|uses| FoodType["FoodType"]
+    PurchaseOrder["PurchaseOrder"] --&gt;|uses| PaymentType["PaymentType"]
+    PurchaseOrder["PurchaseOrder"] --&gt;|uses| Member["Member"]
+    RecommendationServiceImpl["RecommendationServiceImpl"] --&gt;|uses| MemberService["MemberService"]
+    RecommendationServiceImpl["RecommendationServiceImpl"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    RecommendationServiceImpl["RecommendationServiceImpl"] --&gt;|uses| Recommendation["Recommendation"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| PurchaseOrderRepository["PurchaseOrderRepository"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| StationaryRepository["StationaryRepository"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| OrderedItemRepository["OrderedItemRepository"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| ProcessedFoodRepo["ProcessedFoodRepo"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| RecommendationService["RecommendationService"]
+    PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"] --&gt;|uses| MemberService["MemberService"]
+    MemberServiceImpl["MemberServiceImpl"] --&gt;|uses| MemberRepository["MemberRepository"]
+    FruitAndVegeServiceImpl["FruitAndVegeServiceImpl"] --&gt;|uses| FruitAndVegeMapper["FruitAndVegeMapper"]
+    FruitAndVegeServiceImpl["FruitAndVegeServiceImpl"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    ItemServiceImpl["ItemServiceImpl"] --&gt;|uses| StationaryService["StationaryService"]
+    ItemServiceImpl["ItemServiceImpl"] --&gt;|uses| ProcessedFoodService["ProcessedFoodService"]
+    ItemServiceImpl["ItemServiceImpl"] --&gt;|uses| FruitAndVegeService["FruitAndVegeService"]
+    OrderedItemServiceImpl["OrderedItemServiceImpl"] --&gt;|uses| OrderedItemRepository["OrderedItemRepository"]
+    OrderedItemServiceImpl["OrderedItemServiceImpl"] --&gt;|uses| PurchaseOrderService["PurchaseOrderService"]
+    ProcessedFoodServiceImpl["ProcessedFoodServiceImpl"] --&gt;|uses| ProcessedFoodRepo["ProcessedFoodRepo"]
+    StationaryServiceImpl["StationaryServiceImpl"] --&gt;|uses| StationaryRepository["StationaryRepository"]
+    Application["Application"] --&gt;|spring.datasource.platform| Database_h2_["Database[h2]"]
+    Application["Application"] --&gt;|spring.datasource.url| Database_jdbc_mysql___localhost_3306_kasperin_dev_["Database[jdbc:mysql://localhost:3306/kasperin_dev]"]
+    Application["Application"] --&gt;|spring.datasource.username| Database_dev_user_["Database[dev_user]"]
+    Application["Application"] --&gt;|spring.datasource.password| Database________["Database[******]"]
+    Application["Application"] --&gt;|spring.datasource.platform| Database_mysql_["Database[mysql]"]
+    Application["Application"] --&gt;|spring.datasource.url| Database_jdbc_mysql___localhost_3306_kasperin_____["Database[jdbc:mysql://localhost:3306/kasperin_...]"]
+    Application["Application"] --&gt;|spring.datasource.username| Database_kasperin_prod_user_["Database[kasperin_prod_user]"]
+    FruitAndVegeMapperTest["FruitAndVegeMapperTest"] --&gt;|uses| FruitAndVegeMapper["FruitAndVegeMapper"]
+    FruitAndVegeBootStrapITest["FruitAndVegeBootStrapITest"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    FruitAndVegeControllerTest["FruitAndVegeControllerTest"] --&gt;|uses| ObjectMapper["ObjectMapper"]
+    FruitAndVegeControllerTest["FruitAndVegeControllerTest"] --&gt;|uses| FruitAndVegeService["FruitAndVegeService"]
+    FruitAndVegeControllerTest["FruitAndVegeControllerTest"] --&gt;|uses| FruitAndVegeController["FruitAndVegeController"]
+    FruitAndVegeControllerTest["FruitAndVegeControllerTest"] --&gt;|uses| MockMvc["MockMvc"]
+    MemberControllerTest["MemberControllerTest"] --&gt;|uses| MemberController["MemberController"]
+    ProcessedFoodControllerTest["ProcessedFoodControllerTest"] --&gt;|uses| ObjectMapper["ObjectMapper"]
+    ProcessedFoodControllerTest["ProcessedFoodControllerTest"] --&gt;|uses| ProcessedFoodService["ProcessedFoodService"]
+    ProcessedFoodControllerTest["ProcessedFoodControllerTest"] --&gt;|uses| ProcessedFoodController["ProcessedFoodController"]
+    ProcessedFoodControllerTest["ProcessedFoodControllerTest"] --&gt;|uses| MockMvc["MockMvc"]
+    PurchaseOrderControllerTest["PurchaseOrderControllerTest"] --&gt;|uses| PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"]
+    PurchaseOrderControllerTest["PurchaseOrderControllerTest"] --&gt;|uses| PurchaseOrderRepository["PurchaseOrderRepository"]
+    PurchaseOrderControllerTest["PurchaseOrderControllerTest"] --&gt;|uses| PurchaseOrderController["PurchaseOrderController"]
+    StationaryControllerTest["StationaryControllerTest"] --&gt;|uses| StationaryService["StationaryService"]
+    StationaryControllerTest["StationaryControllerTest"] --&gt;|uses| StationaryController["StationaryController"]
+    StationaryControllerTest["StationaryControllerTest"] --&gt;|uses| MockMvc["MockMvc"]
+    StationaryControllerTest["StationaryControllerTest"] --&gt;|uses| ObjectMapper["ObjectMapper"]
+    FruitAndVegeServiceImplTest["FruitAndVegeServiceImplTest"] --&gt;|uses| FruitAndVegeService["FruitAndVegeService"]
+    FruitAndVegeServiceImplTest["FruitAndVegeServiceImplTest"] --&gt;|uses| FruitAndVegeMapper["FruitAndVegeMapper"]
+    FruitAndVegeServiceImplTest["FruitAndVegeServiceImplTest"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    FruitAndVegeServiceTest["FruitAndVegeServiceTest"] --&gt;|uses| FruitAndVegeService["FruitAndVegeService"]
+    FruitAndVegeServiceTest["FruitAndVegeServiceTest"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    ProcessedFoodServiceImplTest["ProcessedFoodServiceImplTest"] --&gt;|uses| FoodType["FoodType"]
+    ProcessedFoodServiceImplTest["ProcessedFoodServiceImplTest"] --&gt;|uses| ProcessedFoodRepo["ProcessedFoodRepo"]
+    ProcessedFoodServiceImplTest["ProcessedFoodServiceImplTest"] --&gt;|uses| ProcessedFoodServiceImpl["ProcessedFoodServiceImpl"]
+    StationaryServiceImplTest["StationaryServiceImplTest"] --&gt;|uses| StationaryRepository["StationaryRepository"]
+    StationaryServiceImplTest["StationaryServiceImplTest"] --&gt;|uses| StationaryServiceImpl["StationaryServiceImpl"]
+    PurchaseOrderServiceImplTest["PurchaseOrderServiceImplTest"] --&gt;|uses| PurchaseOrderRepository["PurchaseOrderRepository"]
+    PurchaseOrderServiceImplTest["PurchaseOrderServiceImplTest"] --&gt;|uses| StationaryRepository["StationaryRepository"]
+    PurchaseOrderServiceImplTest["PurchaseOrderServiceImplTest"] --&gt;|uses| FruitAndVegeRepository["FruitAndVegeRepository"]
+    PurchaseOrderServiceImplTest["PurchaseOrderServiceImplTest"] --&gt;|uses| OrderedItemRepository["OrderedItemRepository"]
+    PurchaseOrderServiceImplTest["PurchaseOrderServiceImplTest"] --&gt;|uses| PurchaseOrderServiceImpl["PurchaseOrderServiceImpl"]
+    PurchaseOrderServiceImplTest["PurchaseOrderServiceImplTest"] --&gt;|uses| ArgumentCaptor["ArgumentCaptor"]
+    MemberServiceImplTest["MemberServiceImplTest"] --&gt;|uses| MemberRepository["MemberRepository"]
+    MemberServiceImplTest["MemberServiceImplTest"] --&gt;|uses| MemberServiceImpl["MemberServiceImpl"]</code></pre>
+</div>
+</div>
+</div>
+</div>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <p>This page was built using the Antora default UI.</p>
+  <p>The source code for this UI is licensed under the terms of the MPL-2.0 license.</p>
+</footer>
+<script id="site-script" src="../../_/js/site.js" data-ui-root-path="../../_"></script>
+<script async src="../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>

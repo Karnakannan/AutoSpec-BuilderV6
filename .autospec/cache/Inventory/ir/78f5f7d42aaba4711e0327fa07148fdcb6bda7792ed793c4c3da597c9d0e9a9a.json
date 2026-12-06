@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\FruitAndVege.java",
+  "sha256" : "78f5f7d42aaba4711e0327fa07148fdcb6bda7792ed793c4c3da597c9d0e9a9a",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.Items",
+    "className" : "FruitAndVege",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : "Item",
+    "interfaces" : [ ],
+    "annotations" : [ "EqualsAndHashCode", "Data", "Entity", "NoArgsConstructor" ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\FruitAndVege.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.Items.FruitAndVege"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

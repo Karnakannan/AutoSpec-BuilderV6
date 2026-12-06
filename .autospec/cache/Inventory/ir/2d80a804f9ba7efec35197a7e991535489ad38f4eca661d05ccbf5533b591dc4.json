@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\CSV\\FruitAndVegeCsvImporter.java",
+  "sha256" : "2d80a804f9ba7efec35197a7e991535489ad38f4eca661d05ccbf5533b591dc4",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.CSV",
+    "className" : "FruitAndVegeCsvImporter",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Slf4j", "ConditionalOnResource", "Service" ],
+    "fields" : [ "RESOURCE_LOCATION: String", "fruitAndVegeRepository: FruitAndVegeRepository", "parser: CsvParser" ],
+    "methods" : [ "read(): void", "getReader(): Reader", "insertData(): void" ],
+    "associations" : [ "FruitAndVegeRepository", "CsvParser" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\CSV\\FruitAndVegeCsvImporter.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.CSV.FruitAndVegeCsvImporter"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeCsvImporter",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeCsvImporter",
+    "target" : "CsvParser",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

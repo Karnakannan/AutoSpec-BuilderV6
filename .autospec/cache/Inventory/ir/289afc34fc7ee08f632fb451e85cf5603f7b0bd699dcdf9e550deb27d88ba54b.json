@@ -1,0 +1,141 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\StationaryController.java",
+  "sha256" : "289afc34fc7ee08f632fb451e85cf5603f7b0bd699dcdf9e550deb27d88ba54b",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "StationaryController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Api", "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "stationaryService: StationaryService" ],
+    "methods" : [ "getAll(): List<Stationary>", "getById(): Optional<Stationary>", "getByName(): Stationary", "updateById(): Optional<Stationary>", "createNewStationary(): Stationary", "deleteById(): void" ],
+    "associations" : [ "StationaryService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\StationaryController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.StationaryController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "GET",
+    "path" : "/StationaryController.BASE_URL",
+    "controllerClass" : "StationaryController",
+    "methodName" : "getAll",
+    "summary" : "StationaryController.getAll",
+    "requestBodyType" : null,
+    "responseType" : "List<Stationary>",
+    "parameters" : [ {
+      "name" : "all",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    }, {
+      "name" : "name",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/StationaryController.BASE_URL/id",
+    "controllerClass" : "StationaryController",
+    "methodName" : "getById",
+    "summary" : "StationaryController.getById",
+    "requestBodyType" : null,
+    "responseType" : "Optional<Stationary>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/StationaryController.BASE_URL/name/name",
+    "controllerClass" : "StationaryController",
+    "methodName" : "getByName",
+    "summary" : "StationaryController.getByName",
+    "requestBodyType" : null,
+    "responseType" : "Stationary",
+    "parameters" : [ {
+      "name" : "name",
+      "in" : "path",
+      "type" : "String",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "PATCH",
+    "path" : "/StationaryController.BASE_URL/id",
+    "controllerClass" : "StationaryController",
+    "methodName" : "updateById",
+    "summary" : "StationaryController.updateById",
+    "requestBodyType" : "Stationary",
+    "responseType" : "Optional<Stationary>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "POST",
+    "path" : "/StationaryController.BASE_URL",
+    "controllerClass" : "StationaryController",
+    "methodName" : "createNewStationary",
+    "summary" : "StationaryController.createNewStationary",
+    "requestBodyType" : "Stationary",
+    "responseType" : "Stationary",
+    "parameters" : [ ]
+  }, {
+    "httpMethod" : "DELETE",
+    "path" : "/StationaryController.BASE_URL/id",
+    "controllerClass" : "StationaryController",
+    "methodName" : "deleteById",
+    "summary" : "StationaryController.deleteById",
+    "requestBodyType" : null,
+    "responseType" : "void",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "StationaryController",
+    "target" : "StationaryService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "StationaryController",
+    "label" : "GET /StationaryController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "StationaryController",
+    "label" : "GET /StationaryController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "StationaryController",
+    "label" : "GET /StationaryController.BASE_URL/name/name",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "StationaryController",
+    "label" : "PATCH /StationaryController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "StationaryController",
+    "label" : "POST /StationaryController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "StationaryController",
+    "label" : "DELETE /StationaryController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\OrderedStationaryItem.java",
+  "sha256" : "9cd92cb775920e9490b373626126b6cee6b2c418c47731852db31965ffaa9296",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.Items",
+    "className" : "OrderedStationaryItem",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : "OrderedItem",
+    "interfaces" : [ ],
+    "annotations" : [ "EqualsAndHashCode", "SuppressWarnings", "Data", "Entity", "NoArgsConstructor", "PrimaryKeyJoinColumn" ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\OrderedStationaryItem.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.Items.OrderedStationaryItem"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

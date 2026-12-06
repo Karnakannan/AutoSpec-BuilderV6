@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\bootstrap\\FruitAndVegeBootStrapITest.java",
+  "sha256" : "f9aacb106e843d4802eecfc46cdf41a63ec216a038eae538bedc507ef564c178",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.bootstrap",
+    "className" : "FruitAndVegeBootStrapITest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "SpringBootTest" ],
+    "fields" : [ "fruitAndVegeRepository: FruitAndVegeRepository" ],
+    "methods" : [ "onApplicationEvent(): void" ],
+    "associations" : [ "FruitAndVegeRepository" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\bootstrap\\FruitAndVegeBootStrapITest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.bootstrap.FruitAndVegeBootStrapITest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeBootStrapITest",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

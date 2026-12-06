@@ -1,0 +1,122 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\PurchaseOrderController.java",
+  "sha256" : "e1de2720daeb664a0c1fa3b137fbdbc5ed7d658e6441c8d774a5f5e75c309c51",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "PurchaseOrderController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Slf4j", "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "purchaseOrderService: PurchaseOrderService", "assembler: PurchaseOrderResourceAssembler" ],
+    "methods" : [ "getAll(): List<PurchaseOrder>", "getById(): EntityModel<PurchaseOrder>", "save(): PurchaseOrder", "updatePurchaseOrderDetailsById(): Optional<PurchaseOrder>", "deleteById(): void" ],
+    "associations" : [ "PurchaseOrderService", "PurchaseOrderResourceAssembler" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\PurchaseOrderController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.PurchaseOrderController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "GET",
+    "path" : "/PurchaseOrderController.BASE_URL",
+    "controllerClass" : "PurchaseOrderController",
+    "methodName" : "getAll",
+    "summary" : "PurchaseOrderController.getAll",
+    "requestBodyType" : null,
+    "responseType" : "List<PurchaseOrder>",
+    "parameters" : [ {
+      "name" : "input",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/PurchaseOrderController.BASE_URL/id",
+    "controllerClass" : "PurchaseOrderController",
+    "methodName" : "getById",
+    "summary" : "PurchaseOrderController.getById",
+    "requestBodyType" : null,
+    "responseType" : "EntityModel<PurchaseOrder>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "POST",
+    "path" : "/PurchaseOrderController.BASE_URL",
+    "controllerClass" : "PurchaseOrderController",
+    "methodName" : "save",
+    "summary" : "PurchaseOrderController.save",
+    "requestBodyType" : "PurchaseOrderItemDto",
+    "responseType" : "PurchaseOrder",
+    "parameters" : [ ]
+  }, {
+    "httpMethod" : "PATCH",
+    "path" : "/PurchaseOrderController.BASE_URL/id",
+    "controllerClass" : "PurchaseOrderController",
+    "methodName" : "updatePurchaseOrderDetailsById",
+    "summary" : "PurchaseOrderController.updatePurchaseOrderDetailsById",
+    "requestBodyType" : "PurchaseOrder",
+    "responseType" : "Optional<PurchaseOrder>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "DELETE",
+    "path" : "/PurchaseOrderController.BASE_URL/id",
+    "controllerClass" : "PurchaseOrderController",
+    "methodName" : "deleteById",
+    "summary" : "PurchaseOrderController.deleteById",
+    "requestBodyType" : null,
+    "responseType" : "void",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "PurchaseOrderController",
+    "target" : "PurchaseOrderService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderController",
+    "target" : "PurchaseOrderResourceAssembler",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "PurchaseOrderController",
+    "label" : "GET /PurchaseOrderController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "PurchaseOrderController",
+    "label" : "GET /PurchaseOrderController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "PurchaseOrderController",
+    "label" : "POST /PurchaseOrderController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "PurchaseOrderController",
+    "label" : "PATCH /PurchaseOrderController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "PurchaseOrderController",
+    "label" : "DELETE /PurchaseOrderController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,196 @@
+2026-12-06 19:18:52.794 INFO  [main] com.autospec.AutoSpecApplication - Starting AutoSpecApplication using Java 17.0.11 with PID 6360 (D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\target\classes started by Thinker in D:\Project\AutoSpec-Builder-Project-v6\autospec-generator)
+2026-12-06 19:18:52.799 DEBUG [main] com.autospec.AutoSpecApplication - Running with Spring Boot v3.3.5, Spring v6.1.14
+2026-12-06 19:18:52.802 INFO  [main] com.autospec.AutoSpecApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-06 19:18:57.143 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-06 19:18:57.176 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-06 19:18:57.177 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-06 19:18:57.398 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-06 19:18:57.399 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4446 ms
+2026-12-06 19:18:58.150 INFO  [main] c.a.config.AntoraBootstrapConfig - Extracted bundled Antora UI bundle to D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\ui-bundle.zip
+2026-12-06 19:18:58.155 INFO  [main] c.a.config.AntoraBootstrapConfig - Extracting bundled Antora runtime from JAR into D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime...
+2026-12-06 19:18:58.240 ERROR [main] c.a.config.AntoraBootstrapConfig - Failed to extract bundled Antora runtime: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+java.nio.file.NoSuchFileException: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.createDirectory(WindowsFileSystemProvider.java:521)
+	at java.base/java.nio.file.Files.createDirectory(Files.java:700)
+	at java.base/java.nio.file.Files.createAndCheckIsDirectory(Files.java:807)
+	at java.base/java.nio.file.Files.createDirectories(Files.java:793)
+	at com.autospec.config.AntoraBootstrapConfig.extractBundledRuntimeIfPresent(AntoraBootstrapConfig.java:97)
+	at com.autospec.config.AntoraBootstrapConfig.initializeWorkspace(AntoraBootstrapConfig.java:53)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:401)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:219)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:422)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1798)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:971)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.autospec.AutoSpecApplication.main(AutoSpecApplication.java:13)
+2026-12-06 19:18:58.250 INFO  [main] c.a.config.AntoraBootstrapConfig - Antora runtime not found locally or in JAR bundle. Scheduling automatic download...
+2026-12-06 19:18:58.253 INFO  [antora-auto-installer] c.a.config.AntoraBootstrapConfig - Extracting bundled Antora runtime from JAR into D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime...
+2026-12-06 19:18:58.325 ERROR [antora-auto-installer] c.a.config.AntoraBootstrapConfig - Failed to extract bundled Antora runtime: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+java.nio.file.NoSuchFileException: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.createDirectory(WindowsFileSystemProvider.java:521)
+	at java.base/java.nio.file.Files.createDirectory(Files.java:700)
+	at java.base/java.nio.file.Files.createAndCheckIsDirectory(Files.java:807)
+	at java.base/java.nio.file.Files.createDirectories(Files.java:793)
+	at com.autospec.config.AntoraBootstrapConfig.extractBundledRuntimeIfPresent(AntoraBootstrapConfig.java:97)
+	at com.autospec.config.AntoraBootstrapConfig.ensureAntoraInstalled(AntoraBootstrapConfig.java:148)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-12-06 19:18:58.865 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-06 19:18:59.918 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-12-06 19:19:00.363 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 19:19:00.416 INFO  [main] com.autospec.AutoSpecApplication - Started AutoSpecApplication in 9.115 seconds (process running for 10.374)
+2026-12-06 19:19:00.710 INFO  [main] c.autospec.config.AutoSpecCliRunner - AutoSpec Generator running in Web Dashboard mode. Output directory: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\output
+2026-12-06 19:19:12.711 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cli npm v11.12.1 does not support Node.js v20.0.0. This version of npm supports the following node versions: `^20.17.0 || >=22.9.0`. You can find the latest version at https://nodejs.org/.
+2026-12-06 19:19:23.184 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] Wrote to D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\package.json:
+2026-12-06 19:19:23.185 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] 
+2026-12-06 19:19:23.185 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] {
+2026-12-06 19:19:23.185 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "name": "antora-runtime",
+2026-12-06 19:19:23.185 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "version": "1.0.0",
+2026-12-06 19:19:23.186 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "description": "",
+2026-12-06 19:19:23.186 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "main": "index.js",
+2026-12-06 19:19:23.187 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "devDependencies": {},
+2026-12-06 19:19:23.187 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "scripts": {
+2026-12-06 19:19:23.187 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]     "test": "echo \"Error: no test specified\" && exit 1"
+2026-12-06 19:19:23.187 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   },
+2026-12-06 19:19:23.188 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "keywords": [],
+2026-12-06 19:19:23.188 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "author": "",
+2026-12-06 19:19:23.189 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "license": "ISC",
+2026-12-06 19:19:23.189 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup]   "type": "commonjs"
+2026-12-06 19:19:23.189 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] }
+2026-12-06 19:19:23.189 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] 
+2026-12-06 19:19:23.190 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] 
+2026-12-06 19:19:26.589 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cli npm v11.12.1 does not support Node.js v20.0.0. This version of npm supports the following node versions: `^20.17.0 || >=22.9.0`. You can find the latest version at https://nodejs.org/.
+2026-12-06 19:19:59.849 INFO  [main] com.autospec.AutoSpecApplication - Starting AutoSpecApplication using Java 17.0.11 with PID 3576 (D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\target\classes started by Thinker in D:\Project\AutoSpec-Builder-Project-v6\autospec-generator)
+2026-12-06 19:19:59.855 DEBUG [main] com.autospec.AutoSpecApplication - Running with Spring Boot v3.3.5, Spring v6.1.14
+2026-12-06 19:19:59.857 INFO  [main] com.autospec.AutoSpecApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-06 19:20:04.261 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-06 19:20:04.290 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-06 19:20:04.291 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-06 19:20:04.502 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-06 19:20:04.504 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4503 ms
+2026-12-06 19:20:05.019 INFO  [main] c.a.config.AntoraBootstrapConfig - Extracting bundled Antora runtime from JAR into D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime...
+2026-12-06 19:20:05.119 ERROR [main] c.a.config.AntoraBootstrapConfig - Failed to extract bundled Antora runtime: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+java.nio.file.NoSuchFileException: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.createDirectory(WindowsFileSystemProvider.java:521)
+	at java.base/java.nio.file.Files.createDirectory(Files.java:700)
+	at java.base/java.nio.file.Files.createAndCheckIsDirectory(Files.java:807)
+	at java.base/java.nio.file.Files.createDirectories(Files.java:793)
+	at com.autospec.config.AntoraBootstrapConfig.extractBundledRuntimeIfPresent(AntoraBootstrapConfig.java:97)
+	at com.autospec.config.AntoraBootstrapConfig.initializeWorkspace(AntoraBootstrapConfig.java:53)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMethod.invoke(InitDestroyAnnotationBeanPostProcessor.java:457)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor$LifecycleMetadata.invokeInitMethods(InitDestroyAnnotationBeanPostProcessor.java:401)
+	at org.springframework.beans.factory.annotation.InitDestroyAnnotationBeanPostProcessor.postProcessBeforeInitialization(InitDestroyAnnotationBeanPostProcessor.java:219)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.applyBeanPostProcessorsBeforeInitialization(AbstractAutowireCapableBeanFactory.java:422)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1798)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:335)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:971)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:625)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:335)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1363)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1352)
+	at com.autospec.AutoSpecApplication.main(AutoSpecApplication.java:13)
+2026-12-06 19:20:05.134 INFO  [main] c.a.config.AntoraBootstrapConfig - Antora runtime not found locally or in JAR bundle. Scheduling automatic download...
+2026-12-06 19:20:05.142 INFO  [antora-auto-installer] c.a.config.AntoraBootstrapConfig - Extracting bundled Antora runtime from JAR into D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime...
+2026-12-06 19:20:05.213 ERROR [antora-auto-installer] c.a.config.AntoraBootstrapConfig - Failed to extract bundled Antora runtime: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+java.nio.file.NoSuchFileException: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\expand-path-helper
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103)
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108)
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.createDirectory(WindowsFileSystemProvider.java:521)
+	at java.base/java.nio.file.Files.createDirectory(Files.java:700)
+	at java.base/java.nio.file.Files.createAndCheckIsDirectory(Files.java:807)
+	at java.base/java.nio.file.Files.createDirectories(Files.java:793)
+	at com.autospec.config.AntoraBootstrapConfig.extractBundledRuntimeIfPresent(AntoraBootstrapConfig.java:97)
+	at com.autospec.config.AntoraBootstrapConfig.ensureAntoraInstalled(AntoraBootstrapConfig.java:148)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-12-06 19:20:05.877 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-06 19:20:07.150 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-12-06 19:20:07.557 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 19:20:07.610 INFO  [main] com.autospec.AutoSpecApplication - Started AutoSpecApplication in 9.189 seconds (process running for 10.361)
+2026-12-06 19:20:07.769 INFO  [main] c.autospec.config.AutoSpecCliRunner - AutoSpec Generator running in Web Dashboard mode. Output directory: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\output
+2026-12-06 19:20:09.248 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cli npm v11.12.1 does not support Node.js v20.0.0. This version of npm supports the following node versions: `^20.17.0 || >=22.9.0`. You can find the latest version at https://nodejs.org/.
+2026-12-06 19:20:29.143 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup Failed to remove some directories [
+2026-12-06 19:20:29.144 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup   [
+2026-12-06 19:20:29.145 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup     'D:\\Project\\AutoSpec-Builder-Project-v6\\autospec-generator\\.autospec\\antora-runtime\\node_modules\\@iarna',
+2026-12-06 19:20:29.145 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup     [Error: EPERM: operation not permitted, rmdir 'D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@iarna'] {
+2026-12-06 19:20:29.145 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup       errno: -4048,
+2026-12-06 19:20:29.145 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup       code: 'EPERM',
+2026-12-06 19:20:29.146 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup       syscall: 'rmdir',
+2026-12-06 19:20:29.146 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup       path: 'D:\\Project\\AutoSpec-Builder-Project-v6\\autospec-generator\\.autospec\\antora-runtime\\node_modules\\@iarna'
+2026-12-06 19:20:29.146 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup     }
+2026-12-06 19:20:29.146 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup   ]
+2026-12-06 19:20:29.146 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm warn cleanup ]
+2026-12-06 19:20:29.178 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm error code ENOTDIR
+2026-12-06 19:20:29.179 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm error syscall mkdir
+2026-12-06 19:20:29.179 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm error path D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora
+2026-12-06 19:20:29.179 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm error errno -4052
+2026-12-06 19:20:29.183 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm error ENOTDIR: not a directory, mkdir 'D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora'
+2026-12-06 19:20:29.192 TRACE [antora-auto-installer] c.a.config.AntoraBootstrapConfig - [antora-setup] npm error A complete log of this run can be found in: C:\Users\Thinker\AppData\Local\npm-cache\_logs\2026-12-06T11_20_09_108Z-debug-0.log
+2026-12-06 19:20:29.269 WARN  [antora-auto-installer] c.a.config.AntoraBootstrapConfig - Antora installation exited with code -4052. Ensure Node.js & npm are on PATH or bundle antora-runtime.zip.
+2026-12-06 19:28:07.058 INFO  [main] com.autospec.AutoSpecApplication - Starting AutoSpecApplication using Java 17.0.11 with PID 13344 (D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\target\classes started by Thinker in D:\Project\AutoSpec-Builder-Project-v6\autospec-generator)
+2026-12-06 19:28:07.063 DEBUG [main] com.autospec.AutoSpecApplication - Running with Spring Boot v3.3.5, Spring v6.1.14
+2026-12-06 19:28:07.065 INFO  [main] com.autospec.AutoSpecApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-06 19:28:11.333 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-06 19:28:11.375 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-06 19:28:11.376 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-06 19:28:11.617 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-06 19:28:11.619 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4414 ms
+2026-12-06 19:28:12.372 INFO  [main] c.a.config.AntoraBootstrapConfig - Extracted bundled Antora UI bundle to D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\ui-bundle.zip
+2026-12-06 19:28:12.379 INFO  [main] c.a.config.AntoraBootstrapConfig - Extracting bundled Antora runtime from JAR into D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime...
+2026-12-06 19:28:44.887 INFO  [main] c.a.config.AntoraBootstrapConfig - Bundled Antora runtime extracted successfully.
+2026-12-06 19:28:44.916 INFO  [main] c.a.config.AntoraBootstrapConfig - Antora runtime ready at D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\cli\bin\antora
+2026-12-06 19:28:45.513 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-06 19:28:46.650 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-12-06 19:28:46.910 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-06 19:28:46.962 INFO  [main] com.autospec.AutoSpecApplication - Started AutoSpecApplication in 41.306 seconds (process running for 42.429)
+2026-12-06 19:28:47.142 INFO  [main] c.autospec.config.AutoSpecCliRunner - AutoSpec Generator running in Web Dashboard mode. Output directory: D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\output
+2026-12-06 19:29:04.809 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06 19:29:04.811 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-06 19:29:04.819 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 7 ms
+2026-12-06 19:29:39.382 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Scanning multi-folder repositories: [D:\Project\inventory_management]
+2026-12-06 19:29:42.474 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Discovered 95 analyzable files.
+2026-12-06 19:29:45.667 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Incremental analysis complete. Cache hits=0, misses=95
+2026-12-06 19:29:45.792 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Generated full Class Diagrams and Data Flow Diagrams.
+2026-12-06 19:29:47.638 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Generated OpenAPI 3.0 YAML and JSON specifications.
+2026-12-06 19:29:48.010 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Validation completed with 0 finding(s).
+2026-12-06 19:29:48.010 TRACE [http-nio-8080-exec-6] c.a.service.BuildOrchestratorService - [build:82d4fa7c] Building AsciiDoc & Antora documentation site...
+2026-12-06 19:29:50.100 TRACE [http-nio-8080-exec-6] c.a.service.AntoraRunnerService - [antora] Executing command: node D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\antora-runtime\node_modules\@antora\cli\bin\antora --log-level=debug --log-format=pretty --stacktrace D:\Project\AutoSpec-Builder-Project-v6\autospec-generator\.autospec\staging\antora-src-82d4fa7c\antora-playbook.yml

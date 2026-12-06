@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\ProcessedFoodRepo.java",
+  "sha256" : "666e5ddbe7aa217bc4823871b91230e38ad444eaff113e992e1e56302e58b875",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.ItemsRepository",
+    "className" : "ProcessedFoodRepo",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "existsByNameIgnoreCase(): boolean", "existsByBarcode(): boolean", "existsByBarcodeOrNameIgnoreCase(): boolean", "existsByNameContainingIgnoreCase(): boolean", "findByNameIgnoreCase(): ProcessedFood", "findByBarcodeOrNameIgnoreCase(): ProcessedFood", "findByBarcode(): ProcessedFood", "findAllByFoodType(): List<ProcessedFood>", "findAllByNameIgnoreCase(): List<ProcessedFood>", "findAllByNameContainingIgnoreCase(): List<ProcessedFood>" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\ProcessedFoodRepo.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.ItemsRepository.ProcessedFoodRepo"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

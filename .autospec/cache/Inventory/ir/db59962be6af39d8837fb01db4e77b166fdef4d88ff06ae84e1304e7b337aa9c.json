@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\commerceServices\\PurchaseOrderService.java",
+  "sha256" : "db59962be6af39d8837fb01db4e77b166fdef4d88ff06ae84e1304e7b337aa9c",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.commerceServices",
+    "className" : "PurchaseOrderService",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "findAll(): List<PurchaseOrder>", "findAllByCreatedDate(): List<PurchaseOrder>", "findAllByDateCreatedBetween(): List<PurchaseOrder>", "findByReceiptNumberIgnoreCase(): PurchaseOrder", "findAllByReceiptNumberContaining(): List<PurchaseOrder>", "findAllPurchaseOrderByMemberNumberContaining(): List<PurchaseOrder>", "findAllByMemberNumber(): List<PurchaseOrder>", "findAllWithNoMemberNumber(): List<PurchaseOrder>", "findById(): Optional<PurchaseOrder>", "save(): PurchaseOrder", "removePurchaseOrderItemByIdAndReceiptNumber(): Optional<PurchaseOrder>", "addPurchaseOrderItemByIdAndReceiptNumber(): Optional<PurchaseOrder>", "updatePurchaseOrderDetailsById(): Optional<PurchaseOrder>", "deleteById(): void", "existsById(): boolean" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\commerceServices\\PurchaseOrderService.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.commerceServices.PurchaseOrderService"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

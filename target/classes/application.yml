@@ -1,0 +1,75 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: autospec-generator
+  jackson:
+    serialization:
+      indent_output: true
+
+logging:
+  level:
+    root: ${AUTOSPEC_ROOT_LOG_LEVEL:INFO}
+    com.autospec: ${AUTOSPEC_APP_LOG_LEVEL:TRACE}
+    org.springframework.web: ${AUTOSPEC_WEB_LOG_LEVEL:INFO}
+  file:
+    name: ${AUTOSPEC_LOG_FILE:autospec-trace.log}
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
+
+autospec:
+  workspace-dir: ${AUTOSPEC_WORKSPACE_DIR:.autospec}
+  # Optional custom output directory placeholder. If left blank, defaults to <workspace-dir>/output
+  output-dir: ${AUTOSPEC_OUTPUT_DIR:}
+
+  antora:
+    # Automatically extract bundled antora-runtime.zip & ui-bundle.zip from classpath:antora-bundle/ if present
+    bundled-enabled: ${AUTOSPEC_ANTORA_BUNDLED:true}
+    auto-download: ${AUTOSPEC_ANTORA_AUTO_DOWNLOAD:true}
+    # Optional external Antora path (executable file OR folder containing antora / node_modules/.bin/antora)
+    custom-antora-path: ${AUTOSPEC_ANTORA_PATH:}
+    # Optional external Node.js path (node executable OR bin folder containing node & npm)
+    custom-node-path: ${AUTOSPEC_NODE_PATH:}
+    # Antora UI bundle URL or local file path (e.g. ./ui-bundle.zip side-by-side with the JAR)
+    ui-bundle-url: ${AUTOSPEC_ANTORA_UI_BUNDLE_URL:https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable}
+    ui-bundle-snapshot: ${AUTOSPEC_ANTORA_UI_BUNDLE_SNAPSHOT:true}
+    # Antora activity log placeholders (levels: all, debug, info, warn, error, fatal, silent)
+    log-level: ${AUTOSPEC_ANTORA_LOG_LEVEL:debug}
+    # Format: pretty or json
+    log-format: ${AUTOSPEC_ANTORA_LOG_FORMAT:pretty}
+    stacktrace: ${AUTOSPEC_ANTORA_STACKTRACE:true}
+    cli-package: "@antora/cli"
+    site-generator-package: "@antora/site-generator"
+    node-command: node
+    npm-command: npm
+    git-command: git
+    install-timeout-seconds: 300
+    build-timeout-seconds: 180
+
+  # Headless Fat-JAR CLI mode (pass via -Dautospec.cli.* VM arguments)
+  cli:
+    auto-run: ${AUTOSPEC_CLI_AUTORUN:false}
+    exit-after-run: ${AUTOSPEC_CLI_EXIT:true}
+    project-name: ${AUTOSPEC_PROJECT_NAME:autospec-project}
+    # Comma-separated input folder paths
+    source-folders: ${AUTOSPEC_SOURCE_FOLDERS:}
+    decompile-jars: ${AUTOSPEC_DECOMPILE_JARS:true}
+    run-antora: ${AUTOSPEC_RUN_ANTORA:true}
+    force-rebuild: ${AUTOSPEC_FORCE_REBUILD:false}
+
+  ignored-directories:
+    - .git
+    - target
+    - build
+    - node_modules
+    - .idea
+    - .autospec
+    - .gradle
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

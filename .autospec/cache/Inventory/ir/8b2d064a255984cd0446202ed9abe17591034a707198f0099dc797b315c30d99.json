@@ -1,0 +1,76 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+  "sha256" : "8b2d064a255984cd0446202ed9abe17591034a707198f0099dc797b315c30d99",
+  "classes" : [ ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "Application",
+    "target" : "Database[jdbc:mysql://localhost:3306/kasperin_dev]",
+    "label" : "spring.datasource.url",
+    "edgeType" : "DATA_ACCESS"
+  }, {
+    "source" : "Application",
+    "target" : "Database[dev_user]",
+    "label" : "spring.datasource.username",
+    "edgeType" : "DATA_ACCESS"
+  }, {
+    "source" : "Application",
+    "target" : "Database[******]",
+    "label" : "spring.datasource.password",
+    "edgeType" : "DATA_ACCESS"
+  }, {
+    "source" : "Application",
+    "target" : "Database[mysql]",
+    "label" : "spring.datasource.platform",
+    "edgeType" : "DATA_ACCESS"
+  } ],
+  "configEntries" : [ {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.datasource.url",
+    "value" : "jdbc:mysql://localhost:3306/kasperin_dev",
+    "category" : "DATABASE"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.datasource.username",
+    "value" : "dev_user",
+    "category" : "DATABASE"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.datasource.password",
+    "value" : "******",
+    "category" : "DATABASE"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.datasource.platform",
+    "value" : "mysql",
+    "category" : "DATABASE"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.jpa.hibernate.ddl-auto",
+    "value" : "validate",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.jpa.database-platform",
+    "value" : "org.hibernate.dialect.MySQL5InnoDBDialect",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.jpa.database",
+    "value" : "mysql",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-dev.yml",
+    "format" : "YAML",
+    "key" : "spring.jpa.show-sql",
+    "value" : "true",
+    "category" : "GENERAL"
+  } ]
+}

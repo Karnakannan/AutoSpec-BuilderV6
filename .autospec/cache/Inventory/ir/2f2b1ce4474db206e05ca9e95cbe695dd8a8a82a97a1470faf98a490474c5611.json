@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\InventoryManagementApplicationTests.java",
+  "sha256" : "2f2b1ce4474db206e05ca9e95cbe695dd8a8a82a97a1470faf98a490474c5611",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management",
+    "className" : "InventoryManagementApplicationTests",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "SpringBootTest" ],
+    "fields" : [ ],
+    "methods" : [ "contextLoads(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\InventoryManagementApplicationTests.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.InventoryManagementApplicationTests"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

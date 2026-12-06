@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\ValidationErrorResponse.java",
+  "sha256" : "011630aae18cf78d4e3df6fdfef71185bfbe90910c8c3c73420d492b931c2cf6",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.validator_services",
+    "className" : "ValidationErrorResponse",
+    "kind" : "CLASS",
+    "stereotype" : "DTO",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data", "NoArgsConstructor", "AllArgsConstructor" ],
+    "fields" : [ "violations: List<Violation>" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\ValidationErrorResponse.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.validator_services.ValidationErrorResponse"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

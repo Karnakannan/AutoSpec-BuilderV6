@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\enums\\DiscountStrategy.java",
+  "sha256" : "e0c62cedabbaedde337b68cd122214357ec6188a2fb3be04f1c3e7033b8d08f1",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.enums",
+    "className" : "DiscountStrategy",
+    "kind" : "ENUM",
+    "stereotype" : "ENUM",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ "NO", "HALF_OFF_ENTIRE", "QUARTER_OFF_ENTIRE" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\enums\\DiscountStrategy.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.enums.DiscountStrategy"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

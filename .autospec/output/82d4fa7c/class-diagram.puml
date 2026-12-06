@@ -1,0 +1,739 @@
+@startuml
+skinparam classAttributeIconSize 0
+class FruitAndVegeCsvImporter <<SERVICE>> {
+  + RESOURCE_LOCATION: String
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + parser: CsvParser
+  + read(): void
+  + getReader(): Reader
+  + insertData(): void
+}
+FruitAndVegeCsvImporter --> FruitAndVegeRepository
+class ProcessedFoodCsvImporter <<SERVICE>> {
+  + RESOURCE_LOCATION: String
+  + processedFoodRepo: ProcessedFoodRepo
+  + parser: CsvParser
+  + rowProcessor: BeanListProcessor<ProcessedFood>
+  + read(): void
+  + getReader(): Reader
+  + insertData(): void
+}
+ProcessedFoodCsvImporter --> ProcessedFoodRepo
+class StationaryCsvImporter <<SERVICE>> {
+  + RESOURCE_LOCATION: String
+  + stationaryRepository: StationaryRepository
+  + parser: CsvParser
+  + read(): void
+  + getReader(): Reader
+  + insertData(): void
+}
+StationaryCsvImporter --> StationaryRepository
+class LocalDateFormatter <<CLASS>> {
+  + formatter: DateTimeFormatter
+  + execute(): LocalDate
+  + revert(): String
+}
+class InventoryManagementApplication <<CLASS>> {
+  + main(): void
+}
+interface FruitAndVegeMapper <<CLASS>> {
+  + INSTANCE: FruitAndVegeMapper
+  + fruitAndVegeToFruitAndVegeDTO(): FruitAndVegeDTO
+  + fruitAndVegeDTOtoFruitAndVege(): FruitAndVege
+}
+class AssociationDto <<CLASS>> {
+  + keyBarcode: String
+  + associatedBarcode: String
+}
+class FruitAndVegeDTO <<DTO>> {
+  + id: Long
+  + Name: String
+  + barcode: String
+  + price: Double
+  + InStockQuantity: Integer
+}
+class FruitAndVegeListDTO <<DTO>> {
+  + fruitAndVeges: List<FruitAndVege>
+}
+class OrderAnalysisDto <<CLASS>> {
+  + startDate: LocalDate
+  + endDate: LocalDate
+  + totalItemQuantity: int
+  + totalItemAmount: int
+  + items: List<OrderedItem>
+  + addItem(): void
+  + addItems(): void
+  + removeItem(): void
+}
+class PurchaseOrderItemDto <<CLASS>> {
+  + MemberNumber: String
+  + paymentType: PaymentType
+  + discountStrategy: DiscountStrategy
+  + items: Map<String,Integer>
+}
+PurchaseOrderItemDto --> PaymentType
+PurchaseOrderItemDto --> DiscountStrategy
+class RecommendItemDto <<CLASS>> {
+  + memberId: Long
+  + itemBarcodes: List<String>
+}
+class SwaggerConfig <<CONFIG>> {
+  + discoverers(): LinkDiscoverers
+  + api(): Docket
+  + metaData(): ApiInfo
+}
+class PurchaseOrderResourceAssembler <<COMPONENT>> {
+  + toModel(): EntityModel<PurchaseOrder>
+  + toCollectionModel(): CollectionModel<EntityModel<PurchaseOrder>>
+}
+class ExceptionResponse <<DTO>> {
+  + timestamp: Date
+  + message: String
+  + details: String
+  + status: HttpStatus
+  + errors: List<String>
+}
+class ResourceNotFoundException <<CLASS>> {
+}
+class RestResponseEntityExceptionHandler <<CLASS>> {
+  + handleEntityNotFound(): ResponseEntity<Object>
+  + onConstraintValidationException(): ValidationErrorResponse
+  + handleTypeMismatch(): ResponseEntity<Object>
+  + handleHttpRequestMethodNotSupported(): ResponseEntity<Object>
+  + handleHttpMediaTypeNotSupported(): ResponseEntity<Object>
+  + handleAll(): ResponseEntity<Object>
+  + handleHttpMessageNotReadable(): ResponseEntity<Object>
+}
+class FruitAndVegeController <<CONTROLLER>> {
+  + BASE_URL: String
+  + fruitAndVegeService: FruitAndVegeService
+  + getAll(): List<FruitAndVege>
+  + getById(): ResponseEntity<FruitAndVegeDTO>
+  + getByName(): ResponseEntity<FruitAndVegeDTO>
+  + updateById(): Optional<FruitAndVege>
+  + createNewFruitAndVege(): FruitAndVegeDTO
+  + deleteFruitAndVege(): void
+}
+FruitAndVegeController --> FruitAndVegeService
+class ItemController <<CONTROLLER>> {
+  + BASE_URL: String
+  + itemService: ItemService
+  + getAllItems(): List<Object>
+}
+ItemController --> ItemService
+class MemberController <<CONTROLLER>> {
+  + BASE_URL: String
+  + memberService: MemberService
+  + createNewMember(): Member
+  + getAll(): List<Member>
+  + updateById(): Optional<Member>
+  + getById(): Optional<Member>
+  + deleteById(): void
+}
+MemberController --> MemberService
+class OrderedItemController <<CONTROLLER>> {
+  + BASE_URL: String
+  + orderedItemService: OrderedItemService
+  + analyzeOrdersByDate(): OrderAnalysisDto
+}
+OrderedItemController --> OrderedItemService
+class ProcessedFoodController <<CONTROLLER>> {
+  + BASE_URL: String
+  + processedFoodService: ProcessedFoodService
+  + getAll(): List<ProcessedFood>
+  + getByName(): ProcessedFood
+  + getById(): Optional<ProcessedFood>
+  + updateById(): Optional<ProcessedFood>
+  + createNewProcessedFood(): ProcessedFood
+  + deleteById(): void
+}
+ProcessedFoodController --> ProcessedFoodService
+class PurchaseOrderController <<CONTROLLER>> {
+  + BASE_URL: String
+  + purchaseOrderService: PurchaseOrderService
+  + assembler: PurchaseOrderResourceAssembler
+  + getAll(): List<PurchaseOrder>
+  + getById(): EntityModel<PurchaseOrder>
+  + save(): PurchaseOrder
+  + updatePurchaseOrderDetailsById(): Optional<PurchaseOrder>
+  + deleteById(): void
+}
+PurchaseOrderController --> PurchaseOrderService
+PurchaseOrderController --> PurchaseOrderResourceAssembler
+class RecommendationController <<CONTROLLER>> {
+  + BASE_URL: String
+  + recommendationService: RecommendationService
+  + recommend(): Item
+  + createAssociation(): ResponseEntity<String>
+}
+RecommendationController --> RecommendationService
+class StationaryController <<CONTROLLER>> {
+  + BASE_URL: String
+  + stationaryService: StationaryService
+  + getAll(): List<Stationary>
+  + getById(): Optional<Stationary>
+  + getByName(): Stationary
+  + updateById(): Optional<Stationary>
+  + createNewStationary(): Stationary
+  + deleteById(): void
+}
+StationaryController --> StationaryService
+class FruitAndVege <<ENTITY>> {
+}
+Item <|-- FruitAndVege
+class Item <<CLASS>> {
+  + id: Long
+  + name: String
+  + barcode: String
+  + price: Double
+  + inStockQuantity: Integer
+  + getTotalPrice(): double
+}
+class OrderedFruitAndVegeItem <<ENTITY>> {
+}
+OrderedItem <|-- OrderedFruitAndVegeItem
+class OrderedItem <<ENTITY>> {
+  + id: Long
+  + name: String
+  + barcode: String
+  + price: Double
+  + quantity: Integer
+  + getTotalPrice(): double
+}
+class OrderedProcessedFoodItem <<ENTITY>> {
+  + foodType: FoodType
+  + mfgDate: LocalDate
+  + expDate: LocalDate
+}
+OrderedItem <|-- OrderedProcessedFoodItem
+OrderedProcessedFoodItem --> FoodType
+class OrderedStationaryItem <<ENTITY>> {
+}
+OrderedItem <|-- OrderedStationaryItem
+class ProcessedFood <<ENTITY>> {
+  + foodType: FoodType
+  + mfgDate: LocalDate
+  + expDate: LocalDate
+}
+Item <|-- ProcessedFood
+ProcessedFood --> FoodType
+class Stationary <<ENTITY>> {
+}
+Item <|-- Stationary
+class PurchaseOrder <<ENTITY>> {
+  + id: Long
+  + dateCreated: LocalDate
+  + totalNumberOfItems: Integer
+  + memberNumber: String
+  + receiptNumber: String
+  + totalPrice: Float
+  + discountAmount: Float
+  + totalPriceAfterDiscount: Float
+  + paymentType: PaymentType
+  + items: List<OrderedItem>
+  + setDateCreatedAndMemberNumber(): void
+  + countItems(): int
+  + getTotalPrice(): Float
+  + getTotalPriceAfterDiscount(): Float
+  + addItem(): void
+  + removeItem(): void
+}
+PurchaseOrder --> PaymentType
+PurchaseOrder --> Member
+class Member <<ENTITY>> {
+  + id: Long
+  + memberNumber: String
+  + firstName: String
+  + lastName: String
+  + email: String
+  + phoneNumber: String
+  + purchaseOrders: List<PurchaseOrder>
+  + getName(): String
+  + setName(): void
+  + generateMemberNumber(): void
+  + addPurchaseOrder(): void
+  + removePurchaseOrder(): void
+}
+class DiscountStrategy <<ENUM>> {
+  + NO
+  + HALF_OFF_ENTIRE
+  + QUARTER_OFF_ENTIRE
+}
+class FoodType <<ENUM>> {
+  + VEGAN
+  + NONVEGAN
+}
+class PaymentType <<ENUM>> {
+  + CASH
+  + CARD
+}
+interface FruitAndVegeRepository <<CLASS>> {
+  + existsByNameIgnoreCase(): boolean
+  + existsByNameContainingIgnoreCase(): boolean
+  + existsByBarcode(): boolean
+  + existsByBarcodeOrNameIgnoreCase(): boolean
+  + findByBarcodeOrNameIgnoreCase(): FruitAndVege
+  + findByNameIgnoreCase(): FruitAndVege
+  + findByBarcode(): FruitAndVege
+  + findAllByNameIgnoreCase(): List<FruitAndVege>
+  + findAllByNameContainingIgnoreCase(): List<FruitAndVege>
+}
+interface ItemRepository <<CLASS>> {
+}
+interface OrderedItemRepository <<CLASS>> {
+}
+interface ProcessedFoodRepo <<CLASS>> {
+  + existsByNameIgnoreCase(): boolean
+  + existsByBarcode(): boolean
+  + existsByBarcodeOrNameIgnoreCase(): boolean
+  + existsByNameContainingIgnoreCase(): boolean
+  + findByNameIgnoreCase(): ProcessedFood
+  + findByBarcodeOrNameIgnoreCase(): ProcessedFood
+  + findByBarcode(): ProcessedFood
+  + findAllByFoodType(): List<ProcessedFood>
+  + findAllByNameIgnoreCase(): List<ProcessedFood>
+  + findAllByNameContainingIgnoreCase(): List<ProcessedFood>
+}
+interface StationaryRepository <<CLASS>> {
+  + existsById(): boolean
+  + existsByNameIgnoreCase(): boolean
+  + existsByNameContainingIgnoreCase(): boolean
+  + existsByBarcode(): boolean
+  + existsByBarcodeOrNameIgnoreCase(): boolean
+  + findByBarcode(): Stationary
+  + findByNameIgnoreCase(): Stationary
+  + findByBarcodeOrNameIgnoreCase(): Stationary
+  + findAllByNameContainingIgnoreCase(): List<Stationary>
+  + findAllByNameIgnoreCase(): List<Stationary>
+}
+interface PurchaseOrderRepository <<REPOSITORY>> {
+  + existsByReceiptNumberIgnoreCase(): boolean
+  + existsByDateCreated(): boolean
+  + existsByMemberNumber(): boolean
+  + existsByMemberNumberNull(): boolean
+  + findById(): Optional<PurchaseOrder>
+  + findByReceiptNumberIgnoreCase(): PurchaseOrder
+  + findAllPurchaseOrderByMemberNumberContaining(): List<PurchaseOrder>
+  + findAllByReceiptNumberContaining(): List<PurchaseOrder>
+  + findAllByDateCreated(): List<PurchaseOrder>
+  + findAllByDateCreatedBetween(): List<PurchaseOrder>
+}
+interface MemberRepository <<CLASS>> {
+  + findByMemberNumberIgnoreCase(): Member
+  + findByFirstName(): Member
+  + findByPhoneNumber(): Optional<Member>
+  + findByFirstNameOrLastName(): Optional<Member>
+  + findAllByFirstNameIgnoreCase(): List<Member>
+  + findAllByFirstNameContainingIgnoreCase(): List<Member>
+  + existsById(): boolean
+  + existsByFirstNameIgnoreCase(): boolean
+  + existsByFirstNameContainingIgnoreCase(): boolean
+  + existsByMemberNumberIgnoreCase(): boolean
+}
+class Recommendation <<SERVICE>> {
+  + associations: Map<String,String>
+  + getAssociatedBarcodeOf(): String
+  + setAssociationFor(): void
+}
+interface RecommendationService <<CLASS>> {
+  + getRecommendedFrom(): Item
+  + createAssociation(): void
+}
+class RecommendationServiceImpl <<SERVICE>> {
+  + customerService: MemberService
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + dictionary: Recommendation
+  + getRecommendedFrom(): Item
+  + getProductListFromIdList(): List<Item>
+  + computeRecommendations(): Item
+  + createAssociation(): void
+}
+RecommendationService <|.. RecommendationServiceImpl
+RecommendationServiceImpl --> MemberService
+RecommendationServiceImpl --> FruitAndVegeRepository
+RecommendationServiceImpl --> Recommendation
+interface PurchaseOrderService <<CLASS>> {
+  + findAll(): List<PurchaseOrder>
+  + findAllByCreatedDate(): List<PurchaseOrder>
+  + findAllByDateCreatedBetween(): List<PurchaseOrder>
+  + findByReceiptNumberIgnoreCase(): PurchaseOrder
+  + findAllByReceiptNumberContaining(): List<PurchaseOrder>
+  + findAllPurchaseOrderByMemberNumberContaining(): List<PurchaseOrder>
+  + findAllByMemberNumber(): List<PurchaseOrder>
+  + findAllWithNoMemberNumber(): List<PurchaseOrder>
+  + findById(): Optional<PurchaseOrder>
+  + save(): PurchaseOrder
+}
+class PurchaseOrderServiceImpl <<SERVICE>> {
+  + purchaseOrderRepository: PurchaseOrderRepository
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + stationaryRepository: StationaryRepository
+  + orderedItemService: OrderedItemRepository
+  + processedFoodRepository: ProcessedFoodRepo
+  + recommendationService: RecommendationService
+  + memberService: MemberService
+  + getPurchaseOrderById(): Optional<PurchaseOrder>
+  + getPurchaseOrderByReceiptNumberIgnoreCase(): PurchaseOrder
+  + getAllPurchaseOrderCreatedOn(): List<PurchaseOrder>
+  + getAllPurchaseOrderCreatedBetween(): List<PurchaseOrder>
+  + getAllPurchaseOrderByMemberNumbers(): List<PurchaseOrder>
+  + getAllPurchaseOrderWithNullMemberNumber(): List<PurchaseOrder>
+  + findAll(): List<PurchaseOrder>
+  + findById(): Optional<PurchaseOrder>
+  + findAllByCreatedDate(): List<PurchaseOrder>
+  + findAllByDateCreatedBetween(): List<PurchaseOrder>
+}
+PurchaseOrderService <|.. PurchaseOrderServiceImpl
+PurchaseOrderServiceImpl --> PurchaseOrderRepository
+PurchaseOrderServiceImpl --> FruitAndVegeRepository
+PurchaseOrderServiceImpl --> StationaryRepository
+PurchaseOrderServiceImpl --> OrderedItemRepository
+PurchaseOrderServiceImpl --> ProcessedFoodRepo
+PurchaseOrderServiceImpl --> RecommendationService
+PurchaseOrderServiceImpl --> MemberService
+interface MemberService <<CLASS>> {
+  + findById(): Optional<Member>
+  + findAll(): List<Member>
+  + save(): Member
+  + findAllByFirstName(): List<Member>
+  + findByMemberNumber(): Member
+  + findAllByFirstNameContaining(): List<Member>
+  + updateById(): Optional<Member>
+  + deleteById(): void
+}
+class MemberServiceImpl <<SERVICE>> {
+  + memberRepository: MemberRepository
+  + getMemberById(): Optional<Member>
+  + getMemberByFirstName(): List<Member>
+  + getMemberByFirstNameContaining(): List<Member>
+  + getMemberByMemberNumber(): Member
+  + save(): Member
+  + findById(): Optional<Member>
+  + findAll(): List<Member>
+  + findAllByFirstName(): List<Member>
+  + findByMemberNumber(): Member
+  + findAllByFirstNameContaining(): List<Member>
+}
+MemberService <|.. MemberServiceImpl
+MemberServiceImpl --> MemberRepository
+interface FruitAndVegeService <<CLASS>> {
+  + createNewFruitAndVege(): FruitAndVegeDTO
+  + updateById(): Optional<FruitAndVege>
+  + saveAndReturnDTO(): FruitAndVegeDTO
+  + findAllInStock(): List<FruitAndVege>
+  + findById(): FruitAndVegeDTO
+  + findByName(): FruitAndVegeDTO
+  + findAll(): List<FruitAndVege>
+  + findAllByNameContaining(): List<FruitAndVege>
+  + deleteById(): void
+}
+class FruitAndVegeServiceImpl <<SERVICE>> {
+  + fruitAndVegeMapper: FruitAndVegeMapper
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + getFruitAndVegeDTOByNameIgnoreCase(): FruitAndVegeDTO
+  + getFruitAndVegeById(): Optional<FruitAndVege>
+  + getAllFruitAndVegeByNameIgnoreCase(): List<FruitAndVege>
+  + getAllStationaryByNameContainingIgnoreCase(): List<FruitAndVege>
+  + saveAndReturnDTO(): FruitAndVegeDTO
+  + createNewFruitAndVege(): FruitAndVegeDTO
+  + updateById(): Optional<FruitAndVege>
+  + findAll(): List<FruitAndVege>
+  + findAllInStock(): List<FruitAndVege>
+  + findById(): FruitAndVegeDTO
+}
+FruitAndVegeService <|.. FruitAndVegeServiceImpl
+FruitAndVegeServiceImpl --> FruitAndVegeMapper
+FruitAndVegeServiceImpl --> FruitAndVegeRepository
+interface ItemService <<CLASS>> {
+  + findAll(): List<Object>
+  + findAllInStock(): List<Object>
+}
+class ItemServiceImpl <<SERVICE>> {
+  + stationaryService: StationaryService
+  + processedFoodService: ProcessedFoodService
+  + fruitAndVegeService: FruitAndVegeService
+  + findAll(): List<Object>
+  + findAllInStock(): List<Object>
+  + getTotalInStockQuantity(): void
+}
+ItemService <|.. ItemServiceImpl
+ItemServiceImpl --> StationaryService
+ItemServiceImpl --> ProcessedFoodService
+ItemServiceImpl --> FruitAndVegeService
+interface OrderedItemService <<CLASS>> {
+  + save(): OrderedItem
+  + analyzeOrdersByDate(): OrderAnalysisDto
+}
+class OrderedItemServiceImpl <<SERVICE>> {
+  + orderedItemRepository: OrderedItemRepository
+  + purchaseOrderService: PurchaseOrderService
+  + save(): OrderedItem
+  + analyzeOrdersByDate(): OrderAnalysisDto
+}
+OrderedItemService <|.. OrderedItemServiceImpl
+OrderedItemServiceImpl --> OrderedItemRepository
+OrderedItemServiceImpl --> PurchaseOrderService
+class OrderAnalysisForm <<CLASS>> {
+  + startDate: LocalDate
+  + endDate: LocalDate
+  + getStartDate(): LocalDate
+  + getEndDate(): LocalDate
+  + setStartDate(): void
+  + setEndDate(): void
+}
+interface ProcessedFoodService <<CLASS>> {
+  + save(): ProcessedFood
+  + updateById(): Optional<ProcessedFood>
+  + findById(): Optional<ProcessedFood>
+  + findByName(): ProcessedFood
+  + findAllByName(): List<ProcessedFood>
+  + findAllByNameContaining(): List<ProcessedFood>
+  + findAll(): List<ProcessedFood>
+  + findAllInStock(): List<ProcessedFood>
+  + findByType(): List<ProcessedFood>
+  + deleteById(): void
+}
+class ProcessedFoodServiceImpl <<SERVICE>> {
+  + processedFoodRepo: ProcessedFoodRepo
+  + getProcessedFood(): Optional<ProcessedFood>
+  + getProcessedFoodByNameIgnoreCase(): ProcessedFood
+  + getAllProcessedFoodByNameIgnoreCase(): List<ProcessedFood>
+  + getAllProcessedFoodByNameContainingIgnoreCase(): List<ProcessedFood>
+  + save(): ProcessedFood
+  + updateById(): Optional<ProcessedFood>
+  + findById(): Optional<ProcessedFood>
+  + findByName(): ProcessedFood
+  + findAllByName(): List<ProcessedFood>
+  + findAllByNameContaining(): List<ProcessedFood>
+}
+ProcessedFoodService <|.. ProcessedFoodServiceImpl
+ProcessedFoodServiceImpl --> ProcessedFoodRepo
+interface StationaryService <<CLASS>> {
+  + findAll(): List<Stationary>
+  + findAllByName(): List<Stationary>
+  + findAllByNameContaining(): List<Stationary>
+  + findAllInStock(): List<Stationary>
+  + findByName(): Stationary
+  + findById(): Optional<Stationary>
+  + save(): Stationary
+  + updateById(): Optional<Stationary>
+  + deleteById(): void
+  + existsById(): boolean
+}
+class StationaryServiceImpl <<SERVICE>> {
+  + stationaryRepository: StationaryRepository
+  + getStationaryById(): Optional<Stationary>
+  + getStationaryByNameIgnoreCase(): Stationary
+  + getAllStationaryByNameIgnoreCase(): List<Stationary>
+  + getAllStationaryByNameContainingIgnoreCase(): List<Stationary>
+  + existsById(): boolean
+  + save(): Stationary
+  + updateById(): Optional<Stationary>
+  + updateQty(): void
+  + updateName(): void
+  + updateBarcode(): void
+}
+StationaryService <|.. StationaryServiceImpl
+StationaryServiceImpl --> StationaryRepository
+class UpdateProperty <<CLASS>> {
+  + updateQty(): void
+  + updateName(): void
+  + updateBarcode(): void
+  + updatePrice(): void
+  + patchNullQty(): void
+}
+interface OnCreate <<CLASS>> {
+}
+class OnCreateDateValidator <<CLASS>> {
+  + initialize(): void
+  + isValid(): boolean
+}
+interface OnUpdate <<CLASS>> {
+}
+class Severity <<CLASS>> {
+}
+interface Info <<CLASS>> {
+}
+interface Error <<CLASS>> {
+}
+class ValidationErrorResponse <<DTO>> {
+  + violations: List<Violation>
+}
+class Violation <<CLASS>> {
+  + fieldName: String
+  + message: String
+}
+class InventoryManagementApplicationTests <<CLASS>> {
+  + contextLoads(): void
+}
+class FruitAndVegeMapperTest <<CLASS>> {
+  + fruitAndVegeMapper: FruitAndVegeMapper
+  + fruitAndVegeToFruitAndVegeDTO(): void
+}
+FruitAndVegeMapperTest --> FruitAndVegeMapper
+class FruitAndVegeBootStrapITest <<CLASS>> {
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + onApplicationEvent(): void
+}
+FruitAndVegeBootStrapITest --> FruitAndVegeRepository
+class FruitAndVegeControllerTest <<CLASS>> {
+  + NAME: String
+  + BARCODE: String
+  + ID: Long
+  + price: double
+  + objectMapper: ObjectMapper
+  + fruitAndVegeService: FruitAndVegeService
+  + controller: FruitAndVegeController
+  + fruitAndVegeController: FruitAndVegeController
+  + mockMvc: MockMvc
+  + setUp(): void
+  + findAll(): void
+  + findByName(): void
+}
+FruitAndVegeControllerTest --> FruitAndVegeService
+FruitAndVegeControllerTest --> FruitAndVegeController
+class MemberControllerTest <<CLASS>> {
+  + controller: MemberController
+  + setUp(): void
+  + createNewMember(): void
+  + getAll(): void
+  + updateById(): void
+  + getById(): void
+  + deleteById(): void
+}
+MemberControllerTest --> MemberController
+class ProcessedFoodControllerTest <<CLASS>> {
+  + objectMapper: ObjectMapper
+  + processedFoodService: ProcessedFoodService
+  + controller: ProcessedFoodController
+  + mockMvc: MockMvc
+  + setUp(): void
+  + getAllByType_vegan(): void
+  + getAllByType_nonvegan(): void
+  + getById(): void
+  + createNewProcessedFood(): void
+  + deleteById(): void
+}
+ProcessedFoodControllerTest --> ProcessedFoodService
+ProcessedFoodControllerTest --> ProcessedFoodController
+class PurchaseOrderControllerTest <<CLASS>> {
+  + ID: long
+  + service: PurchaseOrderServiceImpl
+  + purchaseOrderRepository: PurchaseOrderRepository
+  + controller: PurchaseOrderController
+  + setUp(): void
+  + getById(): void
+  + save(): void
+  + deleteById(): void
+}
+PurchaseOrderControllerTest --> PurchaseOrderServiceImpl
+PurchaseOrderControllerTest --> PurchaseOrderRepository
+PurchaseOrderControllerTest --> PurchaseOrderController
+class StationaryControllerTest <<CLASS>> {
+  + stationaryService: StationaryService
+  + controller: StationaryController
+  + mockMvc: MockMvc
+  + objectMapper: ObjectMapper
+  + setUp(): void
+  + getAllStationary(): void
+  + getByName(): void
+  + getByName_notFound(): void
+  + getById(): void
+  + getById_notFound(): void
+  + createNewStationary(): void
+  + deleteById(): void
+}
+StationaryControllerTest --> StationaryService
+StationaryControllerTest --> StationaryController
+class FruitAndVegeServiceImplTest <<CLASS>> {
+  + ID: Long
+  + ID2: Long
+  + NAME: String
+  + NAME2: String
+  + BARCODE: String
+  + BARCODE2: String
+  + PRICE: double
+  + PRICE2: double
+  + fruitAndVegeService: FruitAndVegeService
+  + fruitAndVegeMapper: FruitAndVegeMapper
+  + setUp(): void
+  + createNewFruitAndVege(): void
+}
+FruitAndVegeServiceImplTest --> FruitAndVegeService
+FruitAndVegeServiceImplTest --> FruitAndVegeMapper
+FruitAndVegeServiceImplTest --> FruitAndVegeRepository
+class FruitAndVegeServiceTest <<CLASS>> {
+  + ID: Long
+  + NAME: String
+  + fruitAndVegeService: FruitAndVegeService
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + setUp(): void
+  + findAll(): void
+}
+FruitAndVegeServiceTest --> FruitAndVegeService
+FruitAndVegeServiceTest --> FruitAndVegeRepository
+class ProcessedFoodServiceImplTest <<CLASS>> {
+  + ID: Long
+  + ID2: Long
+  + NAME: String
+  + NAME2: String
+  + BARCODE: String
+  + BARCODE2: String
+  + PRICE: double
+  + PRICE2: double
+  + FOODTYPE: FoodType
+  + FOODTYPE2: FoodType
+  + save(): void
+  + findAll(): void
+}
+ProcessedFoodServiceImplTest --> FoodType
+ProcessedFoodServiceImplTest --> ProcessedFoodRepo
+ProcessedFoodServiceImplTest --> ProcessedFoodServiceImpl
+class StationaryServiceImplTest <<CLASS>> {
+  + ID: Long
+  + ID2: Long
+  + NAME: String
+  + NAME2: String
+  + BARCODE: String
+  + BARCODE2: String
+  + PRICE: double
+  + PRICE2: double
+  + stationaryRepository: StationaryRepository
+  + stationaryService: StationaryServiceImpl
+  + findAll(): void
+  + save(): void
+}
+StationaryServiceImplTest --> StationaryRepository
+StationaryServiceImplTest --> StationaryServiceImpl
+class PurchaseOrderServiceImplTest <<CLASS>> {
+  + ID: long
+  + purchaseOrderRepository: PurchaseOrderRepository
+  + stationaryRepository: StationaryRepository
+  + fruitAndVegeRepository: FruitAndVegeRepository
+  + orderedItemRepository: OrderedItemRepository
+  + purchaseOrderServiceImpl: PurchaseOrderServiceImpl
+  + mapGetItemsArgumentCaptor: ArgumentCaptor<Map<String,Integer>>
+  + integerArgumentCaptor: ArgumentCaptor<Integer>
+  + findAll(): void
+  + findById(): void
+  + deleteById_whenIdIdFound(): void
+  + deleteById_whenIdIsNotFoundThrowsNotFoundException(): void
+}
+PurchaseOrderServiceImplTest --> PurchaseOrderRepository
+PurchaseOrderServiceImplTest --> StationaryRepository
+PurchaseOrderServiceImplTest --> FruitAndVegeRepository
+PurchaseOrderServiceImplTest --> OrderedItemRepository
+PurchaseOrderServiceImplTest --> PurchaseOrderServiceImpl
+class MemberServiceImplTest <<CLASS>> {
+  + ID: long
+  + memberRepository: MemberRepository
+  + memberServiceImpl: MemberServiceImpl
+  + findAll(): void
+  + findById(): void
+  + save(): void
+  + deleteById_whenIdIdFound(): void
+  + deleteById_whenIdIsNotFoundThrowsNotFoundException(): void
+}
+MemberServiceImplTest --> MemberRepository
+MemberServiceImplTest --> MemberServiceImpl
+@enduml

@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\customerServices\\MemberService.java",
+  "sha256" : "0c7b6d421b6bfab6b657cf6e270b44c0b32a5316ecdfd4c86fa807d24d7ed76f",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.customerServices",
+    "className" : "MemberService",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "findById(): Optional<Member>", "findAll(): List<Member>", "save(): Member", "findAllByFirstName(): List<Member>", "findByMemberNumber(): Member", "findAllByFirstNameContaining(): List<Member>", "updateById(): Optional<Member>", "deleteById(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\customerServices\\MemberService.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.customerServices.MemberService"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

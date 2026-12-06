@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\customerServices\\MemberServiceImplTest.java",
+  "sha256" : "6ad2856895667174ae3d5f0346eef1a85095c824319ee8b17791a5cccb276764",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.customerServices",
+    "className" : "MemberServiceImplTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "ExtendWith" ],
+    "fields" : [ "ID: long", "memberRepository: MemberRepository", "memberServiceImpl: MemberServiceImpl" ],
+    "methods" : [ "findAll(): void", "findById(): void", "save(): void", "deleteById_whenIdIdFound(): void", "deleteById_whenIdIsNotFoundThrowsNotFoundException(): void" ],
+    "associations" : [ "MemberRepository", "MemberServiceImpl" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\customerServices\\MemberServiceImplTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.customerServices.MemberServiceImplTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "MemberServiceImplTest",
+    "target" : "MemberRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "MemberServiceImplTest",
+    "target" : "MemberServiceImpl",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

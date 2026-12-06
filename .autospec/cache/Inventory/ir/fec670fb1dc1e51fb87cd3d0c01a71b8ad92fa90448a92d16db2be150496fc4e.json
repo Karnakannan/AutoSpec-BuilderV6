@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\Item.java",
+  "sha256" : "fec670fb1dc1e51fb87cd3d0c01a71b8ad92fa90448a92d16db2be150496fc4e",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.Items",
+    "className" : "Item",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ "Serializable" ],
+    "annotations" : [ "Data", "NoArgsConstructor", "MappedSuperclass", "Slf4j", "AllArgsConstructor" ],
+    "fields" : [ "id: Long", "name: String", "barcode: String", "price: Double", "inStockQuantity: Integer" ],
+    "methods" : [ "getTotalPrice(): double" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\Item.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.Items.Item"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

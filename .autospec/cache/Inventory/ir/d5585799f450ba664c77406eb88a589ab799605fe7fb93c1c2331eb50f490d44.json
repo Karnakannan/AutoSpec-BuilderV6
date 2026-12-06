@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\OnCreateDateValidator.java",
+  "sha256" : "d5585799f450ba664c77406eb88a589ab799605fe7fb93c1c2331eb50f490d44",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.validator_services",
+    "className" : "OnCreateDateValidator",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ "ConstraintValidator" ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "initialize(): void", "isValid(): boolean" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\OnCreateDateValidator.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.validator_services.OnCreateDateValidator"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

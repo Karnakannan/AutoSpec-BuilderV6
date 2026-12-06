@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\StationaryService.java",
+  "sha256" : "7464d34e303189376f9057cf08c09dd2408f9e553041d03dc1db5e1fe0c4486f",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "StationaryService",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Validated" ],
+    "fields" : [ ],
+    "methods" : [ "findAll(): List<Stationary>", "findAllByName(): List<Stationary>", "findAllByNameContaining(): List<Stationary>", "findAllInStock(): List<Stationary>", "findByName(): Stationary", "findById(): Optional<Stationary>", "save(): Stationary", "updateById(): Optional<Stationary>", "deleteById(): void", "existsById(): boolean" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\StationaryService.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.StationaryService"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

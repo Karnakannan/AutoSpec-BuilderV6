@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\exceptions\\ExceptionResponse.java",
+  "sha256" : "8480cb74a2ea4d380ffc1f22f3b36742f5b9c4f3309a8cc36b854a65f25e0fc6",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.exceptions",
+    "className" : "ExceptionResponse",
+    "kind" : "CLASS",
+    "stereotype" : "DTO",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data" ],
+    "fields" : [ "timestamp: Date", "message: String", "details: String", "status: HttpStatus", "errors: List<String>" ],
+    "methods" : [ ],
+    "associations" : [ "Date", "HttpStatus" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\exceptions\\ExceptionResponse.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.exceptions.ExceptionResponse"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "ExceptionResponse",
+    "target" : "Date",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ExceptionResponse",
+    "target" : "HttpStatus",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

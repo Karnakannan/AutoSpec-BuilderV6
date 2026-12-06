@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\InventoryManagementApplication.java",
+  "sha256" : "c580b5f6cace7241bd19e056ea87ef0be16a3dfa1eb4a016f120d0deaf5a96dc",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management",
+    "className" : "InventoryManagementApplication",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "EnableScheduling", "SpringBootApplication" ],
+    "fields" : [ ],
+    "methods" : [ "main(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\InventoryManagementApplication.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.InventoryManagementApplication"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

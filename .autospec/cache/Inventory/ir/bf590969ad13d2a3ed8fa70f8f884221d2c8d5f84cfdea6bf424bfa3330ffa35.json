@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\CSV\\conversions\\LocalDateFormatter.java",
+  "sha256" : "bf590969ad13d2a3ed8fa70f8f884221d2c8d5f84cfdea6bf424bfa3330ffa35",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.CSV.conversions",
+    "className" : "LocalDateFormatter",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ "Conversion" ],
+    "annotations" : [ ],
+    "fields" : [ "formatter: DateTimeFormatter" ],
+    "methods" : [ "execute(): LocalDate", "revert(): String" ],
+    "associations" : [ "DateTimeFormatter" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\CSV\\conversions\\LocalDateFormatter.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.CSV.conversions.LocalDateFormatter"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "LocalDateFormatter",
+    "target" : "DateTimeFormatter",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

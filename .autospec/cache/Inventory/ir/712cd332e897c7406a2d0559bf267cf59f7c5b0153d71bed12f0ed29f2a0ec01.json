@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\CSV\\StationaryCsvImporter.java",
+  "sha256" : "712cd332e897c7406a2d0559bf267cf59f7c5b0153d71bed12f0ed29f2a0ec01",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.CSV",
+    "className" : "StationaryCsvImporter",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Slf4j", "ConditionalOnResource", "Service" ],
+    "fields" : [ "RESOURCE_LOCATION: String", "stationaryRepository: StationaryRepository", "parser: CsvParser" ],
+    "methods" : [ "read(): void", "getReader(): Reader", "insertData(): void" ],
+    "associations" : [ "StationaryRepository", "CsvParser" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\CSV\\StationaryCsvImporter.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.CSV.StationaryCsvImporter"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "StationaryCsvImporter",
+    "target" : "StationaryRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "StationaryCsvImporter",
+    "target" : "CsvParser",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

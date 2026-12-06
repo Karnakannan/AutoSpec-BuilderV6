@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\customer\\Member.java",
+  "sha256" : "075f309b74e8eb4b9efd7759c77006886216cb29628d0c55e07c1196e6602ec8",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.customer",
+    "className" : "Member",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : null,
+    "interfaces" : [ "Serializable" ],
+    "annotations" : [ "Entity", "Data", "NoArgsConstructor", "AllArgsConstructor", "Slf4j" ],
+    "fields" : [ "id: Long", "memberNumber: String", "firstName: String", "lastName: String", "email: String", "phoneNumber: String", "purchaseOrders: List<PurchaseOrder>" ],
+    "methods" : [ "getName(): String", "setName(): void", "generateMemberNumber(): void", "addPurchaseOrder(): void", "removePurchaseOrder(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\customer\\Member.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.customer.Member"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

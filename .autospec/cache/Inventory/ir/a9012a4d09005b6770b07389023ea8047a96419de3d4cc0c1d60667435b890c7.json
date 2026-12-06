@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\Violation.java",
+  "sha256" : "a9012a4d09005b6770b07389023ea8047a96419de3d4cc0c1d60667435b890c7",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.validator_services",
+    "className" : "Violation",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data", "AllArgsConstructor" ],
+    "fields" : [ "fieldName: String", "message: String" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\Violation.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.validator_services.Violation"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

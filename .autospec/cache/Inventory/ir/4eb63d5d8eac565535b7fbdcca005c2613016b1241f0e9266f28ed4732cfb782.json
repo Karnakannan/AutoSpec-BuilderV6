@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\config\\SwaggerConfig.java",
+  "sha256" : "4eb63d5d8eac565535b7fbdcca005c2613016b1241f0e9266f28ed4732cfb782",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.config",
+    "className" : "SwaggerConfig",
+    "kind" : "CLASS",
+    "stereotype" : "CONFIG",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "EnableSwagger2", "Configuration" ],
+    "fields" : [ ],
+    "methods" : [ "discoverers(): LinkDiscoverers", "api(): Docket", "metaData(): ApiInfo" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\config\\SwaggerConfig.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.config.SwaggerConfig"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

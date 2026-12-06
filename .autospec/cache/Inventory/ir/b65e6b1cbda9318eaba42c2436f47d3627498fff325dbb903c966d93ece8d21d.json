@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\ProcessedFoodServiceImpl.java",
+  "sha256" : "b65e6b1cbda9318eaba42c2436f47d3627498fff325dbb903c966d93ece8d21d",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "ProcessedFoodServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "ProcessedFoodService" ],
+    "annotations" : [ "Slf4j", "Service", "RequiredArgsConstructor" ],
+    "fields" : [ "processedFoodRepo: ProcessedFoodRepo" ],
+    "methods" : [ "getProcessedFood(): Optional<ProcessedFood>", "getProcessedFoodByNameIgnoreCase(): ProcessedFood", "getAllProcessedFoodByNameIgnoreCase(): List<ProcessedFood>", "getAllProcessedFoodByNameContainingIgnoreCase(): List<ProcessedFood>", "save(): ProcessedFood", "updateById(): Optional<ProcessedFood>", "findById(): Optional<ProcessedFood>", "findByName(): ProcessedFood", "findAllByName(): List<ProcessedFood>", "findAllByNameContaining(): List<ProcessedFood>", "findAll(): List<ProcessedFood>", "findAllInStock(): List<ProcessedFood>", "findByType(): List<ProcessedFood>", "deleteById(): void" ],
+    "associations" : [ "ProcessedFoodRepo" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\ProcessedFoodServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.ProcessedFoodServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "ProcessedFoodServiceImpl",
+    "target" : "ProcessedFoodRepo",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

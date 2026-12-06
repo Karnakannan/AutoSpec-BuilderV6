@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\ProcessedFood.java",
+  "sha256" : "8ccc09ffc4903c84f523d09a8922ad946fbe2f9fd23429bf9173867457947dde",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.Items",
+    "className" : "ProcessedFood",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : "Item",
+    "interfaces" : [ ],
+    "annotations" : [ "EqualsAndHashCode", "Data", "NoArgsConstructor", "Entity", "OnCreateDateConstraint" ],
+    "fields" : [ "foodType: FoodType", "mfgDate: LocalDate", "expDate: LocalDate" ],
+    "methods" : [ ],
+    "associations" : [ "FoodType" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\ProcessedFood.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.Items.ProcessedFood"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "ProcessedFood",
+    "target" : "FoodType",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

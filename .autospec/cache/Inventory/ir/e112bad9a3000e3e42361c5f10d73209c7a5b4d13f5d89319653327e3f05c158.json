@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\OrderedItem.java",
+  "sha256" : "e112bad9a3000e3e42361c5f10d73209c7a5b4d13f5d89319653327e3f05c158",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.Items",
+    "className" : "OrderedItem",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : null,
+    "interfaces" : [ "Serializable" ],
+    "annotations" : [ "Entity", "Data", "NoArgsConstructor" ],
+    "fields" : [ "id: Long", "name: String", "barcode: String", "price: Double", "quantity: Integer" ],
+    "methods" : [ "getTotalPrice(): double" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\OrderedItem.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.Items.OrderedItem"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

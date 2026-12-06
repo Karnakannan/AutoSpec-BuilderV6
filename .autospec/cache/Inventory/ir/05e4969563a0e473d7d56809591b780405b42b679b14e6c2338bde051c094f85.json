@@ -1,0 +1,146 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\ProcessedFoodController.java",
+  "sha256" : "05e4969563a0e473d7d56809591b780405b42b679b14e6c2338bde051c094f85",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "ProcessedFoodController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Api", "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "processedFoodService: ProcessedFoodService" ],
+    "methods" : [ "getAll(): List<ProcessedFood>", "getByName(): ProcessedFood", "getById(): Optional<ProcessedFood>", "updateById(): Optional<ProcessedFood>", "createNewProcessedFood(): ProcessedFood", "deleteById(): void" ],
+    "associations" : [ "ProcessedFoodService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\ProcessedFoodController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.ProcessedFoodController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "GET",
+    "path" : "/ProcessedFoodController.BASE_URL",
+    "controllerClass" : "ProcessedFoodController",
+    "methodName" : "getAll",
+    "summary" : "ProcessedFoodController.getAll",
+    "requestBodyType" : null,
+    "responseType" : "List<ProcessedFood>",
+    "parameters" : [ {
+      "name" : "foodType",
+      "in" : "query",
+      "type" : "Optional<FoodType>",
+      "required" : false
+    }, {
+      "name" : "all",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    }, {
+      "name" : "name",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/ProcessedFoodController.BASE_URL/name/name",
+    "controllerClass" : "ProcessedFoodController",
+    "methodName" : "getByName",
+    "summary" : "ProcessedFoodController.getByName",
+    "requestBodyType" : null,
+    "responseType" : "ProcessedFood",
+    "parameters" : [ {
+      "name" : "name",
+      "in" : "path",
+      "type" : "String",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/ProcessedFoodController.BASE_URL/id",
+    "controllerClass" : "ProcessedFoodController",
+    "methodName" : "getById",
+    "summary" : "ProcessedFoodController.getById",
+    "requestBodyType" : null,
+    "responseType" : "Optional<ProcessedFood>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "PATCH",
+    "path" : "/ProcessedFoodController.BASE_URL/id",
+    "controllerClass" : "ProcessedFoodController",
+    "methodName" : "updateById",
+    "summary" : "ProcessedFoodController.updateById",
+    "requestBodyType" : "ProcessedFood",
+    "responseType" : "Optional<ProcessedFood>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "POST",
+    "path" : "/ProcessedFoodController.BASE_URL",
+    "controllerClass" : "ProcessedFoodController",
+    "methodName" : "createNewProcessedFood",
+    "summary" : "ProcessedFoodController.createNewProcessedFood",
+    "requestBodyType" : "ProcessedFood",
+    "responseType" : "ProcessedFood",
+    "parameters" : [ ]
+  }, {
+    "httpMethod" : "DELETE",
+    "path" : "/ProcessedFoodController.BASE_URL/ID",
+    "controllerClass" : "ProcessedFoodController",
+    "methodName" : "deleteById",
+    "summary" : "ProcessedFoodController.deleteById",
+    "requestBodyType" : null,
+    "responseType" : "void",
+    "parameters" : [ {
+      "name" : "ID",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "ProcessedFoodController",
+    "target" : "ProcessedFoodService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "ProcessedFoodController",
+    "label" : "GET /ProcessedFoodController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "ProcessedFoodController",
+    "label" : "GET /ProcessedFoodController.BASE_URL/name/name",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "ProcessedFoodController",
+    "label" : "GET /ProcessedFoodController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "ProcessedFoodController",
+    "label" : "PATCH /ProcessedFoodController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "ProcessedFoodController",
+    "label" : "POST /ProcessedFoodController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "ProcessedFoodController",
+    "label" : "DELETE /ProcessedFoodController.BASE_URL/ID",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

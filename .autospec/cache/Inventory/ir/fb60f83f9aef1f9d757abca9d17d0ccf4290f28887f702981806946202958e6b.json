@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\FruitAndVegeService.java",
+  "sha256" : "fb60f83f9aef1f9d757abca9d17d0ccf4290f28887f702981806946202958e6b",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "FruitAndVegeService",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Validated" ],
+    "fields" : [ ],
+    "methods" : [ "createNewFruitAndVege(): FruitAndVegeDTO", "updateById(): Optional<FruitAndVege>", "saveAndReturnDTO(): FruitAndVegeDTO", "findAllInStock(): List<FruitAndVege>", "findById(): FruitAndVegeDTO", "findByName(): FruitAndVegeDTO", "findAll(): List<FruitAndVege>", "findAllByNameContaining(): List<FruitAndVege>", "deleteById(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\FruitAndVegeService.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.FruitAndVegeService"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

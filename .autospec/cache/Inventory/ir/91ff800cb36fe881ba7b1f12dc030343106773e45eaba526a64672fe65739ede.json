@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\PurchaseOrderResourceAssembler.java",
+  "sha256" : "91ff800cb36fe881ba7b1f12dc030343106773e45eaba526a64672fe65739ede",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers",
+    "className" : "PurchaseOrderResourceAssembler",
+    "kind" : "CLASS",
+    "stereotype" : "COMPONENT",
+    "superClass" : null,
+    "interfaces" : [ "RepresentationModelAssembler" ],
+    "annotations" : [ "Component" ],
+    "fields" : [ ],
+    "methods" : [ "toModel(): EntityModel<PurchaseOrder>", "toCollectionModel(): CollectionModel<EntityModel<PurchaseOrder>>" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\PurchaseOrderResourceAssembler.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.PurchaseOrderResourceAssembler"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

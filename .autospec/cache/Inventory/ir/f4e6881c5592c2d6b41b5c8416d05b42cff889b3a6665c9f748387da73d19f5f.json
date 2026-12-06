@@ -1,0 +1,57 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\commerceServices\\PurchaseOrderServiceImpl.java",
+  "sha256" : "f4e6881c5592c2d6b41b5c8416d05b42cff889b3a6665c9f748387da73d19f5f",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.commerceServices",
+    "className" : "PurchaseOrderServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "PurchaseOrderService" ],
+    "annotations" : [ "Slf4j", "Service", "AllArgsConstructor", "Transactional" ],
+    "fields" : [ "purchaseOrderRepository: PurchaseOrderRepository", "fruitAndVegeRepository: FruitAndVegeRepository", "stationaryRepository: StationaryRepository", "orderedItemService: OrderedItemRepository", "processedFoodRepository: ProcessedFoodRepo", "recommendationService: RecommendationService", "memberService: MemberService" ],
+    "methods" : [ "getPurchaseOrderById(): Optional<PurchaseOrder>", "getPurchaseOrderByReceiptNumberIgnoreCase(): PurchaseOrder", "getAllPurchaseOrderCreatedOn(): List<PurchaseOrder>", "getAllPurchaseOrderCreatedBetween(): List<PurchaseOrder>", "getAllPurchaseOrderByMemberNumbers(): List<PurchaseOrder>", "getAllPurchaseOrderWithNullMemberNumber(): List<PurchaseOrder>", "findAll(): List<PurchaseOrder>", "findById(): Optional<PurchaseOrder>", "findAllByCreatedDate(): List<PurchaseOrder>", "findAllByDateCreatedBetween(): List<PurchaseOrder>", "findByReceiptNumberIgnoreCase(): PurchaseOrder", "findAllByReceiptNumberContaining(): List<PurchaseOrder>", "findAllPurchaseOrderByMemberNumberContaining(): List<PurchaseOrder>", "findAllByMemberNumber(): List<PurchaseOrder>", "findAllWithNoMemberNumber(): List<PurchaseOrder>", "save(): PurchaseOrder", "deleteById(): void", "existsById(): boolean", "removePurchaseOrderItemByIdAndReceiptNumber(): Optional<PurchaseOrder>", "addPurchaseOrderItemByIdAndReceiptNumber(): Optional<PurchaseOrder>", "updatePurchaseOrderDetailsById(): Optional<PurchaseOrder>", "itemListIsEmptyOrNull(): boolean", "saveOrderedItem(): void", "saveStationaryOrderedIten(): void", "saveFruitAndVegeOrderedItem(): void", "saveProcessedFoodOrderedItem(): void", "requestedStationaryAmountIsEqualToOne(): boolean", "requestedStationaryAmountIsAvailable(): boolean", "requestedFruitAndVegeAmountIsGreaterThanZero(): boolean", "requestedFruitAndVegeAmountIsAvailable(): boolean", "requestedProcessedFoodAmountIsGreaterThanZero(): boolean", "requestedProcessedFoodAmountIsAvailable(): boolean", "OrderedItemAmountRequested(): Integer", "setOrderedItemAmount(): void", "getInventoryStationaryItemInStockQuantity(): Integer", "updateInventoryStationaryItemInStockQty(): void", "createOrderedStationaryItem(): OrderedItem", "orderedItemExistsInStationaryRepository(): boolean", "requestedStationaryName(): String", "getInventoryFruitAndVegeItemInStockQuantity(): Integer", "updateInventoryFruitAndVegeItemInStockQty(): void", "createOrderedFruitAndVegeItem(): OrderedItem", "orderedItemExistsInFruitAndVegeRepository(): boolean", "requestedFruitAndVegeName(): String", "getInventoryProcessedFoodItemInStockQuantity(): Integer", "updateInventoryProcessedFoodItemInStockQty(): void", "createOrderedProcessedFoodItem(): OrderedItem", "orderedItemExistsInProcessedFoodRepository(): boolean", "requestedProcessedFoodName(): String" ],
+    "associations" : [ "PurchaseOrderRepository", "FruitAndVegeRepository", "StationaryRepository", "OrderedItemRepository", "ProcessedFoodRepo", "RecommendationService", "MemberService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\commerceServices\\PurchaseOrderServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.commerceServices.PurchaseOrderServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "PurchaseOrderRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "StationaryRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "OrderedItemRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "ProcessedFoodRepo",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "RecommendationService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImpl",
+    "target" : "MemberService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,37 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\ProcessedFoodServiceImplTest.java",
+  "sha256" : "a415d735302e6459b8ccaa43c08c10d8072efa12f632cf71d6b5371da9e97d1b",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services",
+    "className" : "ProcessedFoodServiceImplTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "ExtendWith" ],
+    "fields" : [ "ID: Long", "ID2: Long", "NAME: String", "NAME2: String", "BARCODE: String", "BARCODE2: String", "PRICE: double", "PRICE2: double", "FOODTYPE: FoodType", "FOODTYPE2: FoodType", "processedFoodRepository: ProcessedFoodRepo", "processedFoodService: ProcessedFoodServiceImpl" ],
+    "methods" : [ "save(): void", "findAll(): void" ],
+    "associations" : [ "FoodType", "ProcessedFoodRepo", "ProcessedFoodServiceImpl" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\ProcessedFoodServiceImplTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.ProcessedFoodServiceImplTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "ProcessedFoodServiceImplTest",
+    "target" : "FoodType",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ProcessedFoodServiceImplTest",
+    "target" : "ProcessedFoodRepo",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ProcessedFoodServiceImplTest",
+    "target" : "ProcessedFoodServiceImpl",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

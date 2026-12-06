@@ -1,0 +1,42 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\StationaryControllerTest.java",
+  "sha256" : "6951cd07e50db9b609bedbcc17dfdcc08adf8e2cb249490091cbeb2fa97eb6d4",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "StationaryControllerTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Disabled" ],
+    "fields" : [ "stationaryService: StationaryService", "controller: StationaryController", "mockMvc: MockMvc", "objectMapper: ObjectMapper" ],
+    "methods" : [ "setUp(): void", "getAllStationary(): void", "getByName(): void", "getByName_notFound(): void", "getById(): void", "getById_notFound(): void", "createNewStationary(): void", "deleteById(): void" ],
+    "associations" : [ "StationaryService", "StationaryController", "MockMvc", "ObjectMapper" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\StationaryControllerTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.StationaryControllerTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "StationaryControllerTest",
+    "target" : "StationaryService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "StationaryControllerTest",
+    "target" : "StationaryController",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "StationaryControllerTest",
+    "target" : "MockMvc",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "StationaryControllerTest",
+    "target" : "ObjectMapper",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

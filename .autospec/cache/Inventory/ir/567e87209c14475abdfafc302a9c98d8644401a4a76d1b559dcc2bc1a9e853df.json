@@ -1,0 +1,46 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\OrderedItemServiceImpl.java",
+  "sha256" : "567e87209c14475abdfafc302a9c98d8644401a4a76d1b559dcc2bc1a9e853df",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "OrderedItemServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "OrderedItemService" ],
+    "annotations" : [ "Slf4j", "Service", "AllArgsConstructor" ],
+    "fields" : [ "orderedItemRepository: OrderedItemRepository", "purchaseOrderService: PurchaseOrderService" ],
+    "methods" : [ "save(): OrderedItem", "analyzeOrdersByDate(): OrderAnalysisDto" ],
+    "associations" : [ "OrderedItemRepository", "PurchaseOrderService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\OrderedItemServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.OrderedItemServiceImpl"
+  }, {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "OrderAnalysisForm",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ "startDate: LocalDate", "endDate: LocalDate" ],
+    "methods" : [ "getStartDate(): LocalDate", "getEndDate(): LocalDate", "setStartDate(): void", "setEndDate(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\OrderedItemServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.OrderAnalysisForm"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "OrderedItemServiceImpl",
+    "target" : "OrderedItemRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "OrderedItemServiceImpl",
+    "target" : "PurchaseOrderService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

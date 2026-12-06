@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\StationaryRepository.java",
+  "sha256" : "e6df8fb6cc167ee914b33dc6f161a23208cc64a3b45677c3fc107f742186970b",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.ItemsRepository",
+    "className" : "StationaryRepository",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "existsById(): boolean", "existsByNameIgnoreCase(): boolean", "existsByNameContainingIgnoreCase(): boolean", "existsByBarcode(): boolean", "existsByBarcodeOrNameIgnoreCase(): boolean", "findByBarcode(): Stationary", "findByNameIgnoreCase(): Stationary", "findByBarcodeOrNameIgnoreCase(): Stationary", "findAllByNameContainingIgnoreCase(): List<Stationary>", "findAllByNameIgnoreCase(): List<Stationary>" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\StationaryRepository.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.ItemsRepository.StationaryRepository"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

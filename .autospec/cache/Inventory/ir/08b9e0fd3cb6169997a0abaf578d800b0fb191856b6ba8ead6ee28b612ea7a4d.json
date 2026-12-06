@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\OrderAnalysisDto.java",
+  "sha256" : "08b9e0fd3cb6169997a0abaf578d800b0fb191856b6ba8ead6ee28b612ea7a4d",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.api.v1.model",
+    "className" : "OrderAnalysisDto",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data", "NoArgsConstructor", "AllArgsConstructor" ],
+    "fields" : [ "startDate: LocalDate", "endDate: LocalDate", "totalItemQuantity: int", "totalItemAmount: int", "items: List<OrderedItem>" ],
+    "methods" : [ "addItem(): void", "addItems(): void", "removeItem(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\OrderAnalysisDto.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.api.v1.model.OrderAnalysisDto"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

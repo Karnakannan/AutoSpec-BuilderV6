@@ -1,0 +1,25 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-default.properties",
+  "sha256" : "eb9e31ab31f0bcc420720359d13725e92a33e4c421343b239a68b9744b0829e0",
+  "classes" : [ ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "Application",
+    "target" : "Database[h2]",
+    "label" : "spring.datasource.platform",
+    "edgeType" : "DATA_ACCESS"
+  } ],
+  "configEntries" : [ {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-default.properties",
+    "format" : "PROPERTIES",
+    "key" : "spring.datasource.platform",
+    "value" : "h2",
+    "category" : "DATABASE"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\src\\main\\resources\\application-default.properties",
+    "format" : "PROPERTIES",
+    "key" : "spring.jpa.show-sql",
+    "value" : "true",
+    "category" : "GENERAL"
+  } ]
+}

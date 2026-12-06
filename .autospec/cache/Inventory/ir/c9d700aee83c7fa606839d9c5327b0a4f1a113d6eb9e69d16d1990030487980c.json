@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\OrderedItemService.java",
+  "sha256" : "c9d700aee83c7fa606839d9c5327b0a4f1a113d6eb9e69d16d1990030487980c",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "OrderedItemService",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "save(): OrderedItem", "analyzeOrdersByDate(): OrderAnalysisDto" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\OrderedItemService.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.OrderedItemService"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,124 @@
+@startuml
+left to right direction
+"FruitAndVegeCsvImporter" --> "FruitAndVegeRepository" : uses
+"FruitAndVegeCsvImporter" --> "CsvParser" : uses
+"ProcessedFoodCsvImporter" --> "ProcessedFoodRepo" : uses
+"ProcessedFoodCsvImporter" --> "CsvParser" : uses
+"ProcessedFoodCsvImporter" --> "BeanListProcessor" : uses
+"StationaryCsvImporter" --> "StationaryRepository" : uses
+"StationaryCsvImporter" --> "CsvParser" : uses
+"LocalDateFormatter" --> "DateTimeFormatter" : uses
+"FruitAndVegeMapper" --> "FruitAndVegeMapper" : uses
+"PurchaseOrderItemDto" --> "PaymentType" : uses
+"PurchaseOrderItemDto" --> "DiscountStrategy" : uses
+"ExceptionResponse" --> "Date" : uses
+"ExceptionResponse" --> "HttpStatus" : uses
+"FruitAndVegeController" --> "FruitAndVegeService" : uses
+"Client" --> "FruitAndVegeController" : GET /FruitAndVegeController.BASE_URL
+"Client" --> "FruitAndVegeController" : GET /FruitAndVegeController.BASE_URL/id
+"Client" --> "FruitAndVegeController" : GET /FruitAndVegeController.BASE_URL/name/name
+"Client" --> "FruitAndVegeController" : PATCH /FruitAndVegeController.BASE_URL/id
+"Client" --> "FruitAndVegeController" : POST /FruitAndVegeController.BASE_URL
+"Client" --> "FruitAndVegeController" : DELETE /FruitAndVegeController.BASE_URL/ID
+"ItemController" --> "ItemService" : uses
+"Client" --> "ItemController" : GET /ItemController.BASE_URL
+"MemberController" --> "MemberService" : uses
+"Client" --> "MemberController" : POST /MemberController.BASE_URL
+"Client" --> "MemberController" : GET /MemberController.BASE_URL
+"Client" --> "MemberController" : PATCH /MemberController.BASE_URL/id
+"Client" --> "MemberController" : GET /MemberController.BASE_URL/id
+"Client" --> "MemberController" : DELETE /MemberController.BASE_URL/ID
+"OrderedItemController" --> "OrderedItemService" : uses
+"Client" --> "OrderedItemController" : GET /OrderedItemController.BASE_URL
+"ProcessedFoodController" --> "ProcessedFoodService" : uses
+"Client" --> "ProcessedFoodController" : GET /ProcessedFoodController.BASE_URL
+"Client" --> "ProcessedFoodController" : GET /ProcessedFoodController.BASE_URL/name/name
+"Client" --> "ProcessedFoodController" : GET /ProcessedFoodController.BASE_URL/id
+"Client" --> "ProcessedFoodController" : PATCH /ProcessedFoodController.BASE_URL/id
+"Client" --> "ProcessedFoodController" : POST /ProcessedFoodController.BASE_URL
+"Client" --> "ProcessedFoodController" : DELETE /ProcessedFoodController.BASE_URL/ID
+"PurchaseOrderController" --> "PurchaseOrderService" : uses
+"PurchaseOrderController" --> "PurchaseOrderResourceAssembler" : uses
+"Client" --> "PurchaseOrderController" : GET /PurchaseOrderController.BASE_URL
+"Client" --> "PurchaseOrderController" : GET /PurchaseOrderController.BASE_URL/id
+"Client" --> "PurchaseOrderController" : POST /PurchaseOrderController.BASE_URL
+"Client" --> "PurchaseOrderController" : PATCH /PurchaseOrderController.BASE_URL/id
+"Client" --> "PurchaseOrderController" : DELETE /PurchaseOrderController.BASE_URL/id
+"RecommendationController" --> "RecommendationService" : uses
+"Client" --> "RecommendationController" : POST /RecommendationController.BASE_URL
+"Client" --> "RecommendationController" : POST /RecommendationController.BASE_URL/associate
+"StationaryController" --> "StationaryService" : uses
+"Client" --> "StationaryController" : GET /StationaryController.BASE_URL
+"Client" --> "StationaryController" : GET /StationaryController.BASE_URL/id
+"Client" --> "StationaryController" : GET /StationaryController.BASE_URL/name/name
+"Client" --> "StationaryController" : PATCH /StationaryController.BASE_URL/id
+"Client" --> "StationaryController" : POST /StationaryController.BASE_URL
+"Client" --> "StationaryController" : DELETE /StationaryController.BASE_URL/id
+"OrderedProcessedFoodItem" --> "FoodType" : uses
+"ProcessedFood" --> "FoodType" : uses
+"PurchaseOrder" --> "PaymentType" : uses
+"PurchaseOrder" --> "Member" : uses
+"RecommendationServiceImpl" --> "MemberService" : uses
+"RecommendationServiceImpl" --> "FruitAndVegeRepository" : uses
+"RecommendationServiceImpl" --> "Recommendation" : uses
+"PurchaseOrderServiceImpl" --> "PurchaseOrderRepository" : uses
+"PurchaseOrderServiceImpl" --> "FruitAndVegeRepository" : uses
+"PurchaseOrderServiceImpl" --> "StationaryRepository" : uses
+"PurchaseOrderServiceImpl" --> "OrderedItemRepository" : uses
+"PurchaseOrderServiceImpl" --> "ProcessedFoodRepo" : uses
+"PurchaseOrderServiceImpl" --> "RecommendationService" : uses
+"PurchaseOrderServiceImpl" --> "MemberService" : uses
+"MemberServiceImpl" --> "MemberRepository" : uses
+"FruitAndVegeServiceImpl" --> "FruitAndVegeMapper" : uses
+"FruitAndVegeServiceImpl" --> "FruitAndVegeRepository" : uses
+"ItemServiceImpl" --> "StationaryService" : uses
+"ItemServiceImpl" --> "ProcessedFoodService" : uses
+"ItemServiceImpl" --> "FruitAndVegeService" : uses
+"OrderedItemServiceImpl" --> "OrderedItemRepository" : uses
+"OrderedItemServiceImpl" --> "PurchaseOrderService" : uses
+"ProcessedFoodServiceImpl" --> "ProcessedFoodRepo" : uses
+"StationaryServiceImpl" --> "StationaryRepository" : uses
+"Application" --> "Database[h2]" : spring.datasource.platform
+"Application" --> "Database[jdbc:mysql://localhost:3306/kasperin_dev]" : spring.datasource.url
+"Application" --> "Database[dev_user]" : spring.datasource.username
+"Application" --> "Database[******]" : spring.datasource.password
+"Application" --> "Database[mysql]" : spring.datasource.platform
+"Application" --> "Database[jdbc:mysql://localhost:3306/kasperin_...]" : spring.datasource.url
+"Application" --> "Database[kasperin_prod_user]" : spring.datasource.username
+"FruitAndVegeMapperTest" --> "FruitAndVegeMapper" : uses
+"FruitAndVegeBootStrapITest" --> "FruitAndVegeRepository" : uses
+"FruitAndVegeControllerTest" --> "ObjectMapper" : uses
+"FruitAndVegeControllerTest" --> "FruitAndVegeService" : uses
+"FruitAndVegeControllerTest" --> "FruitAndVegeController" : uses
+"FruitAndVegeControllerTest" --> "MockMvc" : uses
+"MemberControllerTest" --> "MemberController" : uses
+"ProcessedFoodControllerTest" --> "ObjectMapper" : uses
+"ProcessedFoodControllerTest" --> "ProcessedFoodService" : uses
+"ProcessedFoodControllerTest" --> "ProcessedFoodController" : uses
+"ProcessedFoodControllerTest" --> "MockMvc" : uses
+"PurchaseOrderControllerTest" --> "PurchaseOrderServiceImpl" : uses
+"PurchaseOrderControllerTest" --> "PurchaseOrderRepository" : uses
+"PurchaseOrderControllerTest" --> "PurchaseOrderController" : uses
+"StationaryControllerTest" --> "StationaryService" : uses
+"StationaryControllerTest" --> "StationaryController" : uses
+"StationaryControllerTest" --> "MockMvc" : uses
+"StationaryControllerTest" --> "ObjectMapper" : uses
+"FruitAndVegeServiceImplTest" --> "FruitAndVegeService" : uses
+"FruitAndVegeServiceImplTest" --> "FruitAndVegeMapper" : uses
+"FruitAndVegeServiceImplTest" --> "FruitAndVegeRepository" : uses
+"FruitAndVegeServiceTest" --> "FruitAndVegeService" : uses
+"FruitAndVegeServiceTest" --> "FruitAndVegeRepository" : uses
+"ProcessedFoodServiceImplTest" --> "FoodType" : uses
+"ProcessedFoodServiceImplTest" --> "ProcessedFoodRepo" : uses
+"ProcessedFoodServiceImplTest" --> "ProcessedFoodServiceImpl" : uses
+"StationaryServiceImplTest" --> "StationaryRepository" : uses
+"StationaryServiceImplTest" --> "StationaryServiceImpl" : uses
+"PurchaseOrderServiceImplTest" --> "PurchaseOrderRepository" : uses
+"PurchaseOrderServiceImplTest" --> "StationaryRepository" : uses
+"PurchaseOrderServiceImplTest" --> "FruitAndVegeRepository" : uses
+"PurchaseOrderServiceImplTest" --> "OrderedItemRepository" : uses
+"PurchaseOrderServiceImplTest" --> "PurchaseOrderServiceImpl" : uses
+"PurchaseOrderServiceImplTest" --> "ArgumentCaptor" : uses
+"MemberServiceImplTest" --> "MemberRepository" : uses
+"MemberServiceImplTest" --> "MemberServiceImpl" : uses
+@enduml

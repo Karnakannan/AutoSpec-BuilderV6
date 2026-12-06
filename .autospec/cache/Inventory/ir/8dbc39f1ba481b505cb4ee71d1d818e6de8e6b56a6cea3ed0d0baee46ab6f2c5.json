@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\OnCreate.java",
+  "sha256" : "8dbc39f1ba481b505cb4ee71d1d818e6de8e6b56a6cea3ed0d0baee46ab6f2c5",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.validator_services",
+    "className" : "OnCreate",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\OnCreate.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.validator_services.OnCreate"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,42 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\FruitAndVegeControllerTest.java",
+  "sha256" : "455114926af13c8e29d86a64a1294732c8b8f6231bfb941326a0bd1526fafc2c",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "FruitAndVegeControllerTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Disabled" ],
+    "fields" : [ "NAME: String", "BARCODE: String", "ID: Long", "price: double", "objectMapper: ObjectMapper", "fruitAndVegeService: FruitAndVegeService", "controller: FruitAndVegeController", "fruitAndVegeController: FruitAndVegeController", "mockMvc: MockMvc" ],
+    "methods" : [ "setUp(): void", "findAll(): void", "findByName(): void" ],
+    "associations" : [ "ObjectMapper", "FruitAndVegeService", "FruitAndVegeController", "MockMvc" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\FruitAndVegeControllerTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.FruitAndVegeControllerTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeControllerTest",
+    "target" : "ObjectMapper",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeControllerTest",
+    "target" : "FruitAndVegeService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeControllerTest",
+    "target" : "FruitAndVegeController",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeControllerTest",
+    "target" : "MockMvc",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

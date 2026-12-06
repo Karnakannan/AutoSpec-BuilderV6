@@ -1,0 +1,37 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\RecommendationServiceImpl.java",
+  "sha256" : "ad1a7ca14fc415e0628f65a74a3768d5e7ae4aabc3f9aa0a6db4ef5e02fbfaf6",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services",
+    "className" : "RecommendationServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "RecommendationService" ],
+    "annotations" : [ "Service", "Transactional", "Slf4j", "AllArgsConstructor" ],
+    "fields" : [ "customerService: MemberService", "fruitAndVegeRepository: FruitAndVegeRepository", "dictionary: Recommendation" ],
+    "methods" : [ "getRecommendedFrom(): Item", "getProductListFromIdList(): List<Item>", "computeRecommendations(): Item", "createAssociation(): void" ],
+    "associations" : [ "MemberService", "FruitAndVegeRepository", "Recommendation" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\RecommendationServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.RecommendationServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "RecommendationServiceImpl",
+    "target" : "MemberService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "RecommendationServiceImpl",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "RecommendationServiceImpl",
+    "target" : "Recommendation",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

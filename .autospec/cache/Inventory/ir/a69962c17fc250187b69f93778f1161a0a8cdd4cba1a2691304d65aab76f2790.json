@@ -1,0 +1,117 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\MemberController.java",
+  "sha256" : "a69962c17fc250187b69f93778f1161a0a8cdd4cba1a2691304d65aab76f2790",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "MemberController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Api", "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "memberService: MemberService" ],
+    "methods" : [ "createNewMember(): Member", "getAll(): List<Member>", "updateById(): Optional<Member>", "getById(): Optional<Member>", "deleteById(): void" ],
+    "associations" : [ "MemberService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\MemberController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.MemberController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "POST",
+    "path" : "/MemberController.BASE_URL",
+    "controllerClass" : "MemberController",
+    "methodName" : "createNewMember",
+    "summary" : "MemberController.createNewMember",
+    "requestBodyType" : "Member",
+    "responseType" : "Member",
+    "parameters" : [ ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/MemberController.BASE_URL",
+    "controllerClass" : "MemberController",
+    "methodName" : "getAll",
+    "summary" : "MemberController.getAll",
+    "requestBodyType" : null,
+    "responseType" : "List<Member>",
+    "parameters" : [ {
+      "name" : "name",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    } ]
+  }, {
+    "httpMethod" : "PATCH",
+    "path" : "/MemberController.BASE_URL/id",
+    "controllerClass" : "MemberController",
+    "methodName" : "updateById",
+    "summary" : "MemberController.updateById",
+    "requestBodyType" : "Member",
+    "responseType" : "Optional<Member>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/MemberController.BASE_URL/id",
+    "controllerClass" : "MemberController",
+    "methodName" : "getById",
+    "summary" : "MemberController.getById",
+    "requestBodyType" : null,
+    "responseType" : "Optional<Member>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "DELETE",
+    "path" : "/MemberController.BASE_URL/ID",
+    "controllerClass" : "MemberController",
+    "methodName" : "deleteById",
+    "summary" : "MemberController.deleteById",
+    "requestBodyType" : null,
+    "responseType" : "void",
+    "parameters" : [ {
+      "name" : "ID",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "MemberController",
+    "target" : "MemberService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "MemberController",
+    "label" : "POST /MemberController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "MemberController",
+    "label" : "GET /MemberController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "MemberController",
+    "label" : "PATCH /MemberController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "MemberController",
+    "label" : "GET /MemberController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "MemberController",
+    "label" : "DELETE /MemberController.BASE_URL/ID",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

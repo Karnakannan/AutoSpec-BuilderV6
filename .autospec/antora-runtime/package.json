@@ -1,0 +1,17 @@
+{
+  "name": "antora-bundle-tmp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@antora/cli": "^3.2.3",
+    "@antora/site-generator": "^3.2.3"
+  }
+}

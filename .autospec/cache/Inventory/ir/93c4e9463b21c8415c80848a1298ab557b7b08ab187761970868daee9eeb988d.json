@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\ProcessedFoodService.java",
+  "sha256" : "93c4e9463b21c8415c80848a1298ab557b7b08ab187761970868daee9eeb988d",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "ProcessedFoodService",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Validated" ],
+    "fields" : [ ],
+    "methods" : [ "save(): ProcessedFood", "updateById(): Optional<ProcessedFood>", "findById(): Optional<ProcessedFood>", "findByName(): ProcessedFood", "findAllByName(): List<ProcessedFood>", "findAllByNameContaining(): List<ProcessedFood>", "findAll(): List<ProcessedFood>", "findAllInStock(): List<ProcessedFood>", "findByType(): List<ProcessedFood>", "deleteById(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\ProcessedFoodService.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.ProcessedFoodService"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

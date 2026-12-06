@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\exceptions\\RestResponseEntityExceptionHandler.java",
+  "sha256" : "955b0e0ea5c0fb57421a38af0a5db6b6cc6860f986757a25a5b9ff52baca66a3",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.exceptions",
+    "className" : "RestResponseEntityExceptionHandler",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : "ResponseEntityExceptionHandler",
+    "interfaces" : [ ],
+    "annotations" : [ "ControllerAdvice" ],
+    "fields" : [ ],
+    "methods" : [ "handleEntityNotFound(): ResponseEntity<Object>", "onConstraintValidationException(): ValidationErrorResponse", "handleTypeMismatch(): ResponseEntity<Object>", "handleHttpRequestMethodNotSupported(): ResponseEntity<Object>", "handleHttpMediaTypeNotSupported(): ResponseEntity<Object>", "handleAll(): ResponseEntity<Object>", "handleHttpMessageNotReadable(): ResponseEntity<Object>" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\exceptions\\RestResponseEntityExceptionHandler.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.exceptions.RestResponseEntityExceptionHandler"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

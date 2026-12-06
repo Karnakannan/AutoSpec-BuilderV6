@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\FruitAndVegeListDTO.java",
+  "sha256" : "57e27537b4f1678b4b02fadb08e937ff9e79e1f46e18fa37cff07dbf2efeb4a3",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.api.v1.model",
+    "className" : "FruitAndVegeListDTO",
+    "kind" : "CLASS",
+    "stereotype" : "DTO",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data", "AllArgsConstructor" ],
+    "fields" : [ "fruitAndVeges: List<FruitAndVege>" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\FruitAndVegeListDTO.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.api.v1.model.FruitAndVegeListDTO"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

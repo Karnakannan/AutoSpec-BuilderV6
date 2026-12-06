@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\ItemRepository.java",
+  "sha256" : "f98a86e14146ed5748ddb91e1c713e4fcdc86ea9ffcb297f674f4ac0a7f6d121",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.ItemsRepository",
+    "className" : "ItemRepository",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\ItemRepository.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.ItemsRepository.ItemRepository"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

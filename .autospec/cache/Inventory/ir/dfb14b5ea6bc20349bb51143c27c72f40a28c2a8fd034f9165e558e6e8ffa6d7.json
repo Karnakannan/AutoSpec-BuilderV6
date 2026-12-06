@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\customerRepository\\MemberRepository.java",
+  "sha256" : "dfb14b5ea6bc20349bb51143c27c72f40a28c2a8fd034f9165e558e6e8ffa6d7",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.customerRepository",
+    "className" : "MemberRepository",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ "findByMemberNumberIgnoreCase(): Member", "findByFirstName(): Member", "findByPhoneNumber(): Optional<Member>", "findByFirstNameOrLastName(): Optional<Member>", "findAllByFirstNameIgnoreCase(): List<Member>", "findAllByFirstNameContainingIgnoreCase(): List<Member>", "existsById(): boolean", "existsByFirstNameIgnoreCase(): boolean", "existsByFirstNameContainingIgnoreCase(): boolean", "existsByMemberNumberIgnoreCase(): boolean", "existsByEmailIgnoreCase(): boolean", "existsByPhoneNumber(): boolean" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\customerRepository\\MemberRepository.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.customerRepository.MemberRepository"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

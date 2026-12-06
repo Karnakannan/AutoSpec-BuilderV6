@@ -1,0 +1,46 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\ItemController.java",
+  "sha256" : "5442ce88e57673811d419245da14fc4c99b2e5789a9778c4bb9192c3348002af",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "ItemController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Api", "RestController", "RequiredArgsConstructor", "RequestMapping" ],
+    "fields" : [ "BASE_URL: String", "itemService: ItemService" ],
+    "methods" : [ "getAllItems(): List<Object>" ],
+    "associations" : [ "ItemService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\ItemController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.ItemController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "GET",
+    "path" : "/ItemController.BASE_URL",
+    "controllerClass" : "ItemController",
+    "methodName" : "getAllItems",
+    "summary" : "ItemController.getAllItems",
+    "requestBodyType" : null,
+    "responseType" : "List<Object>",
+    "parameters" : [ {
+      "name" : "all",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    } ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "ItemController",
+    "target" : "ItemService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "ItemController",
+    "label" : "GET /ItemController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

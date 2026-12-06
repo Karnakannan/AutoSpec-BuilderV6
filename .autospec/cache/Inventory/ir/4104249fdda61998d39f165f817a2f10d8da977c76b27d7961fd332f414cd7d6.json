@@ -1,0 +1,55 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\RecommendationController.java",
+  "sha256" : "4104249fdda61998d39f165f817a2f10d8da977c76b27d7961fd332f414cd7d6",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "RecommendationController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Slf4j", "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "recommendationService: RecommendationService" ],
+    "methods" : [ "recommend(): Item", "createAssociation(): ResponseEntity<String>" ],
+    "associations" : [ "RecommendationService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\RecommendationController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.RecommendationController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "POST",
+    "path" : "/RecommendationController.BASE_URL",
+    "controllerClass" : "RecommendationController",
+    "methodName" : "recommend",
+    "summary" : "RecommendationController.recommend",
+    "requestBodyType" : "RecommendItemDto",
+    "responseType" : "Item",
+    "parameters" : [ ]
+  }, {
+    "httpMethod" : "POST",
+    "path" : "/RecommendationController.BASE_URL/associate",
+    "controllerClass" : "RecommendationController",
+    "methodName" : "createAssociation",
+    "summary" : "RecommendationController.createAssociation",
+    "requestBodyType" : "AssociationDto",
+    "responseType" : "ResponseEntity<String>",
+    "parameters" : [ ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "RecommendationController",
+    "target" : "RecommendationService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "RecommendationController",
+    "label" : "POST /RecommendationController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "RecommendationController",
+    "label" : "POST /RecommendationController.BASE_URL/associate",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

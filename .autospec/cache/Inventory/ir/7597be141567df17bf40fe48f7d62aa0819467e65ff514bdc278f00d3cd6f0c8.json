@@ -1,0 +1,752 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+  "sha256" : "7597be141567df17bf40fe48f7d62aa0819467e65ff514bdc278f00d3cd6f0c8",
+  "classes" : [ ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "xml.rootElement",
+    "value" : "project",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.modelVersion",
+    "value" : "4.0.0",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.parent.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.parent.artifactId",
+    "value" : "spring-boot-starter-parent",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.parent.version",
+    "value" : "2.2.6.RELEASE",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.groupId",
+    "value" : "com.kasperin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.artifactId",
+    "value" : "inventory_management",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.version",
+    "value" : "0.0.1-SNAPSHOT",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.name",
+    "value" : "inventory_management",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.description",
+    "value" : "inventory management system for a grocery store",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.java.version",
+    "value" : "11",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.jaxb.version",
+    "value" : "2.3.0",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.maven.compiler.source",
+    "value" : "${java.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.maven.compiler.target",
+    "value" : "${java.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.mapstruct.version",
+    "value" : "1.3.1.Final",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.springfox-swagger.version",
+    "value" : "2.7.0",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.junit-platform.version",
+    "value" : "5.3.1",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.properties.mockito.version",
+    "value" : "2.23.0",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-boot-starter-data-jpa",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-boot-starter-web",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "mysql",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "mysql-connector-java",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "runtime",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-boot-devtools",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "runtime",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "com.h2database",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "h2",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "runtime",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "com.fasterxml.jackson.dataformat",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "jackson-dataformat-xml",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.codehaus.woodstox",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "woodstox-core-asl",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "4.4.1",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.projectlombok",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "lombok",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "1.18.28",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-boot-starter-test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.exclusions.exclusion.groupId",
+    "value" : "org.junit.vintage",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.exclusions.exclusion.artifactId",
+    "value" : "junit-vintage-engine",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.mapstruct",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "mapstruct",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${mapstruct.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.glassfish.jersey.core",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "jersey-server",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "2.29.1",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "jakarta.ws.rs",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "jakarta.ws.rs-api",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "2.1.6",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.hateoas",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-hateoas",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "1.0.4.RELEASE",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-boot-starter-hateoas",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "2.3.0.RELEASE",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.apache.commons",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "commons-csv",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "1.8",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.integration",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-integration-event",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "5.3.1.RELEASE",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.junit.jupiter",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "junit-jupiter-params",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "5.5.2",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.junit.jupiter",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "junit-jupiter-api",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${junit-platform.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.junit.jupiter",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "junit-jupiter-engine",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${junit-platform.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.mockito",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "mockito-core",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${mockito.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.mockito",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "mockito-junit-jupiter",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${mockito.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.assertj",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "assertj-core",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "3.13.2",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.scope",
+    "value" : "test",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "com.univocity",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "univocity-parsers",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "2.8.4",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "io.springfox",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "springfox-swagger2",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${springfox-swagger.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "io.springfox",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "springfox-swagger-ui",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "${springfox-swagger.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.plugin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-plugin-core",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "1.2.0.RELEASE",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "spring-boot-starter-validation",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.groupId",
+    "value" : "org.apache.commons",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.artifactId",
+    "value" : "commons-lang3",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.dependencies.dependency.version",
+    "value" : "3.9",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.groupId",
+    "value" : "org.springframework.boot",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.artifactId",
+    "value" : "spring-boot-maven-plugin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.groupId",
+    "value" : "org.apache.maven.plugins",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.artifactId",
+    "value" : "maven-compiler-plugin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.version",
+    "value" : "3.8.1",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.configuration.source",
+    "value" : "${java.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.configuration.target",
+    "value" : "${java.version}",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.configuration.compilerArgs.compilerArg",
+    "value" : "-Amapstruct.defaultComponentModel=spring",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.groupId",
+    "value" : "org.apache.maven.plugins",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.artifactId",
+    "value" : "maven-surefire-plugin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.version",
+    "value" : "2.22.0",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.configuration.argLine",
+    "value" : "--illegal-access=permit",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.groupId",
+    "value" : "org.apache.maven.plugins",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.artifactId",
+    "value" : "maven-failsafe-plugin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.version",
+    "value" : "2.22.0",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.configuration.argLine",
+    "value" : "--illegal-access=permit",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.groupId",
+    "value" : "org.apache.maven.plugins",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.artifactId",
+    "value" : "maven-site-plugin",
+    "category" : "GENERAL"
+  }, {
+    "filePath" : "D:\\Project\\inventory_management\\pom.xml",
+    "format" : "XML",
+    "key" : "project.build.plugins.plugin.version",
+    "value" : "3.7.1",
+    "category" : "GENERAL"
+  } ]
+}

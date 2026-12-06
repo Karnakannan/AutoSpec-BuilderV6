@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\enums\\PaymentType.java",
+  "sha256" : "09dc2dcf03a8027006471c001cbd03e727cb8bb44e2ef6849e659cfc1f85f7ac",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.enums",
+    "className" : "PaymentType",
+    "kind" : "ENUM",
+    "stereotype" : "ENUM",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ "CASH", "CARD" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\enums\\PaymentType.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.enums.PaymentType"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,141 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\FruitAndVegeController.java",
+  "sha256" : "cee88cea3bb592a1cfc17edfd3830da32b7fce67960b6dc2df6f5771b65ba213",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "FruitAndVegeController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Api", "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "fruitAndVegeService: FruitAndVegeService" ],
+    "methods" : [ "getAll(): List<FruitAndVege>", "getById(): ResponseEntity<FruitAndVegeDTO>", "getByName(): ResponseEntity<FruitAndVegeDTO>", "updateById(): Optional<FruitAndVege>", "createNewFruitAndVege(): FruitAndVegeDTO", "deleteFruitAndVege(): void" ],
+    "associations" : [ "FruitAndVegeService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\FruitAndVegeController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.FruitAndVegeController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "GET",
+    "path" : "/FruitAndVegeController.BASE_URL",
+    "controllerClass" : "FruitAndVegeController",
+    "methodName" : "getAll",
+    "summary" : "FruitAndVegeController.getAll",
+    "requestBodyType" : null,
+    "responseType" : "List<FruitAndVege>",
+    "parameters" : [ {
+      "name" : "all",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    }, {
+      "name" : "name",
+      "in" : "query",
+      "type" : "String",
+      "required" : false
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/FruitAndVegeController.BASE_URL/id",
+    "controllerClass" : "FruitAndVegeController",
+    "methodName" : "getById",
+    "summary" : "FruitAndVegeController.getById",
+    "requestBodyType" : null,
+    "responseType" : "ResponseEntity<FruitAndVegeDTO>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "GET",
+    "path" : "/FruitAndVegeController.BASE_URL/name/name",
+    "controllerClass" : "FruitAndVegeController",
+    "methodName" : "getByName",
+    "summary" : "FruitAndVegeController.getByName",
+    "requestBodyType" : null,
+    "responseType" : "ResponseEntity<FruitAndVegeDTO>",
+    "parameters" : [ {
+      "name" : "name",
+      "in" : "path",
+      "type" : "String",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "PATCH",
+    "path" : "/FruitAndVegeController.BASE_URL/id",
+    "controllerClass" : "FruitAndVegeController",
+    "methodName" : "updateById",
+    "summary" : "FruitAndVegeController.updateById",
+    "requestBodyType" : "FruitAndVege",
+    "responseType" : "Optional<FruitAndVege>",
+    "parameters" : [ {
+      "name" : "id",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  }, {
+    "httpMethod" : "POST",
+    "path" : "/FruitAndVegeController.BASE_URL",
+    "controllerClass" : "FruitAndVegeController",
+    "methodName" : "createNewFruitAndVege",
+    "summary" : "FruitAndVegeController.createNewFruitAndVege",
+    "requestBodyType" : "FruitAndVegeDTO",
+    "responseType" : "FruitAndVegeDTO",
+    "parameters" : [ ]
+  }, {
+    "httpMethod" : "DELETE",
+    "path" : "/FruitAndVegeController.BASE_URL/ID",
+    "controllerClass" : "FruitAndVegeController",
+    "methodName" : "deleteFruitAndVege",
+    "summary" : "FruitAndVegeController.deleteFruitAndVege",
+    "requestBodyType" : null,
+    "responseType" : "void",
+    "parameters" : [ {
+      "name" : "ID",
+      "in" : "path",
+      "type" : "Long",
+      "required" : true
+    } ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeController",
+    "target" : "FruitAndVegeService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "FruitAndVegeController",
+    "label" : "GET /FruitAndVegeController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "FruitAndVegeController",
+    "label" : "GET /FruitAndVegeController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "FruitAndVegeController",
+    "label" : "GET /FruitAndVegeController.BASE_URL/name/name",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "FruitAndVegeController",
+    "label" : "PATCH /FruitAndVegeController.BASE_URL/id",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "FruitAndVegeController",
+    "label" : "POST /FruitAndVegeController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  }, {
+    "source" : "Client",
+    "target" : "FruitAndVegeController",
+    "label" : "DELETE /FruitAndVegeController.BASE_URL/ID",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

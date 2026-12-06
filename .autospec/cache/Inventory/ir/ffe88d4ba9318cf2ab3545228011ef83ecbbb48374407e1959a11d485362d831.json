@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\OrderedItemRepository.java",
+  "sha256" : "ffe88d4ba9318cf2ab3545228011ef83ecbbb48374407e1959a11d485362d831",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.ItemsRepository",
+    "className" : "OrderedItemRepository",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\ItemsRepository\\OrderedItemRepository.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.ItemsRepository.OrderedItemRepository"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

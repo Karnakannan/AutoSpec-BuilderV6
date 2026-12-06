@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\enums\\FoodType.java",
+  "sha256" : "fe6cb59bd851d838ec04ab679c60f3ab4072239a3d503fc5a8267ba18d0e6713",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.enums",
+    "className" : "FoodType",
+    "kind" : "ENUM",
+    "stereotype" : "ENUM",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ "VEGAN", "NONVEGAN" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\enums\\FoodType.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.enums.FoodType"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

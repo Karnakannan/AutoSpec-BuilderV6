@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\Stationary.java",
+  "sha256" : "939f5e8af9ad889e742f22a518623c1b570168f51d0fa9f94937d80465fdbd32",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.Items",
+    "className" : "Stationary",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : "Item",
+    "interfaces" : [ ],
+    "annotations" : [ "EqualsAndHashCode", "Data", "NoArgsConstructor", "Entity", "Validated" ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\Items\\Stationary.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.Items.Stationary"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

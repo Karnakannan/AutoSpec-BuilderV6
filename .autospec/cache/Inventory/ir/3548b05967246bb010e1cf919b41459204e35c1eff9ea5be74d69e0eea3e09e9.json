@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\MemberControllerTest.java",
+  "sha256" : "3548b05967246bb010e1cf919b41459204e35c1eff9ea5be74d69e0eea3e09e9",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "MemberControllerTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Tag" ],
+    "fields" : [ "controller: MemberController" ],
+    "methods" : [ "setUp(): void", "createNewMember(): void", "getAll(): void", "updateById(): void", "getById(): void", "deleteById(): void" ],
+    "associations" : [ "MemberController" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\MemberControllerTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.MemberControllerTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "MemberControllerTest",
+    "target" : "MemberController",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

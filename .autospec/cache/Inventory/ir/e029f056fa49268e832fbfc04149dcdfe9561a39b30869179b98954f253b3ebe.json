@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\AssociationDto.java",
+  "sha256" : "e029f056fa49268e832fbfc04149dcdfe9561a39b30869179b98954f253b3ebe",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.api.v1.model",
+    "className" : "AssociationDto",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data", "AllArgsConstructor" ],
+    "fields" : [ "keyBarcode: String", "associatedBarcode: String" ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\AssociationDto.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.api.v1.model.AssociationDto"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

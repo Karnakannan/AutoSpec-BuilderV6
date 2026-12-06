@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\Recommendation.java",
+  "sha256" : "b324cae4466f04548faa43eeed6762b6a4e3efe74b6e7c4221f846f6df89cb1b",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services",
+    "className" : "Recommendation",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Service" ],
+    "fields" : [ "associations: Map<String,String>" ],
+    "methods" : [ "getAssociatedBarcodeOf(): String", "setAssociationFor(): void" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\Recommendation.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.Recommendation"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

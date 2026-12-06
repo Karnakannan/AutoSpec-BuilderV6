@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\OnUpdate.java",
+  "sha256" : "cb767a30d9816a0d4887756f84eee064db7bc927dd1e1b888647a7534da28c0d",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.validator_services",
+    "className" : "OnUpdate",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\validator_services\\OnUpdate.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.validator_services.OnUpdate"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

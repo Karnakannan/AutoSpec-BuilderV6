@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\PurchaseOrderItemDto.java",
+  "sha256" : "bfc8015589ab74a49e6c298ce8c79dc7c9015db8a814927596e5bc65a07344f7",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.api.v1.model",
+    "className" : "PurchaseOrderItemDto",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Data", "NoArgsConstructor", "AllArgsConstructor" ],
+    "fields" : [ "MemberNumber: String", "paymentType: PaymentType", "discountStrategy: DiscountStrategy", "items: Map<String,Integer>" ],
+    "methods" : [ ],
+    "associations" : [ "PaymentType", "DiscountStrategy" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\model\\PurchaseOrderItemDto.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.api.v1.model.PurchaseOrderItemDto"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "PurchaseOrderItemDto",
+    "target" : "PaymentType",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderItemDto",
+    "target" : "DiscountStrategy",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

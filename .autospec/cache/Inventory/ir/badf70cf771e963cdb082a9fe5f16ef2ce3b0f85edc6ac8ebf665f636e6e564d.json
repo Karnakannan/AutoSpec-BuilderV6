@@ -1,0 +1,37 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\ItemServiceImpl.java",
+  "sha256" : "badf70cf771e963cdb082a9fe5f16ef2ce3b0f85edc6ac8ebf665f636e6e564d",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "ItemServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "ItemService" ],
+    "annotations" : [ "Service", "AllArgsConstructor", "Slf4j" ],
+    "fields" : [ "stationaryService: StationaryService", "processedFoodService: ProcessedFoodService", "fruitAndVegeService: FruitAndVegeService" ],
+    "methods" : [ "findAll(): List<Object>", "findAllInStock(): List<Object>", "getTotalInStockQuantity(): void" ],
+    "associations" : [ "StationaryService", "ProcessedFoodService", "FruitAndVegeService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\ItemServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.ItemServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "ItemServiceImpl",
+    "target" : "StationaryService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ItemServiceImpl",
+    "target" : "ProcessedFoodService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ItemServiceImpl",
+    "target" : "FruitAndVegeService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

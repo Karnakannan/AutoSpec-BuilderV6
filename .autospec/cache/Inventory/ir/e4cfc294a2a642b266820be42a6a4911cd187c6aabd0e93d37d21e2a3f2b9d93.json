@@ -1,0 +1,52 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\commerceServices\\PurchaseOrderServiceImplTest.java",
+  "sha256" : "e4cfc294a2a642b266820be42a6a4911cd187c6aabd0e93d37d21e2a3f2b9d93",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.commerceServices",
+    "className" : "PurchaseOrderServiceImplTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "ExtendWith", "TestInstance" ],
+    "fields" : [ "ID: long", "purchaseOrderRepository: PurchaseOrderRepository", "stationaryRepository: StationaryRepository", "fruitAndVegeRepository: FruitAndVegeRepository", "orderedItemRepository: OrderedItemRepository", "purchaseOrderServiceImpl: PurchaseOrderServiceImpl", "mapGetItemsArgumentCaptor: ArgumentCaptor<Map<String,Integer>>", "integerArgumentCaptor: ArgumentCaptor<Integer>" ],
+    "methods" : [ "findAll(): void", "findById(): void", "deleteById_whenIdIdFound(): void", "deleteById_whenIdIsNotFoundThrowsNotFoundException(): void" ],
+    "associations" : [ "PurchaseOrderRepository", "StationaryRepository", "FruitAndVegeRepository", "OrderedItemRepository", "PurchaseOrderServiceImpl", "ArgumentCaptor" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\commerceServices\\PurchaseOrderServiceImplTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.commerceServices.PurchaseOrderServiceImplTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "PurchaseOrderServiceImplTest",
+    "target" : "PurchaseOrderRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImplTest",
+    "target" : "StationaryRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImplTest",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImplTest",
+    "target" : "OrderedItemRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImplTest",
+    "target" : "PurchaseOrderServiceImpl",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderServiceImplTest",
+    "target" : "ArgumentCaptor",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

@@ -1,0 +1,37 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\PurchaseOrderControllerTest.java",
+  "sha256" : "a890606a56e0e5b965f2065182a3f6dd957dc496cdd5c8bc6215c4b600cccb00",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "PurchaseOrderControllerTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "ExtendWith" ],
+    "fields" : [ "ID: long", "service: PurchaseOrderServiceImpl", "purchaseOrderRepository: PurchaseOrderRepository", "controller: PurchaseOrderController" ],
+    "methods" : [ "setUp(): void", "getById(): void", "save(): void", "deleteById(): void" ],
+    "associations" : [ "PurchaseOrderServiceImpl", "PurchaseOrderRepository", "PurchaseOrderController" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\PurchaseOrderControllerTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.PurchaseOrderControllerTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "PurchaseOrderControllerTest",
+    "target" : "PurchaseOrderServiceImpl",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderControllerTest",
+    "target" : "PurchaseOrderRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrderControllerTest",
+    "target" : "PurchaseOrderController",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

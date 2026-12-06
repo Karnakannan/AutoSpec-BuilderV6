@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\exceptions\\ResourceNotFoundException.java",
+  "sha256" : "2452400e72fe62679a29ff4d3834120fa3bff18dd08a0652fea448ff8ab5665a",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.exceptions",
+    "className" : "ResourceNotFoundException",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : "RuntimeException",
+    "interfaces" : [ ],
+    "annotations" : [ "ResponseStatus" ],
+    "fields" : [ ],
+    "methods" : [ ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\exceptions\\ResourceNotFoundException.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.exceptions.ResourceNotFoundException"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

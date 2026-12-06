@@ -1,0 +1,41 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\OrderedItemController.java",
+  "sha256" : "1f6f9f3c891f96f4ce933ff73542f5c1e7cb38fbb2362632155b1ccdd5002623",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "OrderedItemController",
+    "kind" : "CLASS",
+    "stereotype" : "CONTROLLER",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "RestController", "RequestMapping", "RequiredArgsConstructor" ],
+    "fields" : [ "BASE_URL: String", "orderedItemService: OrderedItemService" ],
+    "methods" : [ "analyzeOrdersByDate(): OrderAnalysisDto" ],
+    "associations" : [ "OrderedItemService" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\OrderedItemController.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.OrderedItemController"
+  } ],
+  "endpoints" : [ {
+    "httpMethod" : "GET",
+    "path" : "/OrderedItemController.BASE_URL",
+    "controllerClass" : "OrderedItemController",
+    "methodName" : "analyzeOrdersByDate",
+    "summary" : "OrderedItemController.analyzeOrdersByDate",
+    "requestBodyType" : "OrderedItemServiceImpl.OrderAnalysisForm",
+    "responseType" : "OrderAnalysisDto",
+    "parameters" : [ ]
+  } ],
+  "flowEdges" : [ {
+    "source" : "OrderedItemController",
+    "target" : "OrderedItemService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "Client",
+    "target" : "OrderedItemController",
+    "label" : "GET /OrderedItemController.BASE_URL",
+    "edgeType" : "HTTP_IN"
+  } ],
+  "configEntries" : [ ]
+}

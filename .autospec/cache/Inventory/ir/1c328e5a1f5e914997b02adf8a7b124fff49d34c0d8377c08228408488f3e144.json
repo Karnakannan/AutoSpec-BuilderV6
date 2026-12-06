@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\FruitAndVegeServiceImpl.java",
+  "sha256" : "1c328e5a1f5e914997b02adf8a7b124fff49d34c0d8377c08228408488f3e144",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "FruitAndVegeServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "FruitAndVegeService" ],
+    "annotations" : [ "Slf4j", "Service", "AllArgsConstructor" ],
+    "fields" : [ "fruitAndVegeMapper: FruitAndVegeMapper", "fruitAndVegeRepository: FruitAndVegeRepository" ],
+    "methods" : [ "getFruitAndVegeDTOByNameIgnoreCase(): FruitAndVegeDTO", "getFruitAndVegeById(): Optional<FruitAndVege>", "getAllFruitAndVegeByNameIgnoreCase(): List<FruitAndVege>", "getAllStationaryByNameContainingIgnoreCase(): List<FruitAndVege>", "saveAndReturnDTO(): FruitAndVegeDTO", "createNewFruitAndVege(): FruitAndVegeDTO", "updateById(): Optional<FruitAndVege>", "findAll(): List<FruitAndVege>", "findAllInStock(): List<FruitAndVege>", "findById(): FruitAndVegeDTO", "findByName(): FruitAndVegeDTO", "findAllByNameContaining(): List<FruitAndVege>", "deleteById(): void" ],
+    "associations" : [ "FruitAndVegeMapper", "FruitAndVegeRepository" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\FruitAndVegeServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.FruitAndVegeServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeServiceImpl",
+    "target" : "FruitAndVegeMapper",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeServiceImpl",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

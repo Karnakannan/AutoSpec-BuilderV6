@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\commerce\\PurchaseOrder.java",
+  "sha256" : "1e88ffec85da039fa0a3fb398ed700a3f360c0cd47888cc6bf4ca38ef3091dfe",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.domain.commerce",
+    "className" : "PurchaseOrder",
+    "kind" : "CLASS",
+    "stereotype" : "ENTITY",
+    "superClass" : null,
+    "interfaces" : [ "Serializable" ],
+    "annotations" : [ "Entity", "Data", "Slf4j", "NoArgsConstructor" ],
+    "fields" : [ "id: Long", "dateCreated: LocalDate", "totalNumberOfItems: Integer", "memberNumber: String", "receiptNumber: String", "totalPrice: Float", "discountAmount: Float", "totalPriceAfterDiscount: Float", "paymentType: PaymentType", "items: List<OrderedItem>", "member: Member" ],
+    "methods" : [ "setDateCreatedAndMemberNumber(): void", "countItems(): int", "getTotalPrice(): Float", "getTotalPriceAfterDiscount(): Float", "addItem(): void", "removeItem(): void" ],
+    "associations" : [ "PaymentType", "Member" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\domain\\commerce\\PurchaseOrder.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.domain.commerce.PurchaseOrder"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "PurchaseOrder",
+    "target" : "PaymentType",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "PurchaseOrder",
+    "target" : "Member",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

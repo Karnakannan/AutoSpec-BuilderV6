@@ -1,0 +1,42 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\ProcessedFoodControllerTest.java",
+  "sha256" : "a363e33d5cac8e86f8759679a3c7d275134e6ef2976e258e640ae3d5b7fe7311",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.controllers.v1",
+    "className" : "ProcessedFoodControllerTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "ExtendWith" ],
+    "fields" : [ "objectMapper: ObjectMapper", "processedFoodService: ProcessedFoodService", "controller: ProcessedFoodController", "mockMvc: MockMvc" ],
+    "methods" : [ "setUp(): void", "getAllByType_vegan(): void", "getAllByType_nonvegan(): void", "getById(): void", "createNewProcessedFood(): void", "deleteById(): void" ],
+    "associations" : [ "ObjectMapper", "ProcessedFoodService", "ProcessedFoodController", "MockMvc" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\controllers\\v1\\ProcessedFoodControllerTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.controllers.v1.ProcessedFoodControllerTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "ProcessedFoodControllerTest",
+    "target" : "ObjectMapper",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ProcessedFoodControllerTest",
+    "target" : "ProcessedFoodService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ProcessedFoodControllerTest",
+    "target" : "ProcessedFoodController",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "ProcessedFoodControllerTest",
+    "target" : "MockMvc",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

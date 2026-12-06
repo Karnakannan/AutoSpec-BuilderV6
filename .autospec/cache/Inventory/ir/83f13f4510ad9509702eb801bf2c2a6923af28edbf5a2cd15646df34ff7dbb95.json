@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\mapper\\FruitAndVegeMapper.java",
+  "sha256" : "83f13f4510ad9509702eb801bf2c2a6923af28edbf5a2cd15646df34ff7dbb95",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.api.v1.mapper",
+    "className" : "FruitAndVegeMapper",
+    "kind" : "INTERFACE",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Mapper" ],
+    "fields" : [ "INSTANCE: FruitAndVegeMapper" ],
+    "methods" : [ "fruitAndVegeToFruitAndVegeDTO(): FruitAndVegeDTO", "fruitAndVegeDTOtoFruitAndVege(): FruitAndVege" ],
+    "associations" : [ "FruitAndVegeMapper" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\api\\v1\\mapper\\FruitAndVegeMapper.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.api.v1.mapper.FruitAndVegeMapper"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeMapper",
+    "target" : "FruitAndVegeMapper",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

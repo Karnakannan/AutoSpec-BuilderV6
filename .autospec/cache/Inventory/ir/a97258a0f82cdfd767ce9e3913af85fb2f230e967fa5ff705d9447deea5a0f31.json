@@ -1,0 +1,32 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\StationaryServiceImplTest.java",
+  "sha256" : "a97258a0f82cdfd767ce9e3913af85fb2f230e967fa5ff705d9447deea5a0f31",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services",
+    "className" : "StationaryServiceImplTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "ExtendWith" ],
+    "fields" : [ "ID: Long", "ID2: Long", "NAME: String", "NAME2: String", "BARCODE: String", "BARCODE2: String", "PRICE: double", "PRICE2: double", "stationaryRepository: StationaryRepository", "stationaryService: StationaryServiceImpl" ],
+    "methods" : [ "findAll(): void", "save(): void" ],
+    "associations" : [ "StationaryRepository", "StationaryServiceImpl" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\StationaryServiceImplTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.StationaryServiceImplTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "StationaryServiceImplTest",
+    "target" : "StationaryRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "StationaryServiceImplTest",
+    "target" : "StationaryServiceImpl",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

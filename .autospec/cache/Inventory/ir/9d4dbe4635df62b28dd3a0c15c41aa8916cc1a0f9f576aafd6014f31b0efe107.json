@@ -1,0 +1,22 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\commerceRepository\\PurchaseOrderRepository.java",
+  "sha256" : "9d4dbe4635df62b28dd3a0c15c41aa8916cc1a0f9f576aafd6014f31b0efe107",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.repository.commerceRepository",
+    "className" : "PurchaseOrderRepository",
+    "kind" : "INTERFACE",
+    "stereotype" : "REPOSITORY",
+    "superClass" : "JpaRepository",
+    "interfaces" : [ ],
+    "annotations" : [ "Repository" ],
+    "fields" : [ ],
+    "methods" : [ "existsByReceiptNumberIgnoreCase(): boolean", "existsByDateCreated(): boolean", "existsByMemberNumber(): boolean", "existsByMemberNumberNull(): boolean", "findById(): Optional<PurchaseOrder>", "findByReceiptNumberIgnoreCase(): PurchaseOrder", "findAllPurchaseOrderByMemberNumberContaining(): List<PurchaseOrder>", "findAllByReceiptNumberContaining(): List<PurchaseOrder>", "findAllByDateCreated(): List<PurchaseOrder>", "findAllByDateCreatedBetween(): List<PurchaseOrder>", "findAllByMemberNumberIgnoreCase(): List<PurchaseOrder>", "findAllByMemberNumberIsNull(): List<PurchaseOrder>" ],
+    "associations" : [ ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\repository\\commerceRepository\\PurchaseOrderRepository.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.repository.commerceRepository.PurchaseOrderRepository"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ ],
+  "configEntries" : [ ]
+}

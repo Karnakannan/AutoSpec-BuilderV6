@@ -1,0 +1,37 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\FruitAndVegeServiceImplTest.java",
+  "sha256" : "fa0fa944781b51d3c846e1f5b371d88195d8110ae959d2073d828c396da6cc81",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services",
+    "className" : "FruitAndVegeServiceImplTest",
+    "kind" : "CLASS",
+    "stereotype" : "CLASS",
+    "superClass" : null,
+    "interfaces" : [ ],
+    "annotations" : [ "Disabled" ],
+    "fields" : [ "ID: Long", "ID2: Long", "NAME: String", "NAME2: String", "BARCODE: String", "BARCODE2: String", "PRICE: double", "PRICE2: double", "fruitAndVegeService: FruitAndVegeService", "fruitAndVegeMapper: FruitAndVegeMapper", "fruitAndVegeRepository: FruitAndVegeRepository" ],
+    "methods" : [ "setUp(): void", "createNewFruitAndVege(): void" ],
+    "associations" : [ "FruitAndVegeService", "FruitAndVegeMapper", "FruitAndVegeRepository" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\test\\java\\com\\kasperin\\inventory_management\\services\\FruitAndVegeServiceImplTest.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.FruitAndVegeServiceImplTest"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "FruitAndVegeServiceImplTest",
+    "target" : "FruitAndVegeService",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeServiceImplTest",
+    "target" : "FruitAndVegeMapper",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  }, {
+    "source" : "FruitAndVegeServiceImplTest",
+    "target" : "FruitAndVegeRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

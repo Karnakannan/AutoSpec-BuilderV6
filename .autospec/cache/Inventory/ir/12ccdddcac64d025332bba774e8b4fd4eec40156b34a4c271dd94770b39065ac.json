@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\StationaryServiceImpl.java",
+  "sha256" : "12ccdddcac64d025332bba774e8b4fd4eec40156b34a4c271dd94770b39065ac",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.itemsServices",
+    "className" : "StationaryServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "StationaryService" ],
+    "annotations" : [ "Slf4j", "Service", "AllArgsConstructor" ],
+    "fields" : [ "stationaryRepository: StationaryRepository" ],
+    "methods" : [ "getStationaryById(): Optional<Stationary>", "getStationaryByNameIgnoreCase(): Stationary", "getAllStationaryByNameIgnoreCase(): List<Stationary>", "getAllStationaryByNameContainingIgnoreCase(): List<Stationary>", "existsById(): boolean", "save(): Stationary", "updateById(): Optional<Stationary>", "updateQty(): void", "updateName(): void", "updateBarcode(): void", "updatePrice(): void", "patchNullQty(): void", "findAll(): List<Stationary>", "findAllByName(): List<Stationary>", "findAllByNameContaining(): List<Stationary>", "findAllInStock(): List<Stationary>", "findByName(): Stationary", "findById(): Optional<Stationary>", "deleteById(): void" ],
+    "associations" : [ "StationaryRepository" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\itemsServices\\StationaryServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.itemsServices.StationaryServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "StationaryServiceImpl",
+    "target" : "StationaryRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}

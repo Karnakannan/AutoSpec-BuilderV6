@@ -1,0 +1,27 @@
+{
+  "filePath" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\customerServices\\MemberServiceImpl.java",
+  "sha256" : "e65ba7f3dbc9873c83733071a482e2bbdbaac870fdaadebc5d9ca1a36e84328c",
+  "classes" : [ {
+    "packageName" : "com.kasperin.inventory_management.services.customerServices",
+    "className" : "MemberServiceImpl",
+    "kind" : "CLASS",
+    "stereotype" : "SERVICE",
+    "superClass" : null,
+    "interfaces" : [ "MemberService" ],
+    "annotations" : [ "Service", "Slf4j", "AllArgsConstructor" ],
+    "fields" : [ "memberRepository: MemberRepository" ],
+    "methods" : [ "getMemberById(): Optional<Member>", "getMemberByFirstName(): List<Member>", "getMemberByFirstNameContaining(): List<Member>", "getMemberByMemberNumber(): Member", "save(): Member", "findById(): Optional<Member>", "findAll(): List<Member>", "findAllByFirstName(): List<Member>", "findByMemberNumber(): Member", "findAllByFirstNameContaining(): List<Member>", "updateById(): Optional<Member>", "deleteById(): void", "updateFirstName(): void", "updateLastName(): void", "updateEmail(): void", "updatePhoneNumber(): void" ],
+    "associations" : [ "MemberRepository" ],
+    "sourceFile" : "D:\\Project\\inventory_management\\src\\main\\java\\com\\kasperin\\inventory_management\\services\\customerServices\\MemberServiceImpl.java",
+    "fromDecompiledJar" : false,
+    "fullName" : "com.kasperin.inventory_management.services.customerServices.MemberServiceImpl"
+  } ],
+  "endpoints" : [ ],
+  "flowEdges" : [ {
+    "source" : "MemberServiceImpl",
+    "target" : "MemberRepository",
+    "label" : "uses",
+    "edgeType" : "CALL"
+  } ],
+  "configEntries" : [ ]
+}
