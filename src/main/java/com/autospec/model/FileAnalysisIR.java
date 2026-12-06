@@ -13,6 +13,7 @@ public class FileAnalysisIR {
     private List<EndpointInfo> endpoints = new ArrayList<>();
     private List<FlowEdge> flowEdges = new ArrayList<>();
     private List<ConfigEntry> configEntries = new ArrayList<>();
+    private List<CamelRouteInfo> camelRoutes = new ArrayList<>();
 
     public String getFilePath() { return filePath; }
     public void setFilePath(String filePath) { this.filePath = filePath; }
@@ -26,4 +27,6 @@ public class FileAnalysisIR {
     public void setFlowEdges(List<FlowEdge> flowEdges) { this.flowEdges = flowEdges; }
     public List<ConfigEntry> getConfigEntries() { return configEntries; }
     public void setConfigEntries(List<ConfigEntry> configEntries) { this.configEntries = configEntries; }
+    public List<CamelRouteInfo> getCamelRoutes() { return camelRoutes; }
+    public void setCamelRoutes(List<CamelRouteInfo> camelRoutes) { this.camelRoutes = camelRoutes; }
 }

@@ -3,6 +3,7 @@ package com.autospec.service;
 import com.autospec.config.AntoraBootstrapConfig;
 import com.autospec.config.AutoSpecProperties;
 import com.autospec.model.BuildResult;
+import com.autospec.model.CamelRouteInfo;
 import com.autospec.model.EndpointInfo;
 import com.autospec.model.ProjectModel;
 import com.autospec.model.ValidationIssue;
@@ -53,13 +54,17 @@ public class AntoraRunnerService {
                     """.formatted(componentName, model.getProjectName()));
 
             // 2. Write nav.adoc
-            Files.writeString(moduleDir.resolve("nav.adoc"), """
+            StringBuilder navBuilder = new StringBuilder("""
                     * xref:index.adoc[Overview]
                     * xref:diagrams.adoc[Class & Data Flow Diagrams]
                     * xref:api-spec.adoc[REST API & OpenAPI]
                     * xref:configurations.adoc[Configurations & Properties]
                     * xref:decompiled-jars.adoc[Decompiled JAR Libraries]
                     """);
+            if (!model.getCamelRoutes().isEmpty()) {
+                navBuilder.append("* xref:camel-routes.adoc[Apache Camel Routes]\n");
+            }
+            Files.writeString(moduleDir.resolve("nav.adoc"), navBuilder.toString());
 
             // 3. Write AsciiDoc pages
             Files.writeString(pagesDir.resolve("index.adoc"), buildOverviewAdoc(model, result));
@@ -67,6 +72,9 @@ public class AntoraRunnerService {
             Files.writeString(pagesDir.resolve("api-spec.adoc"), buildApiSpecAdoc(model));
             Files.writeString(pagesDir.resolve("configurations.adoc"), buildConfigAdoc(model));
             Files.writeString(pagesDir.resolve("decompiled-jars.adoc"), buildJarsAdoc(model));
+            if (!model.getCamelRoutes().isEmpty()) {
+                Files.writeString(pagesDir.resolve("camel-routes.adoc"), buildCamelRoutesAdoc(model));
+            }
 
             // 4. Initialize a local Git repository (Antora reads content from Git trees)
             initLocalGitRepo(docsRepoDir);
@@ -272,6 +280,25 @@ public class AntoraRunnerService {
                   .append(" | ").append(c.getFormat())
                   .append(" | `").append(c.getKey()).append("`")
                   .append(" | `").append(c.getValue()).append("`\n"));
+        sb.append("|===\n");
+        return sb.toString();
+    }
+
+    private String buildCamelRoutesAdoc(ProjectModel model) {
+        StringBuilder sb = new StringBuilder("= Apache Camel Routes\n\n");
+        sb.append("|===\n| Route ID | Context | DSL | From URI | To URIs | Resolved Chain | Error Handling | External Systems\n\n");
+        for (CamelRouteInfo r : model.getCamelRoutes()) {
+            String from = r.getResolvedFromUri() != null ? r.getResolvedFromUri() : (r.getFromUri() == null ? "" : r.getFromUri());
+            List<String> tos = !r.getResolvedToUris().isEmpty() ? r.getResolvedToUris() : r.getToUris();
+            sb.append("| `").append(r.getRouteId()).append("` ")
+              .append("| ").append(r.getRouteContextId() == null ? "-" : r.getRouteContextId()).append(" ")
+              .append("| ").append(r.getDslType()).append(" ")
+              .append("| `").append(from).append("` ")
+              .append("| `").append(String.join(", ", tos)).append("` ")
+              .append("| ").append(r.getResolvedChain().isEmpty() ? "-" : String.join(" -> ", r.getResolvedChain())).append(" ")
+              .append("| ").append(r.getErrorHandlers().isEmpty() ? "-" : String.join("; ", r.getErrorHandlers())).append(" ")
+              .append("| ").append(r.getExternalSystems().isEmpty() ? "Internal" : String.join(", ", r.getExternalSystems())).append("\n");
+        }
         sb.append("|===\n");
         return sb.toString();
     }

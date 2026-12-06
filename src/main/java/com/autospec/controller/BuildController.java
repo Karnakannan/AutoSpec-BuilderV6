@@ -73,6 +73,15 @@ public class BuildController {
                 .body(Files.readString(file));
     }
 
+    @GetMapping(value = "/routes/{buildId}.json", produces = MediaType.APPLICATION_JSON_VALUE)
+    public ResponseEntity<String> getCamelRoutesJson(@PathVariable String buildId) throws IOException {
+        Path file = properties.getOutputPath().resolve(buildId).resolve("camel-routes.json");
+        if (!Files.exists(file)) return ResponseEntity.notFound().build();
+        return ResponseEntity.ok()
+                .header(HttpHeaders.CONTENT_DISPOSITION, "inline; filename=\"camel-routes.json\"")
+                .body(Files.readString(file));
+    }
+
     @GetMapping("/antora/status")
     public ResponseEntity<Map<String, Object>> getAntoraStatus() {
         return ResponseEntity.ok(Map.of(

@@ -65,6 +65,9 @@ public class AutoSpecCliRunner implements CommandLineRunner {
         log.info("Status         : {}", result.getStatus());
         log.info("Output Folder  : {}", properties.getOutputPath().resolve(result.getBuildId()));
         log.info("Classes / APIs : {} classes, {} endpoints", result.getClassesAnalyzed(), result.getEndpointsDiscovered());
+        if (result.getCamelRoutesDiscovered() > 0) {
+            log.info("Camel Routes   : {} route(s) -> camel-routes.json & camel-routes.html", result.getCamelRoutesDiscovered());
+        }
         log.info("Cache Hits/Miss: {} / {}", result.getCacheHits(), result.getCacheMisses());
         log.info("==================================================");
 

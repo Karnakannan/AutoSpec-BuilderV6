@@ -31,6 +31,11 @@ import java.util.Set;
 public class CodeAnalyzerService {
 
     private static final Logger log = LoggerFactory.getLogger(CodeAnalyzerService.class);
+    private final CamelRouteAnalyzerService camelRouteAnalyzer;
+
+    public CodeAnalyzerService(CamelRouteAnalyzerService camelRouteAnalyzer) {
+        this.camelRouteAnalyzer = camelRouteAnalyzer;
+    }
 
     static {
         StaticJavaParser.getParserConfiguration()
@@ -111,6 +116,8 @@ public class CodeAnalyzerService {
                 rec.getParameters().forEach(p -> node.getFields().add(p.getNameAsString() + ": " + p.getTypeAsString()));
                 ir.getClasses().add(node);
             }
+
+            camelRouteAnalyzer.analyzeJavaCompilationUnit(cu, filePath, ir);
 
             for (EnumDeclaration en : cu.findAll(EnumDeclaration.class)) {
                 ClassNode node = new ClassNode();

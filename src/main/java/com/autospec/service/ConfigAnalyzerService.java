@@ -30,9 +30,11 @@ public class ConfigAnalyzerService {
 
     private static final Logger log = LoggerFactory.getLogger(ConfigAnalyzerService.class);
     private final ObjectMapper objectMapper;
+    private final CamelRouteAnalyzerService camelRouteAnalyzer;
 
-    public ConfigAnalyzerService(ObjectMapper objectMapper) {
+    public ConfigAnalyzerService(ObjectMapper objectMapper, CamelRouteAnalyzerService camelRouteAnalyzer) {
         this.objectMapper = objectMapper;
+        this.camelRouteAnalyzer = camelRouteAnalyzer;
     }
 
     public FileAnalysisIR analyzeConfig(IngestionService.ScannedFile file) {
@@ -103,6 +105,7 @@ public class ConfigAnalyzerService {
         dbf.setFeature("http://xml.org/sax/features/external-parameter-entities", false);
         dbf.setXIncludeAware(false);
         dbf.setExpandEntityReferences(false);
+        dbf.setNamespaceAware(true);
 
         DocumentBuilder builder = dbf.newDocumentBuilder();
         Document doc = builder.parse(path.toFile());
@@ -112,6 +115,7 @@ public class ConfigAnalyzerService {
                     path.toString(), "XML", "xml.rootElement", root.getTagName(), "GENERAL"
             ));
             extractXmlLeafNodes(root, root.getTagName(), path.toString(), ir, 0);
+            camelRouteAnalyzer.analyzeXmlDocument(doc, path, ir);
         }
     }
 

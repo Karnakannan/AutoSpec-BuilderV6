@@ -12,6 +12,7 @@ public class ProjectModel {
     private Set<FlowEdge> flowEdges = new LinkedHashSet<>();
     private List<ConfigEntry> configs = new ArrayList<>();
     private List<String> decompiledJars = new ArrayList<>();
+    private List<CamelRouteInfo> camelRoutes = new ArrayList<>();
 
     public String getProjectName() { return projectName; }
     public void setProjectName(String projectName) { this.projectName = projectName; }
@@ -25,4 +26,6 @@ public class ProjectModel {
     public void setConfigs(List<ConfigEntry> configs) { this.configs = configs; }
     public List<String> getDecompiledJars() { return decompiledJars; }
     public void setDecompiledJars(List<String> decompiledJars) { this.decompiledJars = decompiledJars; }
+    public List<CamelRouteInfo> getCamelRoutes() { return camelRoutes; }
+    public void setCamelRoutes(List<CamelRouteInfo> camelRoutes) { this.camelRoutes = camelRoutes; }
 }

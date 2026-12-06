@@ -36,6 +36,8 @@ public class BuildOrchestratorService {
     private final OpenApiGeneratorService openApiGenerator;
     private final ValidationService validationService;
     private final AntoraRunnerService antoraRunner;
+    private final CamelRouteReportService camelRouteReportService;
+    private final CamelRouteAnalyzerService camelRouteAnalyzer;
 
     private final Map<String, BuildResult> buildHistory = new ConcurrentHashMap<>();
 
@@ -49,7 +51,9 @@ public class BuildOrchestratorService {
             DiagramGeneratorService diagramGenerator,
             OpenApiGeneratorService openApiGenerator,
             ValidationService validationService,
-            AntoraRunnerService antoraRunner) {
+            AntoraRunnerService antoraRunner,
+            CamelRouteReportService camelRouteReportService,
+            CamelRouteAnalyzerService camelRouteAnalyzer) {
         this.properties = properties;
         this.ingestionService = ingestionService;
         this.cacheManager = cacheManager;
@@ -60,6 +64,8 @@ public class BuildOrchestratorService {
         this.openApiGenerator = openApiGenerator;
         this.validationService = validationService;
         this.antoraRunner = antoraRunner;
+        this.camelRouteReportService = camelRouteReportService;
+        this.camelRouteAnalyzer = camelRouteAnalyzer;
     }
 
     public BuildResult executeBuild(BuildRequest request) {
@@ -137,6 +143,9 @@ public class BuildOrchestratorService {
             result.setClassesAnalyzed(model.getClasses().size());
             result.setEndpointsDiscovered(model.getEndpoints().size());
             result.setConfigEntriesExtracted(model.getConfigs().size());
+            camelRouteAnalyzer.enrichAndResolveRoutes(model);
+            result.setCamelRoutesDiscovered(model.getCamelRoutes().size());
+            result.setCamelRoutes(model.getCamelRoutes());
             traceLog(result, "Incremental analysis complete. Cache hits=" + hits + ", misses=" + misses);
 
             Path buildOutputDir = properties.getOutputPath().resolve(buildId);
@@ -162,6 +171,13 @@ public class BuildOrchestratorService {
             result.getArtifactUrls().put("openapiYaml", "/api/autospec/openapi/" + buildId + ".yaml");
             result.getArtifactUrls().put("openapiJson", "/api/autospec/openapi/" + buildId + ".json");
             traceLog(result, "Generated OpenAPI 3.0 YAML and JSON specifications.");
+
+            if (!model.getCamelRoutes().isEmpty()) {
+                camelRouteReportService.generateAndWrite(model, buildOutputDir);
+                result.getArtifactUrls().put("camelRoutesJson", "/api/autospec/routes/" + buildId + ".json");
+                result.getArtifactUrls().put("camelRoutesHtml", "/output/" + buildId + "/camel-routes.html");
+                traceLog(result, "Detected " + model.getCamelRoutes().size() + " Apache Camel route(s). Generated camel-routes.json and camel-routes.html.");
+            }
 
             List<ValidationIssue> issues = validationService.validateAll(
                     openApi.yaml(), openApi.json(), mermaidClass, mermaidFlow, plantUmlClass, plantUmlFlow
@@ -210,5 +226,6 @@ public class BuildOrchestratorService {
         if (ir.getEndpoints() != null) model.getEndpoints().addAll(ir.getEndpoints());
         if (ir.getFlowEdges() != null) model.getFlowEdges().addAll(ir.getFlowEdges());
         if (ir.getConfigEntries() != null) model.getConfigs().addAll(ir.getConfigEntries());
+        if (ir.getCamelRoutes() != null) model.getCamelRoutes().addAll(ir.getCamelRoutes());
     }
 }

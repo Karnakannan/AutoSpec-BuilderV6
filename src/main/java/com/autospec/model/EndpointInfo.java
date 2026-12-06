@@ -11,6 +11,7 @@ public class EndpointInfo {
     private String summary;
     private String requestBodyType;
     private String responseType;
+    private String camelTargetUri;
     private List<ParamInfo> parameters = new ArrayList<>();
 
     public static class ParamInfo {
@@ -52,6 +53,8 @@ public class EndpointInfo {
     public void setRequestBodyType(String requestBodyType) { this.requestBodyType = requestBodyType; }
     public String getResponseType() { return responseType; }
     public void setResponseType(String responseType) { this.responseType = responseType; }
+    public String getCamelTargetUri() { return camelTargetUri; }
+    public void setCamelTargetUri(String camelTargetUri) { this.camelTargetUri = camelTargetUri; }
     public List<ParamInfo> getParameters() { return parameters; }
     public void setParameters(List<ParamInfo> parameters) { this.parameters = parameters; }
 }

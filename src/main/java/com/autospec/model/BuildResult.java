@@ -21,6 +21,7 @@ public class BuildResult {
     private int classesAnalyzed;
     private int endpointsDiscovered;
     private int configEntriesExtracted;
+    private int camelRoutesDiscovered;
 
     private String mermaidClassDiagram;
     private String plantUmlClassDiagram;
@@ -29,6 +30,7 @@ public class BuildResult {
 
     private Map<String, String> artifactUrls = new LinkedHashMap<>();
     private List<ValidationIssue> validationIssues = new ArrayList<>();
+    private List<CamelRouteInfo> camelRoutes = new ArrayList<>();
     private List<String> logs = new ArrayList<>();
 
     public void addLog(String message) {
@@ -61,6 +63,8 @@ public class BuildResult {
     public void setEndpointsDiscovered(int endpointsDiscovered) { this.endpointsDiscovered = endpointsDiscovered; }
     public int getConfigEntriesExtracted() { return configEntriesExtracted; }
     public void setConfigEntriesExtracted(int configEntriesExtracted) { this.configEntriesExtracted = configEntriesExtracted; }
+    public int getCamelRoutesDiscovered() { return camelRoutesDiscovered; }
+    public void setCamelRoutesDiscovered(int camelRoutesDiscovered) { this.camelRoutesDiscovered = camelRoutesDiscovered; }
     public String getMermaidClassDiagram() { return mermaidClassDiagram; }
     public void setMermaidClassDiagram(String mermaidClassDiagram) { this.mermaidClassDiagram = mermaidClassDiagram; }
     public String getPlantUmlClassDiagram() { return plantUmlClassDiagram; }
@@ -73,6 +77,8 @@ public class BuildResult {
     public void setArtifactUrls(Map<String, String> artifactUrls) { this.artifactUrls = artifactUrls; }
     public List<ValidationIssue> getValidationIssues() { return validationIssues; }
     public void setValidationIssues(List<ValidationIssue> validationIssues) { this.validationIssues = validationIssues; }
+    public List<CamelRouteInfo> getCamelRoutes() { return camelRoutes; }
+    public void setCamelRoutes(List<CamelRouteInfo> camelRoutes) { this.camelRoutes = camelRoutes; }
     public List<String> getLogs() { return logs; }
     public void setLogs(List<String> logs) { this.logs = logs; }
 }
